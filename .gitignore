@@ -8,3 +8,17 @@
 CLAUDE.md
 AGENTS.md
 .claude/
+
+# iPhone originals: browsers can't show HEIC; the site uses the JPG copies
+*.HEIC
+*.heic
+
+# LaTeX build artifacts (keep only .tex and .pdf)
+*.aux
+*.log
+*.out
+*.dvi
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex.gz

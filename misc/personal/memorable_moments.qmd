@@ -33,7 +33,7 @@ This is a collection of my memorable moments.
 ::: {layout-ncol=2}
 ![](pic/arnold.jpg)
 
-![](pic/kortum.png)
+![](pic/kortum.jpg)
 
 ![](pic/treb.jpg)
 :::

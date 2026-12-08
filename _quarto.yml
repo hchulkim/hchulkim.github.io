@@ -4,6 +4,8 @@ project:
   render:
     - "**/*.qmd"
     - "!outdated/"
+  resources:
+    - social-card.jpg
 
 website:
   site-url: "https://hchulkim.github.io"
@@ -28,7 +30,12 @@ website:
       # - text: "{{< iconify fa6-brands:bluesky >}}"
       #   href: https://bsky.app/profile/himakun.bsky.social
   favicon: favicon.ico
+  # Link-preview card for X, Slack, KakaoTalk, etc. (pages with their own image keep it)
+  image: /social-card.jpg
+  image-alt: "Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School"
   open-graph: true
+  twitter-card:
+    card-style: summary_large_image
 format:
   html:
     theme:

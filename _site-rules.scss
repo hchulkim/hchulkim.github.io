@@ -96,6 +96,8 @@ body.front-page main.content { max-width: 1080px; }
 /* Small inline toggle and links after an entry ("Abstract · Mimeo · Replication"). */
 .paper-extras { font-size: 13.5px; }
 details.abstract { display: inline; }
+/* Closed toggles stay on the same line, so "Abstract · Cite" don't wrap. */
+details.abstract:not([open]) { display: inline-block; }
 details.abstract > summary {
   display: inline; cursor: pointer; color: var(--site-accent); list-style: none;
 }
@@ -105,6 +107,12 @@ details.abstract[open] > summary::after { content: " \25B4"; }
   margin: 8px 0 4px; padding-left: 14px; border-left: 2px solid var(--site-border);
   font-size: 14px; line-height: 1.65;
 }
+/* "Cite" toggle: BibTeX block + copy button (built in research/paper.ejs). */
+.cite pre.bibtex {
+  margin: 0 0 6px; padding: 8px 10px; font-size: 12.5px; line-height: 1.5;
+  white-space: pre-wrap; word-break: break-word;
+}
+.cite .cite-copy { font-size: 12px; padding: 1px 8px; }
 
 /* ---------- Footer ------------------------------------------------------- */
 .nav-footer {

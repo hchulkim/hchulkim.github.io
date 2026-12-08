@@ -6,6 +6,7 @@ page-layout: full
 toc: false
 anchor-sections: false
 body-classes: front-page
+image: social-card.jpg
 # Papers come from research/papers.yml (rendered by research/paper.ejs).
 listing:
   - id: working-papers
@@ -40,7 +41,7 @@ listing:
 
 ::: {.home-side}
 ```{=html}
-<img class="hero-photo" src="bio-jmc.png" alt="Portrait of Hyoungchul Kim" />
+<img class="hero-photo" src="bio-jmc.jpg" alt="Portrait of Hyoungchul Kim" />
 <div class="hero-name">Hyoungchul&nbsp;Kim</div>
 <p class="role">Hi! I am a Ph.D. student at The Wharton School, University of Pennsylvania. You can see my CV <a href="vita/cv-kim.pdf">[here]</a>.</p>
 <p class="bio">

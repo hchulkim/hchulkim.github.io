@@ -14,6 +14,47 @@ const names = (people) => {
   const list = people.map(p => link(p.name, p.url));
   return list.length < 2 ? list.join('') : list.slice(0, -1).join(', ') + ' &amp; ' + list[list.length - 1];
 };
+// ---- BibTeX for the "Cite" toggle ---------------------------------------
+// Author order: p.authors (list of full names, in order) if given; otherwise
+// me + coauthors sorted by surname (the usual economics convention).
+const ME = 'Hyoungchul Kim';
+const SITE = 'https://hchulkim.github.io';
+const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const stripTags = s => String(s).replace(/<[^>]*>/g, '');
+const surname = name => name.trim().split(/\s+/).pop();
+const bibName = name => {
+  const parts = name.trim().split(/\s+/);
+  return parts.length < 2 ? name : `${parts.pop()}, ${parts.join(' ')}`;
+};
+const bibtex = (p) => {
+  const authors = p.authors && p.authors.length ? p.authors
+    : [ME, ...(p.coauthors || []).map(c => c.name)]
+        .sort((a, b) => surname(a).localeCompare(surname(b)));
+  const year = p.year || ((stripTags(p.status || '').match(/\b(19|20)\d\d\b/) || [])[0]);
+  const url = p.url ? (p.url.startsWith('/') ? SITE + p.url : p.url) : (p.arxiv || p.article);
+  const doi = ((p.url || '') + ' ' + (p.article || '')).match(/\b10\.\d{4,}\/[^\s?#]+/);
+  const firstWord = stripTags(p.title).toLowerCase().split(/[^a-z]+/)
+    .find(w => w && !['a', 'an', 'the', 'on', 'of'].includes(w)) || '';
+  const key = surname(authors[0]).normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase() + (year || '') + firstWord;
+  const isArticle = p.section === 'publication' && p.journal;
+  const fields = [
+    ['author', authors.map(bibName).join(' and ')],
+    ['title', `{${stripTags(p.title).replace(/–/g, '--')}}`],
+    isArticle ? ['journal', p.journal] : (p.journal ? ['howpublished', p.journal] : null),
+    ['year', year],
+    doi ? ['doi', doi[0]] : null,
+    ['url', url],
+    !isArticle && p.status ? ['note', stripTags(p.status).replace(/\.$/, '')] : null
+  ].filter(f => f && f[1]);
+  return `@${isArticle ? 'article' : (p.section === 'working' ? 'unpublished' : 'misc')}{${key},\n` +
+    fields.map(([k, v]) => `  ${k} = {${v}}`).join(',\n') + '\n}';
+};
+const citeBlock = (p) => '<details class="abstract cite"><summary>Cite</summary>' +
+  `<div class="abstract-body"><pre class="bibtex">${escHtml(bibtex(p)).replace(/\n/g, '&#10;')}</pre>` +
+  '<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" ' +
+  'onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = \'Copied\'; })">Copy BibTeX</button>' +
+  '</div></details>';
+
 const entry = (p, n) => {
   let out = `[${n}] ${link(p.title, p.url)}`;
   if (p.coauthors && p.coauthors.length) out += ` (with ${names(p.coauthors)})`;
@@ -32,6 +73,8 @@ const entry = (p, n) => {
     extras.push('<details class="abstract"><summary>Abstract</summary>' +
       `<div class="abstract-body">${p.abstract}</div></details>`);
   }
+  // Cite toggle for finished work only (skip work in progress or cite: false)
+  if (p.section !== 'progress' && p.cite !== false) extras.push(citeBlock(p));
   if (extras.length) out += `<br><span class="paper-extras">${extras.join(' &middot; ')}</span>`;
 
   // Small grey lines at the bottom of the entry (blocks, so no <br> needed).

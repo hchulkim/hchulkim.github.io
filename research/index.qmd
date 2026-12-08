@@ -1,6 +1,8 @@
 ---
 title: Research
 toc: true
+resources:
+  - talks.csv
 title-block-banner: true
 page-layout: full
 # Papers come from papers.yml (rendered by paper.ejs); edit papers there.
@@ -50,6 +52,13 @@ listing:
 
 ::: {#other-works}
 :::
+
+## Presentations
+
+<!-- Data: talks.csv, one row per talk (same columns as misc/travel/trips.csv).
+     Rows without lat/lon are counted but not drawn. -->
+{{< travelmap data="talks.csv" unit="talk" regions="World,North America,East Asia"
+    colors="Seminar:#4e79a7,Conference:#e15759" >}}
 
 <!-- Old commented-out entries; to restore, move them into papers.yml. -->
 <!-- **[4] "Pest outbreak, agricultural production, and trade."** Second-year candidacy paper. Draft available upon request. -->

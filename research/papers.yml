@@ -24,6 +24,11 @@
 #   notes:     list of strings (HTML ok); each a small grey line at the very
 #              bottom, after presentations, e.g. 'Previously circulated as "..."'
 #   home:      false to hide the paper on the front page (default: shown)
+#   authors:   list of full names in citation order, e.g. ["Jaerim Choi",
+#              "Hyoungchul Kim", "Seung Hoon Lee"]; only used by the "Cite"
+#              BibTeX (default: me + coauthors sorted by surname)
+#   cite:      false to hide the "Cite" toggle (it is never shown for
+#              section: progress)
 #
 # Site-internal files use absolute paths ("/research/...") so the same link
 # works from both pages.
