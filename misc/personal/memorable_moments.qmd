@@ -8,6 +8,26 @@ fig-align: left
 
 This is a collection of my memorable moments.
 
+## 2026-2027
+
+### Southwest road trip (Zion, Bryce Canyon, Antelope Canyon, Monument Valley)
+
+::: {layout-ncol=2}
+![](pic/sw1.jpeg)
+
+![](pic/sw2.jpeg)
+
+![](pic/sw3.jpeg)
+
+![](pic/sw4.jpeg)
+
+![](pic/sw5.jpeg)
+
+![](pic/sw6.jpeg)
+
+![](pic/sw7.jpeg)
+:::
+
 ## 2025-2026
 
 ### Summer in Midwest (Ann Arbor, MI; Chicago, IL; Madison, WI)
