@@ -12,9 +12,73 @@ This is a collection of my memorable moments.
 
 ### Summer in Midwest (Ann Arbor, MI; Chicago, IL; Madison, WI)
 
+::: {layout-ncol=2}
+![](pic/mw1.jpeg)
+
+![](pic/mw2.jpeg)
+
+![](pic/mw3.jpeg)
+
+![](pic/mw4.jpeg)
+
+![](pic/mw5.jpeg)
+
+![](pic/mw6.jpeg)
+
+![](pic/mw7.jpeg)
+
+![](pic/mw8.jpeg)
+
+![](pic/mw9.jpeg)
+
+![](pic/mw10.jpeg)
+
+![](pic/mw11.jpeg)
+:::
+
+### Birthday
+
+::: {layout-ncol=2}
+![](pic/birthday2026.jpeg)
+:::
+
 ### Spring break (Austin & San Antonio, Texas)
 
+::: {layout-ncol=2}
+![](pic/tx1.jpeg)
+
+![](pic/tx2.jpeg)
+
+![](pic/tx3.jpeg)
+
+![](pic/tx4.jpeg)
+
+![](pic/tx5.jpeg)
+
+![](pic/tx6.jpeg)
+
+![](pic/tx7.jpeg)
+:::
+
 ### San Diego, California
+
+::: {layout-ncol=2}
+![](pic/sd1.jpeg)
+
+![](pic/sd2.jpeg)
+
+![](pic/sd3.jpeg)
+
+![](pic/sd4.jpeg)
+
+![](pic/sd5.jpeg)
+
+![](pic/sd6.jpeg)
+
+![](pic/sd7.jpeg)
+
+![](pic/sd8.jpeg)
+:::
 
 ### Thanksgiving
 
