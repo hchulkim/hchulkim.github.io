@@ -92,6 +92,8 @@ body.front-page main.content { max-width: 1080px; }
 .paper .journal { font-style: italic; color: var(--site-red); }
 .paper .status { color: var(--site-text); }
 .paper-small { font-size: 13.5px; line-height: 1.6; color: var(--site-faint); }
+/* Tuck the first grey line (Presentations/notes) up against the links row. */
+.paper-extras + .paper-small { margin-top: -5px; }
 
 /* Small inline toggle and links after an entry ("Abstract · Mimeo · Replication"). */
 .paper-extras { font-size: 13.5px; }
