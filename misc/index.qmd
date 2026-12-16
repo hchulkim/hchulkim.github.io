@@ -7,6 +7,10 @@ resources:
   - travel/trips.csv
 ---
 
+## Public goods
+
+- [Econ conference tracker](https://hchulkim.github.io/conferences): I created a website that tracks Economics conferences. Feel free to use [GitHub Issue](https://github.com/hchulkim/conferences/issues/new?template=suggest-conference.yml) to add conferences in your field!
+
 ## Data
 
 - TBD.
@@ -17,22 +21,6 @@ resources:
 - [Replication template (legacy)](https://github.com/hchulkim/replication-template): This is the replication template I use for my empirical papers. This template follows [DCAS](https://datacodestandards.org/), the Data and Code Availability Standard v1.0 and also follows the [Data and Code Availability Policy of the American Economic Association](https://aeaweb.org/journals/data/data-code-policy/).
 - Quarto working paper template for Economics: [Official Quarto Extensions List](https://quarto.org/docs/extensions/listing-journals.html) [\[github link\]](https://github.com/hchulkim/econ-paper-template/tree/main) [\[Blog post\]](https://hchulkim.github.io/posts/quarto-paper-template/)
 - `Dockerfile` for empirical analysis (`R`, `Python`, `Julia` with dependency management setup): [\[link\]](https://hchulkim.github.io/posts/dockerfile-template/)
-
-<!-- ## Courses
-
-These are some info on the courses that I took or self-studied.
-
-<details>
-<summary><strong>List of courses</strong></summary>
-- PhD Microeconomic Theory I (ECON 7100, UPenn, Fall 2024): [\[Personal summary\]](personal/econ7100.qmd)
-
-- PhD Macroeconomic Theory I (ECON 7200, UPenn, Fall 2024): [\[Personal summary\]](personal/econ7200.qmd)
-
-- PhD Econometrics I (ECON 7300, UPenn, Fall 2024): [\[Personal summary\]](personal/econ7300.qmd)
-
-- PhD Game Theory and Applications (ECON 6110, UPenn, Spring 2025): [\[Personal summary\]](personal/econ6110.qmd)
-
-</details> -->
 
 ## Personal tips
 

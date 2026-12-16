@@ -431,14 +431,21 @@
     "href": "misc/index.html",
     "title": "Misc.",
     "section": "",
-    "text": "TBD."
+    "text": "Econ conference tracker: I created a website that tracks Economics conferences. Feel free to use GitHub Issue to add conferences in your field!"
+  },
+  {
+    "objectID": "misc/index.html#public-goods",
+    "href": "misc/index.html#public-goods",
+    "title": "Misc.",
+    "section": "",
+    "text": "Econ conference tracker: I created a website that tracks Economics conferences. Feel free to use GitHub Issue to add conferences in your field!"
   },
   {
     "objectID": "misc/index.html#data",
     "href": "misc/index.html#data",
     "title": "Misc.",
-    "section": "",
-    "text": "TBD."
+    "section": "Data",
+    "text": "Data\n\nTBD."
   },
   {
     "objectID": "misc/index.html#software",
