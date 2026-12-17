@@ -6,6 +6,7 @@ project:
     - "!outdated/"
   resources:
     - social-card.jpg
+    - CNAME
 
 website:
   site-url: "https://www.hchulkim.com"
