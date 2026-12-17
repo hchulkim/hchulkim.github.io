@@ -122,14 +122,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Personal Dockerfile for data science – Hyoungchul Kim">
 <meta property="og:description" content="Personal Dockerfile template for my research workflow">
-<meta property="og:image" content="https://hchulkim.github.io/social-card.jpg">
+<meta property="og:image" content="https://www.hchulkim.com/social-card.jpg">
 <meta property="og:site_name" content="Hyoungchul Kim">
 <meta property="og:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Personal Dockerfile for data science – Hyoungchul Kim">
 <meta name="twitter:description" content="Personal Dockerfile template for my research workflow">
-<meta name="twitter:image" content="https://hchulkim.github.io/social-card.jpg">
+<meta name="twitter:image" content="https://www.hchulkim.com/social-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
 </head>
@@ -422,7 +422,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Use Rocker image as the base for R</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">FROM</span> rocker/r-ver:4.4.0</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">LABEL</span> maintainer=<span class="st">"Hyoungchul Kim &lt;hchul.kim96@gmail.com&gt;"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">LABEL</span> maintainer=<span class="st">"Hyoungchul Kim &lt;hkim@hchulkim.com&gt;"</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">## Update and install system dependencies</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">RUN</span> apt-get update <span class="kw">&amp;&amp;</span> <span class="ex">apt-get</span> install <span class="at">-y</span> <span class="dt">\</span></span>
@@ -680,7 +680,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/hchulkim\.github\.io");
+        var filterRegex = new RegExp("https:\/\/www\.hchulkim\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
