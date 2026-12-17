@@ -18,7 +18,7 @@ const names = (people) => {
 // Author order: p.authors (list of full names, in order) if given; otherwise
 // me + coauthors sorted by surname (the usual economics convention).
 const ME = 'Hyoungchul Kim';
-const SITE = 'https://hchulkim.github.io';
+const SITE = 'https://www.hchulkim.com';
 const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const stripTags = s => String(s).replace(/<[^>]*>/g, '');
 const surname = name => name.trim().split(/\s+/).pop();

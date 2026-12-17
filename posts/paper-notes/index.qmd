@@ -73,7 +73,7 @@ These are my personal notes on set of papers that I read for reference. Note tha
 
 ## Method: demand estimation
 
-- This is on a separate [blog post](https://hchulkim.github.io/posts/demand-io/index.html).
+- This is on a separate [blog post](https://www.hchulkim.com/posts/demand-io/index.html).
 
 ## Method: Production function estimation
 

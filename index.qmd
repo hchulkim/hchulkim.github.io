@@ -63,7 +63,7 @@ listing:
   <a href="https://scholar.google.com/citations?user=M-PV4LoAAAAJ&hl=en&oi=ao">Google Scholar</a><br>
   <a href="https://github.com/hchulkim">GitHub</a> &middot;
   <a href="https://kr.linkedin.com/in/hyoungchul-kim-267104306">LinkedIn</a><br>
-  <a href="mailto:hchulkim@wharton.upenn.edu">hchulkim [at] wharton.upenn.edu</a>
+  <a href="mailto:hkim@hchulkim.com">hkim [at] hchulkim.com</a>
 </p>
 
 <!-- Research interests: hidden for now, restore by uncommenting.
@@ -98,7 +98,7 @@ listing:
 ```{=html}
 <section class="block" id="contact">
   <h2 class="section-title">Contact</h2>
-  <p style="margin:0 0 6px;"><strong>Email.</strong> <a href="mailto:hchulkim@wharton.upenn.edu">hchulkim [at] wharton.upenn.edu</a></p>
+  <p style="margin:0 0 6px;"><strong>Email.</strong> <a href="mailto:hkim@hchulkim.com">hkim [at] hchulkim.com</a></p>
   <p style="margin:0 0 6px; color:var(--site-muted);">
     Department of Business Economics and Public Policy, The Wharton School &middot; Philadelphia, PA
   </p>
