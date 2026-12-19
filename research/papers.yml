@@ -79,22 +79,6 @@
 
 # Publications ----------------------------------------------------------------
 #
-- section: publication
-  selected: true
-  title: 'A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"'
-  url: /research/working-paper/malaria_urban_china_EER.pdf
-  coauthors:
-    - name: Marc Joëts
-      url: https://www.marcjoets.com/
-    - name: Stefania Lovo
-      url: https://sites.google.com/site/stefanialovo/
-    - name: Niklas Murken
-      url: https://www.rwi-essen.de/rwi/team/person/niklas-murken
-  journal: Institute for Replication, UKRN Replication Game
-  year: 2025
-  links:
-    - text: Code
-      url: https://github.com/hchulkim/malaria-urban-china-EER
 
 - section: publication
   selected: false
@@ -133,5 +117,21 @@
 
 # Other works (Research tab only) ---------------------------------------------
 
+- section: other
+  selected: false
+  title: 'A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"'
+  url: /research/working-paper/malaria_urban_china_EER.pdf
+  coauthors:
+    - name: Marc Joëts
+      url: https://www.marcjoets.com/
+    - name: Stefania Lovo
+      url: https://sites.google.com/site/stefanialovo/
+    - name: Niklas Murken
+      url: https://www.rwi-essen.de/rwi/team/person/niklas-murken
+  journal: Institute for Replication, UKRN Replication Game
+  year: 2025
+  links:
+    - text: Code
+      url: https://github.com/hchulkim/malaria-urban-china-EER
 
 
