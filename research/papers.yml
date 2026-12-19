@@ -23,7 +23,9 @@
 #              below the links/abstract
 #   notes:     list of strings (HTML ok); each a small grey line at the very
 #              bottom, after presentations, e.g. 'Previously circulated as "..."'
-#   home:      false to hide the paper on the front page (default: shown)
+#   selected:  true to show the paper on the front page (only working,
+#              publication and progress entries can appear there; default:
+#              Research tab only)
 #   authors:   list of full names in citation order, e.g. ["Jaerim Choi",
 #              "Hyoungchul Kim", "Seung Hoon Lee"]; only used by the "Cite"
 #              BibTeX (default: me + coauthors sorted by surname)
@@ -37,6 +39,7 @@
 # Working papers --------------------------------------------------------------
 
 - section: working
+  selected: true
   title: "The China Shock and Internal Migration: Evidence from Bilateral Migration Flows"
   url: /research/working-paper/migration_china_shock.pdf
   coauthors:
@@ -65,43 +68,19 @@
     - text: Code
       url: https://github.com/hchulkim/research_china-shock-migration
 
+- section: working
+  selected: false
+  title: 'The Effect of Remote Working on Regional Waste: Evidence from South Korea'
+  coauthors:
+    - name: Hee-Seung Yang
+      url:  https://sites.google.com/site/heeseungyang/
+  arxiv: https://arxiv.org/abs/2611.31860
+  status: "March 2024."
+
 # Publications ----------------------------------------------------------------
-
+#
 - section: publication
-  title: "Does Political Conflict Hurt Immigration? Evidence from the South Korea–China THAAD Dispute"
-  url: https://onlinelibrary.wiley.com/doi/10.1002/soej.12723
-  coauthors:
-    - name: Jongkwan Lee
-      url: https://sites.google.com/site/kwanlee84/home?authuser=0
-  journal: Southern Economic Journal
-  year: 2024
-
-- section: publication
-  title: "The Well-Being of Cities: Estimating Migration Attractiveness from Internal Migration across Korean Cities"
-  url: https://www.tandfonline.com/doi/full/10.1080/1226508X.2023.2282622
-  coauthors:
-    - name: Seung Hoon Lee
-      url: https://sites.google.com/view/seunghoon/home
-    - name: Ji Sub Park
-  journal: Global Economic Review
-  year: 2024
-
-# Work in progress ------------------------------------------------------------
-
-- section: progress
-  title: "Investment and Deforestation under Uncertain Market Access: Evidence from the Mexican Avocado Boom"
-  coauthors:
-    - name: Prakash Mishra
-      url: https://sites.google.com/mishra.org/prakashmishra
-    - name: Sebastian Sardon
-      url: https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.linkedin.com/in/sebastian-sardon-455616174&ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V
-    - name: James E. Sayre
-      url: http://jaysayre.com
-
-# Other works (Research tab only) ---------------------------------------------
-
-- section: other
-  home: false
+  selected: true
   title: 'A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"'
   url: /research/working-paper/malaria_urban_china_EER.pdf
   coauthors:
@@ -117,15 +96,42 @@
     - text: Code
       url: https://github.com/hchulkim/malaria-urban-china-EER
 
-- section: other
-  home: false
-  title: 'The Effect of Remote Working on Regional Waste: Evidence from South Korea'
+- section: publication
+  selected: false
+  title: "Does Political Conflict Hurt Immigration? Evidence from the South Korea–China THAAD Dispute"
+  url: https://onlinelibrary.wiley.com/doi/10.1002/soej.12723
   coauthors:
-    - name: Hee-Seung Yang
-      url:  https://sites.google.com/site/heeseungyang/
-  year: 2025
-  arxiv: https://arxiv.org/abs/2611.31860
-  status: "March 2024."
+    - name: Jongkwan Lee
+      url: https://sites.google.com/site/kwanlee84/home?authuser=0
+  journal: Southern Economic Journal
+  year: 2024
+
+- section: publication
+  selected: false
+  title: "The Well-Being of Cities: Estimating Migration Attractiveness from Internal Migration across Korean Cities"
+  url: https://www.tandfonline.com/doi/full/10.1080/1226508X.2023.2282622
+  coauthors:
+    - name: Seung Hoon Lee
+      url: https://sites.google.com/view/seunghoon/home
+    - name: Ji Sub Park
+  journal: Global Economic Review
+  year: 2024
+
+# Work in progress ------------------------------------------------------------
+
+- section: progress
+  selected: true
+  title: "Avocados"
+  coauthors:
+    - name: Prakash Mishra
+      url: https://sites.google.com/mishra.org/prakashmishra
+    - name: Sebastian Sardon
+      url: https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.linkedin.com/in/sebastian-sardon-455616174&ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V
+    - name: James E. Sayre
+      url: http://jaysayre.com
+  status: "Draft coming soon."
+
+# Other works (Research tab only) ---------------------------------------------
 
 
 

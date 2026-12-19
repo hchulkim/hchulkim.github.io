@@ -89,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links','listing-arxiv',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links","listing-arxiv"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -117,9 +117,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-url','listing-coauthors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-url","listing-coauthors","listing-journal","listing-year"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -145,9 +145,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-coauthors',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-coauthors','listing-status',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-coauthors"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-coauthors","listing-status"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -173,9 +173,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-home','listing-title','listing-url','listing-coauthors','listing-journal','listing-year','listing-links','listing-arxiv','listing-status',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-home","listing-title","listing-url","listing-coauthors","listing-journal","listing-year","listing-links","listing-arxiv","listing-status"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -502,7 +502,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="working-papers">Working Papers</h2>
 <div id="listing-working-papers" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[1] <a href="../research/working-paper/migration_china_shock.pdf">The China Shock and Internal Migration: Evidence from Bilateral Migration Flows</a> (with <a href="https://sites.google.com/view/jaerimchoi">Jaerim Choi</a> &amp; <a href="https://sites.google.com/view/seunghoon/home">Seung Hoon Lee</a>)<br><span class="status">Revise and Resubmit, <em>Economic Inquiry</em>. June 2026.</span><br><span class="paper-extras"><a href="https://github.com/hchulkim/research_china-shock-migration">Code</a> ·
+[2] <a href="../research/working-paper/migration_china_shock.pdf">The China Shock and Internal Migration: Evidence from Bilateral Migration Flows</a> (with <a href="https://sites.google.com/view/jaerimchoi">Jaerim Choi</a> &amp; <a href="https://sites.google.com/view/seunghoon/home">Seung Hoon Lee</a>)<br><span class="status">Revise and Resubmit, <em>Economic Inquiry</em>. June 2026.</span><br><span class="paper-extras"><a href="https://github.com/hchulkim/research_china-shock-migration">Code</a> ·
 <details class="abstract">
 <summary>
 Abstract
@@ -533,6 +533,27 @@ Copy BibTeX
 <div class="paper-small">
 Presentations: Midwest Trade Conference 2023, Korean Economic Review Conference 2023.
 </div>
+</div>
+<div class="paper">
+[1] The Effect of Remote Working on Regional Waste: Evidence from South Korea (with <a href="https://sites.google.com/site/heeseungyang/">Hee-Seung Yang</a>)<br><span class="status">March 2024.</span><br><span class="paper-extras"><a href="https://arxiv.org/abs/2611.31860">arXiv</a> ·
+<details class="abstract cite">
+<summary>
+Cite
+</summary>
+<div class="abstract-body">
+<pre class="bibtex">@unpublished{kim2024effect,
+  author = {Kim, Hyoungchul and Yang, Hee-Seung},
+  title = {{The Effect of Remote Working on Regional Waste: Evidence from South Korea}},
+  year = {2024},
+  url = {https://arxiv.org/abs/2611.31860},
+  note = {March 2024}
+}</pre>
+<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
+Copy BibTeX
+</button>
+</div>
+</details>
+</span>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -591,7 +612,7 @@ Copy BibTeX
 <h2 class="anchored" data-anchor-id="work-in-progress">Work in Progress</h2>
 <div id="listing-work-in-progress" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[1] Investment and Deforestation under Uncertain Market Access: Evidence from the Mexican Avocado Boom (with <a href="https://sites.google.com/mishra.org/prakashmishra">Prakash Mishra</a>, <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.linkedin.com/in/sebastian-sardon-455616174&amp;ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&amp;usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V">Sebastian Sardon</a> &amp; <a href="http://jaysayre.com">James E. Sayre</a>)
+[1] Avocados (with <a href="https://sites.google.com/mishra.org/prakashmishra">Prakash Mishra</a>, <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.linkedin.com/in/sebastian-sardon-455616174&amp;ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&amp;usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V">Sebastian Sardon</a> &amp; <a href="http://jaysayre.com">James E. Sayre</a>)<br><span class="status">Draft coming soon.</span>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -600,7 +621,7 @@ Copy BibTeX
 <h2 class="anchored" data-anchor-id="other-works">Other Works</h2>
 <div id="listing-other-works" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[2] <a href="../research/working-paper/malaria_urban_china_EER.pdf">A Comment on “Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years”</a> (with <a href="https://www.marcjoets.com/">Marc Joëts</a>, <a href="https://sites.google.com/site/stefanialovo/">Stefania Lovo</a> &amp; <a href="https://www.rwi-essen.de/rwi/team/person/niklas-murken">Niklas Murken</a>)<br><span class="journal">Institute for Replication, UKRN Replication Game</span>, 2025<br><span class="paper-extras"><a href="https://github.com/hchulkim/malaria-urban-china-EER">Code</a> ·
+[1] <a href="../research/working-paper/malaria_urban_china_EER.pdf">A Comment on “Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years”</a> (with <a href="https://www.marcjoets.com/">Marc Joëts</a>, <a href="https://sites.google.com/site/stefanialovo/">Stefania Lovo</a> &amp; <a href="https://www.rwi-essen.de/rwi/team/person/niklas-murken">Niklas Murken</a>)<br><span class="journal">Institute for Replication, UKRN Replication Game</span>, 2025<br><span class="paper-extras"><a href="https://github.com/hchulkim/malaria-urban-china-EER">Code</a> ·
 <details class="abstract cite">
 <summary>
 Cite
@@ -612,27 +633,6 @@ Cite
   howpublished = {Institute for Replication, UKRN Replication Game},
   year = {2025},
   url = {https://www.hchulkim.com/research/working-paper/malaria_urban_china_EER.pdf}
-}</pre>
-<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
-Copy BibTeX
-</button>
-</div>
-</details>
-</span>
-</div>
-<div class="paper">
-[1] The Effect of Remote Working on Regional Waste: Evidence from South Korea (with <a href="https://sites.google.com/site/heeseungyang/">Hee-Seung Yang</a>)<br><span class="status">March 2024.</span><br><span class="paper-extras"><a href="https://arxiv.org/abs/2611.31860">arXiv</a> ·
-<details class="abstract cite">
-<summary>
-Cite
-</summary>
-<div class="abstract-body">
-<pre class="bibtex">@misc{kim2025effect,
-  author = {Kim, Hyoungchul and Yang, Hee-Seung},
-  title = {{The Effect of Remote Working on Regional Waste: Evidence from South Korea}},
-  year = {2025},
-  url = {https://arxiv.org/abs/2611.31860},
-  note = {March 2024}
 }</pre>
 <button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
 Copy BibTeX

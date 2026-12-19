@@ -8,30 +8,28 @@ anchor-sections: false
 body-classes: front-page
 image: social-card.jpg
 # Papers come from research/papers.yml (rendered by research/paper.ejs).
+# Only entries with `selected: true` appear here; the Research tab shows all.
 listing:
   - id: working-papers
     contents: research/papers.yml
     template: research/paper.ejs
     include:
       section: working
-    exclude:
-      home: false
+      selected: true
     sort: false
   - id: publications
     contents: research/papers.yml
     template: research/paper.ejs
     include:
       section: publication
-    exclude:
-      home: false
+      selected: true
     sort: false
   - id: work-in-progress
     contents: research/papers.yml
     template: research/paper.ejs
     include:
       section: progress
-    exclude:
-      home: false
+      selected: true
     sort: false
 ---
 
@@ -80,20 +78,22 @@ listing:
 :::
 
 ::: {.home-main}
-## Working Papers
+## Working Papers (selected)
 
 ::: {#working-papers}
 :::
 
-## Publications
+## Publications (selected)
 
 ::: {#publications}
 :::
 
-## Work in Progress
+## Work in Progress (selected)
 
 ::: {#work-in-progress}
 :::
+
+[See all research →](research/index.qmd)
 
 ```{=html}
 <section class="block" id="contact">

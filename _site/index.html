@@ -87,9 +87,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -115,9 +115,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-url','listing-coauthors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-url","listing-coauthors","listing-journal","listing-year"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -143,9 +143,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-title','listing-coauthors',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-coauthors','listing-status',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-title","listing-coauthors"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-coauthors","listing-status"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -478,8 +478,8 @@ window.Quarto = {
 -->
 </div>
 <div class="home-main">
-<section id="working-papers" class="level2">
-<h2 data-anchor-id="working-papers">Working Papers</h2>
+<section id="working-papers-selected" class="level2">
+<h2 data-anchor-id="working-papers-selected">Working Papers (selected)</h2>
 <div id="listing-working-papers" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
 [1] <a href="./research/working-paper/migration_china_shock.pdf">The China Shock and Internal Migration: Evidence from Bilateral Migration Flows</a> (with <a href="https://sites.google.com/view/jaerimchoi">Jaerim Choi</a> &amp; <a href="https://sites.google.com/view/seunghoon/home">Seung Hoon Lee</a>)<br><span class="status">Revise and Resubmit, <em>Economic Inquiry</em>. June 2026.</span><br><span class="paper-extras"><a href="https://github.com/hchulkim/research_china-shock-migration">Code</a> ·
@@ -517,45 +517,22 @@ Presentations: Midwest Trade Conference 2023, Korean Economic Review Conference 
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="publications" class="level2">
-<h2 data-anchor-id="publications">Publications</h2>
+<section id="publications-selected" class="level2">
+<h2 data-anchor-id="publications-selected">Publications (selected)</h2>
 <div id="listing-publications" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[2] <a href="https://onlinelibrary.wiley.com/doi/10.1002/soej.12723">Does Political Conflict Hurt Immigration? Evidence from the South Korea–China THAAD Dispute</a> (with <a href="https://sites.google.com/site/kwanlee84/home?authuser=0">Jongkwan Lee</a>)<br><span class="journal">Southern Economic Journal</span>, 2024<br><span class="paper-extras">
+[1] <a href="./research/working-paper/malaria_urban_china_EER.pdf">A Comment on “Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years”</a> (with <a href="https://www.marcjoets.com/">Marc Joëts</a>, <a href="https://sites.google.com/site/stefanialovo/">Stefania Lovo</a> &amp; <a href="https://www.rwi-essen.de/rwi/team/person/niklas-murken">Niklas Murken</a>)<br><span class="journal">Institute for Replication, UKRN Replication Game</span>, 2025<br><span class="paper-extras"><a href="https://github.com/hchulkim/malaria-urban-china-EER">Code</a> ·
 <details class="abstract cite">
 <summary>
 Cite
 </summary>
 <div class="abstract-body">
-<pre class="bibtex">@article{kim2024does,
-  author = {Kim, Hyoungchul and Lee, Jongkwan},
-  title = {{Does Political Conflict Hurt Immigration? Evidence from the South Korea--China THAAD Dispute}},
-  journal = {Southern Economic Journal},
-  year = {2024},
-  doi = {10.1002/soej.12723},
-  url = {https://onlinelibrary.wiley.com/doi/10.1002/soej.12723}
-}</pre>
-<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
-Copy BibTeX
-</button>
-</div>
-</details>
-</span>
-</div>
-<div class="paper">
-[1] <a href="https://www.tandfonline.com/doi/full/10.1080/1226508X.2023.2282622">The Well-Being of Cities: Estimating Migration Attractiveness from Internal Migration across Korean Cities</a> (with <a href="https://sites.google.com/view/seunghoon/home">Seung Hoon Lee</a> &amp; Ji Sub Park)<br><span class="journal">Global Economic Review</span>, 2024<br><span class="paper-extras">
-<details class="abstract cite">
-<summary>
-Cite
-</summary>
-<div class="abstract-body">
-<pre class="bibtex">@article{kim2024well,
-  author = {Kim, Hyoungchul and Lee, Seung Hoon and Park, Ji Sub},
-  title = {{The Well-Being of Cities: Estimating Migration Attractiveness from Internal Migration across Korean Cities}},
-  journal = {Global Economic Review},
-  year = {2024},
-  doi = {10.1080/1226508X.2023.2282622},
-  url = {https://www.tandfonline.com/doi/full/10.1080/1226508X.2023.2282622}
+<pre class="bibtex">@article{joets2025comment,
+  author = {Joëts, Marc and Kim, Hyoungchul and Lovo, Stefania and Murken, Niklas},
+  title = {{A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"}},
+  journal = {Institute for Replication, UKRN Replication Game},
+  year = {2025},
+  url = {https://www.hchulkim.com/research/working-paper/malaria_urban_china_EER.pdf}
 }</pre>
 <button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
 Copy BibTeX
@@ -567,14 +544,15 @@ Copy BibTeX
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="work-in-progress" class="level2">
-<h2 data-anchor-id="work-in-progress">Work in Progress</h2>
+<section id="work-in-progress-selected" class="level2">
+<h2 data-anchor-id="work-in-progress-selected">Work in Progress (selected)</h2>
 <div id="listing-work-in-progress" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[1] Investment and Deforestation under Uncertain Market Access: Evidence from the Mexican Avocado Boom (with <a href="https://sites.google.com/mishra.org/prakashmishra">Prakash Mishra</a>, <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.linkedin.com/in/sebastian-sardon-455616174&amp;ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&amp;usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V">Sebastian Sardon</a> &amp; <a href="http://jaysayre.com">James E. Sayre</a>)
+[1] Avocados (with <a href="https://sites.google.com/mishra.org/prakashmishra">Prakash Mishra</a>, <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.linkedin.com/in/sebastian-sardon-455616174&amp;ved=2ahUKEwju2bq7n8CYAxUMwvACHakRCZEQFnoECCAQAQ&amp;usg=AOvVaw1WvAjpTxGSpk5y9sEnY65V">Sebastian Sardon</a> &amp; <a href="http://jaysayre.com">James E. Sayre</a>)<br><span class="status">Draft coming soon.</span>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
+<p><a href="./research/index.html">See all research →</a></p>
 <section class="block" id="contact">
   <h2 class="section-title">Contact</h2>
   <p style="margin:0 0 6px;"><strong>Email.</strong> <a href="mailto:hkim@hchulkim.com">hkim [at] hchulkim.com</a></p>
