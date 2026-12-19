@@ -115,9 +115,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year","listing-links"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -159,9 +159,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-journal','listing-year','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-journal","listing-year","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -552,27 +552,6 @@ Copy BibTeX
 <h2 class="anchored" data-anchor-id="publications">Publications</h2>
 <div id="listing-publications" class="quarto-listing quarto-listing-container-custom">
 <div class="paper">
-[3] <a href="../research/working-paper/malaria_urban_china_EER.pdf">A Comment on “Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years”</a> (with <a href="https://www.marcjoets.com/">Marc Joëts</a>, <a href="https://sites.google.com/site/stefanialovo/">Stefania Lovo</a> &amp; <a href="https://www.rwi-essen.de/rwi/team/person/niklas-murken">Niklas Murken</a>)<br><span class="journal">Institute for Replication, UKRN Replication Game</span>, 2025<br><span class="paper-extras"><a href="https://github.com/hchulkim/malaria-urban-china-EER">Code</a> ·
-<details class="abstract cite">
-<summary>
-Cite
-</summary>
-<div class="abstract-body">
-<pre class="bibtex">@article{joets2025comment,
-  author = {Joëts, Marc and Kim, Hyoungchul and Lovo, Stefania and Murken, Niklas},
-  title = {{A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"}},
-  journal = {Institute for Replication, UKRN Replication Game},
-  year = {2025},
-  url = {https://www.hchulkim.com/research/working-paper/malaria_urban_china_EER.pdf}
-}</pre>
-<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
-Copy BibTeX
-</button>
-</div>
-</details>
-</span>
-</div>
-<div class="paper">
 [2] <a href="https://onlinelibrary.wiley.com/doi/10.1002/soej.12723">Does Political Conflict Hurt Immigration? Evidence from the South Korea–China THAAD Dispute</a> (with <a href="https://sites.google.com/site/kwanlee84/home?authuser=0">Jongkwan Lee</a>)<br><span class="journal">Southern Economic Journal</span>, 2024<br><span class="paper-extras">
 <details class="abstract cite">
 <summary>
@@ -631,8 +610,26 @@ Copy BibTeX
 <section id="other-works" class="level2">
 <h2 class="anchored" data-anchor-id="other-works">Other Works</h2>
 <div id="listing-other-works" class="quarto-listing quarto-listing-container-custom">
-<div class="paper paper-empty">
-TBD
+<div class="paper">
+[1] <a href="../research/working-paper/malaria_urban_china_EER.pdf">A Comment on “Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years”</a> (with <a href="https://www.marcjoets.com/">Marc Joëts</a>, <a href="https://sites.google.com/site/stefanialovo/">Stefania Lovo</a> &amp; <a href="https://www.rwi-essen.de/rwi/team/person/niklas-murken">Niklas Murken</a>)<br><span class="journal">Institute for Replication, UKRN Replication Game</span>, 2025<br><span class="paper-extras"><a href="https://github.com/hchulkim/malaria-urban-china-EER">Code</a> ·
+<details class="abstract cite">
+<summary>
+Cite
+</summary>
+<div class="abstract-body">
+<pre class="bibtex">@misc{joets2025comment,
+  author = {Joëts, Marc and Kim, Hyoungchul and Lovo, Stefania and Murken, Niklas},
+  title = {{A Comment on "Malaria Suitability, Urbanization and Persistence: Evidence from China over More than 2000 Years"}},
+  howpublished = {Institute for Replication, UKRN Replication Game},
+  year = {2025},
+  url = {https://www.hchulkim.com/research/working-paper/malaria_urban_china_EER.pdf}
+}</pre>
+<button type="button" class="btn btn-sm btn-outline-secondary cite-copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(() => { this.textContent = 'Copied'; })">
+Copy BibTeX
+</button>
+</div>
+</details>
+</span>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
