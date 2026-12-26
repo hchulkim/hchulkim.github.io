@@ -13,13 +13,20 @@
 #   url:       link on the title; use the local PDF when there is one
 #   coauthors: list of {name, url}; url may be omitted
 #   journal:   shown in italic red
-#   status:    status / date text, e.g. "Submitted, June 2026" or "R&R, JPE"
+#   status:    one free-text line for status, date or both (no separate date
+#              field); HTML ok. Examples:
+#                status: "June 2026."
+#                status: "Revise and Resubmit, <em>Journal</em>."
+#                status: "Revise and Resubmit, <em>Journal</em>. June 2026."
 #   year:      appended after the journal as ", 2024"
 #   links:     "prefix: url" pairs, shown in this order below the venue. The
 #              prefix sets the name on the site: arxiv -> arXiv, ssrn -> SSRN,
-#              nber -> NBER, article -> Article, code -> Code, data -> Data,
-#              slides -> Slides. Any other prefix is shown as typed. Example:
+#              nber -> NBER, article -> Article, wp -> Working Paper,
+#              code -> Code, data -> Data, slides -> Slides. Any other prefix
+#              is shown as typed. Use wp for the free (ungated) version of a
+#              published paper, with url pointing to the journal page. Example:
 #                links:
+#                  wp: /research/working-paper/my_paper.pdf
 #                  arxiv: https://arxiv.org/abs/...
 #                  code: https://github.com/...
 #   abstract:  plain text; adds an "Abstract" toggle after the links

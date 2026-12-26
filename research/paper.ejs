@@ -16,7 +16,7 @@ const names = (people) => {
 // Names shown for the prefixes under `links`; other prefixes appear as typed.
 const LINK_NAMES = {
   arxiv: 'arXiv', ssrn: 'SSRN', nber: 'NBER',
-  article: 'Article', code: 'Code', data: 'Data', slides: 'Slides'
+  article: 'Article', wp: 'Working Paper', code: 'Code', data: 'Data', slides: 'Slides'
 };
 // ---- BibTeX for the "Cite" toggle ---------------------------------------
 // Author order: p.authors (list of full names, in order) if given; otherwise
@@ -36,7 +36,8 @@ const bibtex = (p) => {
     : [ME, ...(p.coauthors || []).map(c => c.name)]
         .sort((a, b) => surname(a).localeCompare(surname(b)));
   const year = p.year || ((stripTags(p.status || '').match(/\b(19|20)\d\d\b/) || [])[0]);
-  const url = p.url ? (p.url.startsWith('/') ? SITE + p.url : p.url) : (links.arxiv || links.ssrn || links.nber || links.article);
+  const rawUrl = p.url || links.arxiv || links.ssrn || links.nber || links.article || links.wp || '';
+  const url = rawUrl.startsWith('/') ? SITE + rawUrl : rawUrl;
   const doi = ((p.url || '') + ' ' + (links.article || '')).match(/\b10\.\d{4,}\/[^\s?#]+/);
   const firstWord = stripTags(p.title).toLowerCase().split(/[^a-z]+/)
     .find(w => w && !['a', 'an', 'the', 'on', 'of'].includes(w)) || '';
