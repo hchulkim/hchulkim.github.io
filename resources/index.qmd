@@ -1,9 +1,10 @@
 ---
 title: Resources
-description: "Data, software and tools for economists by Hyoungchul Kim."
+description-meta: "Data, software and tools for economists by Hyoungchul Kim."
 toc: true
 title-block-banner: true
 page-layout: full
+body-classes: ruled-headings
 ---
 
 ## Public goods

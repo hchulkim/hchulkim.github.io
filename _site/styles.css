@@ -2,6 +2,11 @@
    Shared front page components live in theme.scss. */
 
 #quarto-document-content { text-align: left; }
+/* On phones, cap the content column so long code lines scroll inside their
+   block instead of widening the whole page (3em = Quarto's side margins). */
+@media (max-width: 767.98px) {
+  #quarto-content > main { max-width: calc(100vw - 3em); }
+}
 
 /* ---- Content pages (Research, Teaching, Misc, Blog posts) ---------------- */
 /* Section headings match the plain front-page section titles. */
@@ -15,6 +20,10 @@
 /* Tighter gaps between paper sections on Home and Research. */
 #quarto-document-content section:is(#publications, #work-in-progress, #other-works) > h2 {
   margin-top: 1.6rem;
+}
+/* Home: same thin line under every heading (paper sections and Contact). */
+#quarto-document-content .home-main h2:is(.section-title, :not(.section-title)) {
+  border-bottom: 1px solid var(--site-border); padding-bottom: .5rem;
 }
 .home-main #contact { padding-top: 0; }
 .home-main #contact > h2 { margin-top: 1.6rem; }

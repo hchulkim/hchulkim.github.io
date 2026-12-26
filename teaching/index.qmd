@@ -3,6 +3,7 @@ title: Teaching
 toc: true
 title-block-banner: true
 page-layout: full
+body-classes: ruled-headings
 ---
  
 ## The Wharton School, UPenn (T.A.)

@@ -3,6 +3,7 @@ title: Misc.
 toc: true
 title-block-banner: true
 page-layout: full
+body-classes: ruled-headings
 resources:
   - travel/trips.csv
 ---
