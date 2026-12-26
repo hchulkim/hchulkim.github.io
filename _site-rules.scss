@@ -93,8 +93,9 @@ body.front-page main.content { max-width: 1080px; }
 
 /* ---------- Papers: one paragraph per entry, "[n] Title (with ...) Journal, year" */
 .paper { margin: 0 0 12px; font-size: 15px; line-height: 1.75; }
-/* Extra space between consecutive entries, so notes don't run into the next paper. */
-.paper + .paper { margin-top: 28px; }
+/* Entries ending in a grey note sit closer to the next paper than others do;
+   add space there so the gaps match. Not on the front page. */
+body:not(.front-page) .paper:has(> .paper-small:last-child) + .paper { margin-top: 28px; }
 .paper a { color: var(--site-accent); }
 .paper .journal { font-style: italic; color: var(--site-red); }
 .paper .status { color: var(--site-text); }
