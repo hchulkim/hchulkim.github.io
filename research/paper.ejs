@@ -2,9 +2,8 @@
 // Renders papers from research/papers.yml as
 //   [n] Title (with A, B & C)
 //   Journal, year · status
-//   arXiv · Article · Code · Abstract
-//   Presentations: A, B, C.
-//   small notes, one per line
+//   arXiv · Code · Abstract · Cite
+//   small notes, one per line (Presentations: ..., Media coverage: ...)
 // Content lives in papers.yml; style rules are .paper* in _site-rules.scss.
 // Each entry is built as one HTML string: blank lines or indentation in the
 // output would make Pandoc treat parts of it as Markdown/code blocks.
@@ -13,6 +12,11 @@ const link = (text, url) => url ? `<a href="${url}">${text}</a>` : text;
 const names = (people) => {
   const list = people.map(p => link(p.name, p.url));
   return list.length < 2 ? list.join('') : list.slice(0, -1).join(', ') + ' &amp; ' + list[list.length - 1];
+};
+// Names shown for the prefixes under `links`; other prefixes appear as typed.
+const LINK_NAMES = {
+  arxiv: 'arXiv', ssrn: 'SSRN', nber: 'NBER',
+  article: 'Article', code: 'Code', data: 'Data', slides: 'Slides'
 };
 // ---- BibTeX for the "Cite" toggle ---------------------------------------
 // Author order: p.authors (list of full names, in order) if given; otherwise
@@ -27,12 +31,13 @@ const bibName = name => {
   return parts.length < 2 ? name : `${parts.pop()}, ${parts.join(' ')}`;
 };
 const bibtex = (p) => {
+  const links = p.links || {};
   const authors = p.authors && p.authors.length ? p.authors
     : [ME, ...(p.coauthors || []).map(c => c.name)]
         .sort((a, b) => surname(a).localeCompare(surname(b)));
   const year = p.year || ((stripTags(p.status || '').match(/\b(19|20)\d\d\b/) || [])[0]);
-  const url = p.url ? (p.url.startsWith('/') ? SITE + p.url : p.url) : (p.arxiv || p.article);
-  const doi = ((p.url || '') + ' ' + (p.article || '')).match(/\b10\.\d{4,}\/[^\s?#]+/);
+  const url = p.url ? (p.url.startsWith('/') ? SITE + p.url : p.url) : (links.arxiv || links.ssrn || links.nber || links.article);
+  const doi = ((p.url || '') + ' ' + (links.article || '')).match(/\b10\.\d{4,}\/[^\s?#]+/);
   const firstWord = stripTags(p.title).toLowerCase().split(/[^a-z]+/)
     .find(w => w && !['a', 'an', 'the', 'on', 'of'].includes(w)) || '';
   const key = surname(authors[0]).normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase() + (year || '') + firstWord;
@@ -64,11 +69,9 @@ const entry = (p, n) => {
   if (p.status) venue.push(`<span class="status">${p.status}</span>`);
   if (venue.length) out += '<br>' + venue.join(' &middot; ');
 
-  // Shortcut fields (arxiv/article: url) come first, then custom links.
-  const extras = [['arxiv', 'arXiv'], ['article', 'Article']]
-    .filter(([key]) => p[key])
-    .map(([key, text]) => link(text, p[key]));
-  (p.links || []).forEach(l => extras.push(link(l.text, l.url)));
+  // Links in file order, then the Abstract and Cite toggles.
+  const extras = Object.entries(p.links || {})
+    .map(([prefix, url]) => link(LINK_NAMES[prefix.toLowerCase()] || prefix, url));
   if (p.abstract) {
     extras.push('<details class="abstract"><summary>Abstract</summary>' +
       `<div class="abstract-body">${p.abstract}</div></details>`);
@@ -78,9 +81,6 @@ const entry = (p, n) => {
   if (extras.length) out += `<br><span class="paper-extras">${extras.join(' &middot; ')}</span>`;
 
   // Small grey lines at the bottom of the entry (blocks, so no <br> needed).
-  if (p.presented && p.presented.length) {
-    out += `<div class="paper-small">Presentations: ${p.presented.join(', ')}.</div>`;
-  }
   (p.notes || []).forEach(t => { out += `<div class="paper-small">${t}</div>`; });
 
   return `<div class="paper">${out}</div>`;

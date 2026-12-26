@@ -10,19 +10,24 @@
 # Fields (all optional except title and section):
 #   section:   working | publication | progress | other
 #   title:     paper title
-#   url:       link on the title (PDF, journal page, ...)
+#   url:       link on the title; use the local PDF when there is one
 #   coauthors: list of {name, url}; url may be omitted
 #   journal:   shown in italic red
 #   status:    status / date text, e.g. "Submitted, June 2026" or "R&R, JPE"
 #   year:      appended after the journal as ", 2024"
-#   arxiv:     url; adds an "arXiv" link on the line below the venue
-#   article:   url; adds an "Article" link (after arXiv)
-#   links:     list of {text, url}, shown after the arXiv/Article links
+#   links:     "prefix: url" pairs, shown in this order below the venue. The
+#              prefix sets the name on the site: arxiv -> arXiv, ssrn -> SSRN,
+#              nber -> NBER, article -> Article, code -> Code, data -> Data,
+#              slides -> Slides. Any other prefix is shown as typed. Example:
+#                links:
+#                  arxiv: https://arxiv.org/abs/...
+#                  code: https://github.com/...
 #   abstract:  plain text; adds an "Abstract" toggle after the links
-#   presented: list of strings; small grey line "Presentations: A, B, C."
-#              below the links/abstract
-#   notes:     list of strings (HTML ok); each a small grey line at the very
-#              bottom, after presentations, e.g. 'Previously circulated as "..."'
+#   notes:     list of strings (HTML ok); each is one small grey line below the
+#              links. Example:
+#                notes:
+#                  - "Presentations: A, B."
+#                  - "Media coverage: C, D."
 #   selected:  true to show the paper on the front page (only working,
 #              publication and progress entries can appear there; default:
 #              Research tab only)
@@ -61,12 +66,10 @@
     households are more responsive than multi-person households. Overall, bilateral data reveal
     substantial migration responses that conventional net population measures fail to detect,
     offering new insight into the "missing migration puzzle."
-  presented:
-    - "Midwest Trade Conference 2023"
-    - "Korean Economic Review Conference 2023"
   links:
-    - text: Code
-      url: https://github.com/hchulkim/research_china-shock-migration
+    code: https://github.com/hchulkim/research_china-shock-migration
+  notes:
+    - "Presentations: Midwest Trade Conference 2023, Korean Economic Review Conference 2023."
 
 - section: working
   selected: false
@@ -74,7 +77,8 @@
   coauthors:
     - name: Hee-Seung Yang
       url:  https://sites.google.com/site/heeseungyang/
-  arxiv: https://arxiv.org/abs/2611.31860
+  links:
+    arxiv: https://arxiv.org/abs/2611.31860
   status: "November 2026."
 
 # Publications ----------------------------------------------------------------
@@ -131,7 +135,6 @@
   journal: Institute for Replication, UKRN Replication Game
   year: 2025
   links:
-    - text: Code
-      url: https://github.com/hchulkim/malaria-urban-china-EER
+    code: https://github.com/hchulkim/malaria-urban-china-EER
 
 
