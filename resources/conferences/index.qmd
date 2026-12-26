@@ -1,0 +1,25 @@
+---
+title: "Econ conference calendar"
+description: "Dates and submission deadlines for economics conferences, workshops and summer schools."
+toc: true
+title-block-banner: true
+page-layout: full
+---
+
+The calendar collects dates and submission deadlines for economics conferences, workshops and summer schools. Coverage is deepest in environment, energy, industrial organization and trade.
+
+[Open the calendar](https://www.hchulkim.com/conferences/) · [Suggest a conference](https://github.com/hchulkim/conferences/issues/new?template=suggest-conference.yml) · [GitHub](https://github.com/hchulkim/conferences)
+
+## What you can do
+
+- See events and upcoming deadlines by month, and filter them by field.
+- Search by name, place or organizer.
+- Download the events you choose as a CSV file or as an `.ics` file for Google, Apple or Outlook Calendar. The `.ics` file is a snapshot, so download it again to get new dates.
+
+## How dates are kept up to date
+
+A script checks the official conference pages every week, and I review the changes before they go live. Solid marks are confirmed dates. Dashed marks are estimates based on last year, so please check the official page before you plan around them.
+
+## Add a conference
+
+If a conference in your field is missing or a date is wrong, please [open an issue](https://github.com/hchulkim/conferences/issues/new?template=suggest-conference.yml) with the name and the link.

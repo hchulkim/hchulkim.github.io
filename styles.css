@@ -2,6 +2,11 @@
    Shared front page components live in theme.scss. */
 
 #quarto-document-content { text-align: left; }
+/* On phones, cap the content column so long code lines scroll inside their
+   block instead of widening the whole page (3em = Quarto's side margins). */
+@media (max-width: 767.98px) {
+  #quarto-content > main { max-width: calc(100vw - 3em); }
+}
 
 /* ---- Content pages (Research, Teaching, Misc, Blog posts) ---------------- */
 /* Section headings match the plain front-page section titles. */

@@ -1,0 +1,52 @@
+---
+title: "rblp"
+description: "An R package for estimating demand for differentiated products."
+toc: true
+title-block-banner: true
+page-layout: full
+---
+
+`rblp` is an `R` package for estimating demand for differentiated products. The main estimators are written in `R`, so you do not need Python to use them.
+
+[GitHub](https://github.com/hchulkim/rblp) · [Worked examples](https://github.com/hchulkim/rblp/blob/main/inst/examples/analyses.md) · [Report a problem](https://github.com/hchulkim/rblp/issues)
+
+## What it does
+
+- Estimates logit, nested logit and random-coefficients logit demand with one-step or two-step GMM.
+- Computes market shares and price elasticities, including shares after a price change.
+- Builds BLP instruments and ownership matrices.
+- Includes example data: the Nevo (2000) fake cereal data and one market of the BLP (1995) automobile data.
+
+The `R` estimators cover the demand side only. For supply, micro moments and other features, the package has an optional bridge to [PyBLP](https://github.com/jeffgortmaker/pyblp), which needs Python.
+
+## Install
+
+```r
+install.packages("remotes")
+remotes::install_github("hchulkim/rblp")
+```
+
+## Example
+
+Fit a logit and a random-coefficients logit to the cereal data.
+
+```r
+library(rblp)
+products <- example_data("nevo_products")
+agents <- example_data("nevo_agents")
+x <- ~ prices + sugar + mushy
+
+logit <- estimate_demand(x, products)
+mixed <- estimate_demand(x, products, ~ 0 + prices, agents, sigma = matrix(0.5))
+cbind(logit = logit$beta, mixed = mixed$beta)
+```
+
+Here `sigma` fixes how much the price coefficient varies across consumers. The [worked examples](https://github.com/hchulkim/rblp/blob/main/inst/examples/analyses.md) continue with a price experiment, instruments and nested logit.
+
+## Learn the model
+
+My [notes on demand systems](../../posts/demand-io/index.qmd) go over the theory behind these models. They are still in progress.
+
+## Cite
+
+Run `citation("rblp")` for the package reference. Please also credit [PyBLP](https://doi.org/10.1111/1756-2171.12352) if you use the bridge, and the original sources of the example data.

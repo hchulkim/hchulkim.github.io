@@ -20,6 +20,7 @@ website:
         href: vita/cv-kim.pdf 
       - research/index.qmd
       - teaching/index.qmd
+      - resources/index.qmd
       - text: Blog
         href: posts/index.qmd
       - misc/index.qmd
