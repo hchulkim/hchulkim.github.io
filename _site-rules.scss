@@ -44,7 +44,7 @@ main.content, #quarto-content > main { max-width: var(--site-maxw); margin-inlin
 h2.section-title { margin-top: 32px; }
 #quarto-document-content .home-main > section:first-child > h2 { margin-top: 0; }
 /* Thin line under section headings on pages with `body-classes: ruled-headings`
-   (Teaching, Resources, Misc). Outranks the no-border h2 rule in styles.css. */
+   (Research, Teaching, Resources, Misc). Outranks the no-border h2 rule in styles.css. */
 body.ruled-headings #quarto-document-content h2 {
   border-bottom: 1px solid var(--site-border); padding-bottom: .5rem;
 }

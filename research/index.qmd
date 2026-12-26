@@ -3,6 +3,7 @@ title: Research
 toc: true
 title-block-banner: true
 page-layout: full
+body-classes: ruled-headings
 # Papers come from papers.yml (rendered by paper.ejs); edit papers there.
 listing:
   - id: working-papers
