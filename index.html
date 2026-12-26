@@ -91,9 +91,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-links','listing-notes',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-links","listing-notes"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -391,6 +391,10 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="./teaching/index.html"> 
 <span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./resources/index.html"> 
+<span class="menu-text">Resources</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./posts/index.html"> 

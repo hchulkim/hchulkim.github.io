@@ -54,7 +54,6 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/bootstrap/bootstrap-aae53f9a8732ffa74d2affa87fa47a11.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/bootstrap/bootstrap-dark-12759bf2cdb06e14e9afafec964905fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/bootstrap/bootstrap-aae53f9a8732ffa74d2affa87fa47a11.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/quarto-contrib/travelmap-0.1.0/travelmap.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -93,9 +92,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-presented','listing-links','listing-arxiv',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-section','listing-selected','listing-title','listing-url','listing-coauthors','listing-status','listing-abstract','listing-links','listing-notes',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-presented","listing-links","listing-arxiv"],
+      searchColumns: ["listing-section","listing-selected","listing-title","listing-url","listing-coauthors","listing-status","listing-abstract","listing-links","listing-notes"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -419,6 +418,10 @@ window.Quarto = {
 <span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../resources/index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../posts/index.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
@@ -476,7 +479,6 @@ window.Quarto = {
   <li><a href="#publications" id="toc-publications" class="nav-link" data-scroll-target="#publications">Publications</a></li>
   <li><a href="#work-in-progress" id="toc-work-in-progress" class="nav-link" data-scroll-target="#work-in-progress">Work in Progress</a></li>
   <li><a href="#other-works" id="toc-other-works" class="nav-link" data-scroll-target="#other-works">Other Works</a></li>
-  <li><a href="#presentations" id="toc-presentations" class="nav-link" data-scroll-target="#presentations">Presentations</a></li>
   </ul>
 </nav>
     </div>
@@ -633,12 +635,6 @@ Copy BibTeX
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-</section>
-<section id="presentations" class="level2">
-<h2 class="anchored" data-anchor-id="presentations">Presentations</h2>
-<!-- Data: talks.csv, one row per talk (same columns as misc/travel/trips.csv).
-     Rows without lat/lon are counted but not drawn. -->
-<div class="travelmap" data-options="{&quot;colors&quot;:&quot;Seminar:#4e79a7,Conference:#e15759&quot;,&quot;data&quot;:&quot;talks.csv&quot;,&quot;regions&quot;:&quot;World,North America,East Asia&quot;,&quot;unit&quot;:&quot;talk&quot;}"></div>
 <!-- Old commented-out entries; to restore, move them into papers.yml. -->
 <!-- **[4] "Pest outbreak, agricultural production, and trade."** Second-year candidacy paper. Draft available upon request. -->
 <!-- ::: {.paper} -->
@@ -1202,5 +1198,4 @@ Copy BibTeX
 
 
 
-<script src="../site_libs/quarto-contrib/travelmap-0.1.0/travelmap.js"></script>
 </body></html>
