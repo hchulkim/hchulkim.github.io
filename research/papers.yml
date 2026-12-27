@@ -116,7 +116,7 @@
 
 - section: progress
   selected: true
-  title: "Avocados"
+  title: "Waiting for Comparative Advantage: Evidence from the Mexican Avocado Boom"
   coauthors:
     - name: Prakash Mishra
       url: https://sites.google.com/mishra.org/prakashmishra
@@ -125,6 +125,8 @@
     - name: James E. Sayre
       url: http://jaysayre.com
   status: "Draft coming soon."
+  abstract: >-
+    TBD. 
 
 # Other works (Research tab only) ---------------------------------------------
 
