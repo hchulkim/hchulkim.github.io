@@ -78,16 +78,6 @@
   notes:
     - "Presentations: Midwest Trade Conference 2023, Korean Economic Review Conference 2023."
 
-- section: working
-  selected: false
-  title: 'The Effect of Remote Working on Regional Waste: Evidence from South Korea'
-  coauthors:
-    - name: Hee-Seung Yang
-      url:  https://sites.google.com/site/heeseungyang/
-  links:
-    arxiv: https://arxiv.org/abs/2611.31860
-  status: "November 2026."
-
 # Publications ----------------------------------------------------------------
 #
 
@@ -146,4 +136,13 @@
   links:
     code: https://github.com/hchulkim/malaria-urban-china-EER
 
+- section: other
+  selected: false
+  title: 'The Effect of Remote Working on Regional Waste: Evidence from South Korea'
+  coauthors:
+    - name: Hee-Seung Yang
+      url:  https://sites.google.com/site/heeseungyang/
+  links:
+    arxiv: https://arxiv.org/abs/2611.31860
+  status: "November 2026."
 
