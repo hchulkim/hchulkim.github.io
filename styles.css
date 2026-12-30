@@ -66,3 +66,7 @@ div.quarto-post .listing-categories .listing-category,
   div.quarto-post .metadata { grid-column: 1; grid-row: 2; }
   div.quarto-post .body     { grid-column: 1; grid-row: 1; }
 }
+
+/* Posts with `body-classes: no-subtitle`: the description shows in the blog
+   list only, not under the post title. */
+body.no-subtitle #title-block-header .description { display: none; }
