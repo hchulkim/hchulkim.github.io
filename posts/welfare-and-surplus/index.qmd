@@ -3,13 +3,12 @@ title: "A Discussion of Welfare in Economics"
 description: "From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy."
 date: "2026-12-30"
 toc: true
+body-classes: no-subtitle
 categories:
   - study
 ---
 
 *This post was generated with Claude after a back-and-forth discussion with it.*
-
-**Welfare** measures how well off people are under an economic allocation. **Surplus** measures the net economic benefit in dollars, after subtracting relevant costs. This post explains how the two connect.
 
 ## Key terms before we begin
 

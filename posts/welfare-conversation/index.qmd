@@ -1,14 +1,14 @@
 ---
 title: "Welfare in Economics — A Conversation"
+description: "Questions and answers on welfare, CV and EV, consumer surplus, and partial versus general equilibrium."
 date: "2026-12-30"
 toc: true
+body-classes: no-subtitle
 categories:
   - study
 ---
 
 *This post was generated with Claude after a back-and-forth discussion with it.*
-
-*Study transcript. The topic headings and speaker labels are editorial, and the original application has been replaced with a generic bicycle repair example. File requests and progress updates are omitted. Earlier explanations are otherwise preserved, including a sign inconsistency in exchange 4 and the reversed slope in the first sketch in exchange 5. The later derivations use positive CV and EV for gains.*
 
 ## Contents
 

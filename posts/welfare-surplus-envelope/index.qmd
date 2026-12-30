@@ -1,7 +1,9 @@
 ---
 title: "Welfare, Surplus, and the Envelope Theorem"
+description: "How surplus measures welfare, and how the envelope theorem shows what a parameter change does to an optimized value."
 date: "2026-12-30"
 toc: true
+body-classes: no-subtitle
 categories:
   - study
 ---
