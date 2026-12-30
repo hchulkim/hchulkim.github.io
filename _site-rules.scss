@@ -33,7 +33,9 @@ a:hover { text-decoration: underline; }
 .navbar-container { max-width: var(--site-maxw); }
 
 /* ---------- Page shell --------------------------------------------------- */
-main.content, #quarto-content > main { max-width: var(--site-maxw); margin-inline: auto; }
+/* width: 100% because auto margins make a grid item shrink to fit its content,
+   which left pages with short content (Misc) narrower than the others. */
+main.content, #quarto-content > main { width: 100%; max-width: var(--site-maxw); margin-inline: auto; }
 #quarto-document-content { text-align: left; }
 
 /* ---------- Section titles: plain, Google Sites style ------------------ */

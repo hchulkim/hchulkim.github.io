@@ -4,8 +4,6 @@ toc: true
 title-block-banner: true
 page-layout: full
 body-classes: ruled-headings
-resources:
-  - travel/trips.csv
 ---
 
 ## Personal tips
@@ -18,14 +16,6 @@ resources:
 - [Slides](personal/slides.pdf)
 
 </details>
-
-## Travel map
-
-<!-- Data: travel/trips.csv (edit in Excel, save as CSV). Columns: date, city, country,
-     lat, lon, type, note, link. Map: _extensions/hchulkim/travelmap (see its README). -->
-{{< travelmap data="travel/trips.csv" unit="visit"
-    colors="Seminar/Conference:#4e79a7,Vacation:#f28e2b,Research:#59a14f,Other:#9c9c9c"
-    aliases="seminar=Seminar/Conference,conference=Seminar/Conference" >}}
 
 ## Pictures
 
