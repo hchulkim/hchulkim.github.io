@@ -8,6 +8,8 @@ categories:
   - study
 ---
 
+*This post was generated with Claude after a back-and-forth discussion with it.*
+
 ## 1. Formal Definition of Economic Rent
 
 **Economic rent** is the payment received by a factor of production in excess of the minimum payment necessary to keep that factor in its current use.
