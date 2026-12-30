@@ -1,0 +1,6530 @@
+---
+title: "Welfare in Economics — A Conversation"
+date: "2026-12-30"
+toc: true
+categories:
+  - study
+---
+
+*Private study transcript. The topic headings and speaker labels are editorial. The pasted manuscript, file requests and progress updates are omitted. Earlier explanations are preserved as given, including a sign inconsistency in exchange 4 and the reversed slope in the first sketch in exchange 5. The later derivations use positive CV and EV for gains.*
+
+## Contents
+
+1. [Welfare in the model](#exchange-1)
+2. [Formal definitions](#exchange-2)
+3. [Alternative welfare criteria](#exchange-3)
+4. [Comparing counterfactuals](#exchange-4)
+5. [Formal derivations and diagrams](#exchange-5)
+6. [From PhD micro theory to empirical welfare accounting](#exchange-6)
+7. [Hicksian demand and the substitution effect](#exchange-7)
+8. [Expected compensating variation in discrete choice](#exchange-8)
+9. [Does the result depend on partial equilibrium?](#exchange-9)
+10. [Definitions and assumptions for GE, PE, and quasilinearity](#exchange-10)
+11. [Opportunity costs at given prices](#exchange-11)
+12. [Upper and lower bounds on welfare gains](#exchange-12)
+13. [Identifying the marginal utility of income](#exchange-13)
+
+<a id="exchange-1"></a>
+
+## 1. Welfare in the model
+
+**User**
+
+in these economic models, when we say welfare, what does this mean? also why are these surplus so called welfare?:
+
+**Assistant**
+
+In economics, **welfare** usually means the value people get from an allocation of goods and resources. In applied models, researchers often make that idea concrete as **total surplus**: the value consumers place on what they consume, plus producers’ gains, minus the real resources used to produce and deliver it. It is a model-based dollar measure of how an outcome compares with another—not a complete measure of happiness or social well-being.
+
+### Why call consumer and producer surplus “welfare”?
+
+Surplus measures the gains from exchange relative to what people pay or what it costs to supply the good:
+
+- **Consumer surplus** is consumers’ willingness to pay minus what they spend.
+- **Producer surplus** is producers’ revenue minus their relevant costs.
+
+Adding these gives **private market surplus**. Under standard assumptions, a price paid by a consumer and received by a producer is a transfer between them, so it cancels in the total. The remaining change reflects gains from trade, production costs, and misallocation. That is why economists use total surplus as a practical welfare measure.
+
+### In your stylized framework
+
+Your definition is
+
+$$
+W=\sum_{t\ge1}\beta^{t-1}
+\left[S(Q_t)-f\int e_j(t)\,dj\right],
+\qquad
+S(Q)=\int_0^Q P(q)\,dq.
+$$
+
+Here, $S(Q)$ is the **total value consumers get** from consuming $Q$ avocados, represented by the area under inverse demand. Subtracting planting costs gives total surplus. The price itself does not need to be added separately: it is paid by consumers and received by growers, so it is a transfer within this accounting.
+
+The comparison $W^U-W^D$ asks how much more total surplus the model assigns to upfront access than to staggered access. Its “delay” and “misallocation” terms are a decomposition of that difference. They are called welfare losses because, under the model’s assumptions, they measure forgone total surplus—not simply lower revenue for one group.
+
+### In the full model
+
+The later welfare equation counts several groups:
+
+- **Consumers:** the consumer-surplus term, derived from the demand curve.
+- **Landowners:** the value of unplanted land, which incorporates the modeled planting and pond choices and their costs.
+- **Other suppliers:** their revenue, treated as surplus because their supply is assumed not to respond.
+- **Packers:** the margin they retain between the consumer price and the grower price.
+
+Then $W^*$ subtracts the social cost of carbon from private market welfare. So $W$ is **private market welfare as defined by the model**, while $W^*$ is the broader measure that also values the emissions externality.
+
+A few qualifications matter for interpreting the result:
+
+1. **The measure depends on the model’s scope.** For example, the text assumes the packer margin is surplus, though some of it may pay for real transport or logistics resources. If so, counting the entire margin as welfare overstates surplus.
+2. **The model uses dollars to compare groups.** Adding consumer and producer gains assumes a dollar of surplus has equal social weight regardless of who receives it. That is a common efficiency calculation, not a claim about fairness or distribution.
+3. **The US planner’s $W^{US}$ is a different objective.** It gives special weight $\psi$ to US growers’ surplus. That can favor a policy that protects domestic growers even when it lowers total surplus across consumers and producers.
+
+In short: these terms are called welfare because they are intended to measure gains and losses in economic value across the modeled participants. They are **surplus-based welfare measures**, not an all-encompassing measure of social well-being.
+
+<a id="exchange-2"></a>
+
+## 2. Formal definitions
+
+**User**
+
+give me formal def of welfare, surplus
+
+**Assistant**
+
+**Welfare** is a measure of the well-being generated by an economic allocation. In a model, it is defined by specifying whose well-being counts and how their outcomes are valued. A common criterion is **social welfare**: the sum of individuals’ utility, possibly with weights.
+
+**Surplus** is the monetary value of gains from trade or production, relative to the relevant costs. In a competitive market:
+
+$$
+\text{Total surplus}=\text{Consumer surplus}+\text{Producer surplus}.
+$$
+
+Consumer surplus is willingness to pay minus expenditure; producer surplus is revenue minus variable costs. Under the usual assumptions, total surplus measures the gains from trade and is used as a monetary measure of welfare.
+
+So, surplus is one particular way to measure welfare. It is not a universal definition of welfare: the result depends on the model’s assumptions, what costs and externalities are included, and whose gains receive weight.
+
+<a id="exchange-3"></a>
+
+## 3. Alternative welfare criteria
+
+**User**
+
+tho is there other way ppl calculate welfare in econ?
+
+**Assistant**
+
+Yes. **Total surplus is one common welfare criterion**, especially in partial-equilibrium policy analysis, but economists use several others depending on the question.
+
+- **Sum of utility:** Add people’s utilities, sometimes with different weights:
+  $$
+  W=\sum_i \omega_i U_i.
+  $$
+  The weights $\omega_i$ can reflect distributional priorities.
+
+- **Pareto criterion:** A change is an improvement if someone is better off and no one is worse off. This ranks some changes, but often cannot rank policies that create both winners and losers.
+
+- **Compensating variation (CV):** The money a person would need after a policy change to be as well off as before. Aggregate CV is often used to express welfare changes in dollars.
+
+- **Equivalent variation (EV):** The amount of money taken or given before the change that would make someone as well off as they would be after it.
+
+- **Consumer and producer surplus:** A practical dollar approximation based on demand and supply. With suitable assumptions, its change corresponds to a money-metric welfare change.
+
+- **Cost-benefit analysis:** Add monetized benefits and costs, sometimes including health, time, environmental effects, or public funds. The answer depends on how those effects are valued and whose effects are counted.
+
+In your paper, $W$ is a **money-valued aggregate surplus criterion**: it adds modeled consumer, landowner, supplier, and packer gains. $W^*$ extends that criterion by subtracting the monetized carbon externality. The U.S. planner’s $W^{US}$ uses a **weighted political objective**, since it assigns extra weight to domestic growers’ surplus.
+
+<a id="exchange-4"></a>
+
+## 4. Comparing counterfactuals
+
+**User**
+
+i think ppl usually do CV or EV in theory. why is it that we can use this surplus def to compare welfare gains, losses between counterfactual
+
+**Assistant**
+
+Yes—**CV and EV are standard ways to express welfare changes in money**, especially in consumer theory. But they are not alternatives to surplus in every setting. Under particular assumptions, changes in surplus are a convenient way to calculate the same underlying money-metric welfare change.
+
+### The connection
+
+Let $v(p,y)$ be a consumer’s indirect utility at prices $p$ and income $y$, and let $e(p,u)$ be the minimum income needed to reach utility $u$ at prices $p$.
+
+For a move from prices $p^0$ to $p^1$, with initial income $y$:
+
+$$
+CV=e(p^1,u^0)-y,
+\qquad
+EV=y-e(p^0,u^1),
+$$
+
+where $u^0=v(p^0,y)$ and $u^1=v(p^1,y)$. These are exact money measures of the utility change, using different reference points.
+
+For a small price change, both are approximately
+
+$$
+-\;q(p,y)\,dp,
+$$
+
+so integrating demand gives the familiar area under the demand curve. With **quasilinear utility**—utility linear in income—the area under ordinary demand gives the exact consumer-surplus change, so CV, EV, and the change in consumer surplus coincide.
+
+With income effects, ordinary consumer surplus generally is only an approximation to CV or EV. The exact consumer measure uses **compensated (Hicksian) demand**.
+
+### Why your model can compare counterfactuals with surplus
+
+Your stylized framework defines
+
+$$
+S(Q)=\int_0^Q P(q)\,dq.
+$$
+
+This is the gross benefit implied by inverse demand. Subtracting planting costs gives total surplus. So the difference $W^U-W^D$ compares the modeled value of the two allocations, counting both the benefits consumers receive and the real planting resources used.
+
+That comparison is valid **within the model’s welfare criterion** because both counterfactuals are evaluated using the same demand curve, costs, and discounting. It is not automatically an exact CV or EV calculation: that equivalence requires assumptions about preferences and income effects. In the full model, the consumer term $P_tQ_t/(|\alpha_x|-1)$ likewise comes from integrating the specified constant-elasticity demand curve, so its interpretation rests on that demand specification.
+
+A useful way to phrase the paper’s claim is: **“We compare counterfactuals using discounted total surplus implied by the model.”** Calling the change “welfare gains” is conventional, but the paper should state the criterion and assumptions—as your draft does—rather than imply it captures every dimension of social well-being.
+
+<a id="exchange-5"></a>
+
+## 5. Formal derivations and diagrams
+
+**User**
+
+can u show this more in detail with equation and graphs and formally
+
+**Assistant**
+
+### 1. The formal welfare measures
+
+Consider a consumer with utility $u(q,m)$, where $q$ is consumption of a good and $m$ is money (or consumption of a numeraire). The consumer faces price $p$ and income $y$.
+
+The **indirect utility function** is
+
+$$
+v(p,y)=\max_{q,m}\{u(q,m): pq+m\le y\}.
+$$
+
+It gives the highest utility the consumer can attain at the given price and income.
+
+The **expenditure function** is
+
+$$
+e(p,\bar u)=\min_{q,m}\{pq+m:u(q,m)\ge \bar u\}.
+$$
+
+It gives the minimum income needed to attain a specified utility level $\bar u$ at prices $p$.
+
+Suppose policy changes the price from $p^0$ to $p^1$, with income fixed at $y$. Define
+
+$$
+u^0=v(p^0,y), \qquad u^1=v(p^1,y).
+$$
+
+Then, using the convention that positive values mean a gain to the consumer:
+
+$$
+\boxed{CV = y-e(p^1,u^0)}
+$$
+
+is **compensating variation**: after the price change, how much money could be taken from the consumer while leaving them at their original utility $u^0$? If $CV>0$, the consumer gained from the change.
+
+$$
+\boxed{EV = e(p^0,u^1)-y}
+$$
+
+is **equivalent variation**: before the price change, how much extra money would the consumer need at the old prices to reach the new utility $u^1$? If $EV>0$, the consumer gained.
+
+CV values the change using **post-change prices**; EV values it using **pre-change prices**. They generally differ.
+
+---
+
+### 2. Why the area under demand appears
+
+Let $h(p,u)$ be **Hicksian demand**: the quantity demanded at price $p$ when the consumer is compensated just enough to hold utility fixed at $u$.
+
+Shephard’s lemma says
+
+$$
+\frac{\partial e(p,u)}{\partial p}=h(p,u).
+$$
+
+Therefore,
+
+$$
+CV
+=y-e(p^1,u^0)
+=e(p^0,u^0)-e(p^1,u^0)
+=-\int_{p^0}^{p^1}h(p,u^0)\,dp,
+$$
+
+and
+
+$$
+EV
+=e(p^0,u^1)-y
+=e(p^0,u^1)-e(p^1,u^1)
+=-\int_{p^0}^{p^1}h(p,u^1)\,dp.
+$$
+
+These are exact formulas. They say that CV and EV are areas under **compensated demand curves**, evaluated at different utility levels.
+
+#### Diagram: price falls from $p^0$ to $p^1$
+
+~~~text
+Price
+  │
+p⁰│────────────●
+  │          ╱ │
+  │   area  ╱  │   Money-metric gain is an area
+  │        ╱   │   under compensated demand.
+p¹│──────●     │
+  │      │     │
+  └──────┴─────┴──────── Quantity
+        q(p⁰) q(p¹)
+~~~
+
+The diagram is schematic: for exact CV or EV, the curve must be the relevant **Hicksian** demand curve. Ordinary, uncompensated demand changes quantity while income is fixed, so its area is not generally exact.
+
+---
+
+### 3. When ordinary consumer surplus is exact
+
+Suppose preferences are **quasilinear**:
+
+$$
+u(q,m)=g(q)+m,
+$$
+
+where $g'(q)>0$ and $g''(q)<0$. The consumer chooses $q$ to maximize
+
+$$
+g(q)+y-pq.
+$$
+
+The first-order condition is
+
+$$
+g'(q)=p.
+$$
+
+This choice does not depend on income, so there are no income effects for $q$. Define inverse demand by $p(q)=g'(q)$. Gross benefit from consuming $Q$ is
+
+$$
+B(Q)=\int_0^Q p(q)\,dq.
+$$
+
+At price $p$, consumer surplus is
+
+$$
+CS(p)=B(Q(p))-pQ(p).
+$$
+
+For a price change, the **change in consumer surplus equals both CV and EV**, as long as the consumer remains in the interior of this quasilinear problem:
+
+$$
+\boxed{\Delta CS=CV=EV.}
+$$
+
+For a price decrease, the gain is the area between the original and new prices and the demand curve:
+
+~~~text
+Price
+  │
+p⁰│───────────────  Original price
+  │██████████╲
+  │██████████ ╲      Shaded area = increase in
+p¹│─────────────╲    consumer surplus = CV = EV
+  │              ╲
+  └────────────────── Quantity
+           Demand
+~~~
+
+With income effects, the ordinary demand curve can shift as real income changes. Then its area is generally an approximation, while CV and EV remain exactly defined by the expenditure function.
+
+---
+
+### 4. Producer surplus and total surplus
+
+For a competitive producer with output $Q$, inverse supply $P_S(q)$, and market price $p$, producer surplus is
+
+$$
+PS(p)=pQ-\int_0^Q P_S(q)\,dq.
+$$
+
+The first term is revenue; the integral is variable cost under the competitive supply assumptions. Producer surplus is the area above supply and below price:
+
+~~~text
+Price
+  │
+p │───────────────
+  │██████████╱
+  │█████████ ╱      Producer surplus
+  │         ╱ Supply
+  └─────────┴──────── Quantity
+            Q
+~~~
+
+Adding consumer and producer surplus gives
+
+$$
+TS=CS+PS.
+$$
+
+In the standard competitive partial-equilibrium model, this is equivalent to
+
+$$
+TS
+=
+\underbrace{\int_0^Q P_D(q)\,dq}_{\text{gross willingness to pay}}
+-
+\underbrace{\int_0^Q P_S(q)\,dq}_{\text{variable resource cost}}.
+$$
+
+The market price payment cancels: it is a payment by consumers and revenue to producers. This is why total surplus can measure the **net gains from trade**, rather than counting the same payment as both a consumer cost and a producer benefit.
+
+If there are fixed or irreversible investment costs $F$, subtract them too:
+
+$$
+TS
+=
+\int_0^Q P_D(q)\,dq
+-
+\text{variable resource costs}
+-
+F.
+$$
+
+---
+
+### 5. Applying this to your stylized avocado model
+
+Your draft assumes linear inverse demand:
+
+$$
+P(Q)=\bar p-\phi Q.
+$$
+
+The gross value to consumers from total quantity $Q$ is
+
+$$
+S(Q)=\int_0^Q P(q)\,dq
+=\bar p Q-\frac{\phi}{2}Q^2.
+$$
+
+If planting a parcel costs $f$, and $N_t$ parcels plant in period $t$, your period-$t$ total surplus is
+
+$$
+TS_t=S(Q_t)-fN_t
+=\bar p Q_t-\frac{\phi}{2}Q_t^2-fN_t.
+$$
+
+Discounting across periods gives
+
+$$
+W=\sum_{t\ge1}\beta^{t-1}
+\left[
+\bar p Q_t-\frac{\phi}{2}Q_t^2-fN_t
+\right].
+$$
+
+This is a **total-surplus criterion**: it evaluates the consumer value of avocado output and subtracts the planting resource cost. The expression is not automatically CV or EV. It is the model’s way of summing gross benefits and costs. With quasilinear preferences and the model’s demand curve, the consumer-benefit term corresponds to the appropriate money-metric consumer value.
+
+#### Comparing the two access regimes
+
+Let $U$ denote upfront access and $D$ staggered access. The welfare comparison is
+
+$$
+\Delta W=W^U-W^D
+=
+\sum_{t\ge1}\beta^{t-1}
+\left[
+S(Q_t^U)-S(Q_t^D)
+-f(N_t^U-N_t^D)
+\right].
+$$
+
+It is a valid comparison under the model if both counterfactuals use the **same** demand curve, cost definition, discount factor, and accounting boundary. A positive $\Delta W$ says the upfront-access allocation has greater modeled total surplus.
+
+For linear demand, the surplus loss from an output gap has a clear geometric interpretation. If the relevant output difference is $Q^D-Q^U$, the triangle-shaped deadweight loss is
+
+$$
+\frac{\phi}{2}(Q^D-Q^U)^2.
+$$
+
+That is the area between marginal willingness to pay and the relevant marginal cost over the output that differs across allocations. In your decomposition, the quadratic term
+
+$$
+\frac{\phi}{2(1-\beta)}(Q_2^D-Q^U)^2
+$$
+
+is the discounted version of this kind of price-and-quantity distortion, given the framework’s timing and normalization. The other terms account for the composition of entrants and delayed production.
+
+---
+
+### 6. What to say formally in the paper
+
+A precise description could be:
+
+> We evaluate each counterfactual using discounted total surplus: the area under inverse demand, net of planting costs. Under the model’s demand and cost assumptions, this measures the aggregate gains from consumption and production in the modeled markets. It is a surplus-based welfare criterion; it need not equal compensating or equivalent variation when income effects are present.
+
+For the full model, add that $W^*$ also subtracts the monetized carbon externality. That makes the criterion broader than private market surplus, while still depending on the model’s assumptions about who is counted and how each effect is valued.
+
+<a id="exchange-6"></a>
+
+## 6. From PhD micro theory to empirical welfare accounting
+
+**User**
+
+Okay let's summarize and go step by step in detail as in PhD level. I did take PhD micro but want to understand more deeply. So start by def of welfare, how it'/ constructed and talk about CV and EV related to CS since I think that'/ how ppl usually connect. And then say how in lot of empiricalpaper we usually due this CS+PS+externality or gov rev as welfare and use changes to interpret gains/losses instead of doing CV ev
+
+**Assistant**
+
+I think the best way to understand this at the PhD micro level is to start from **individual preferences**, construct a measure of individual welfare, establish the relationship between CV, EV, and consumer surplus, and then move to aggregate welfare accounting in empirical IO, trade, public economics, and environmental economics.
+
+The fundamental question is:
+
+> Under what assumptions can we interpret changes in consumer surplus, producer surplus, government revenue, and external damages as changes in social welfare?
+
+There is a formal microfoundation for doing this, but there are also normative assumptions involved in aggregation.
+
+---
+
+### 1. What is welfare?
+
+#### 1.1. Individual welfare
+
+Consider an economy with $I$ individuals indexed by $i$, each with preferences $\succeq_i$ over consumption bundles $x_i\in\mathbb R_+^L$.
+
+Under the usual assumptions on preferences, there exists a utility representation
+
+$$
+x_i\succeq_i x_i'
+\iff
+u_i(x_i)\geq u_i(x_i').
+$$
+
+Consider two economic allocations, $A$ and $B$.
+
+Individual $i$ experiences a welfare improvement moving from $A$ to $B$ if
+
+$$
+\boxed{
+u_i(x_i^B)>u_i(x_i^A).
+}
+$$
+
+This is the most fundamental notion of individual welfare in standard consumer theory.
+
+An allocation improves an individual's welfare if the individual prefers that allocation.
+
+However, recall that utility is ordinal. For any strictly increasing transformation $f_i$,
+
+$$
+\tilde u_i(x_i)=f_i(u_i(x_i))
+$$
+
+represents exactly the same preferences.
+
+Consequently, while the sign of
+
+$$
+u_i(x_i^B)-u_i(x_i^A)
+$$
+
+is meaningful, its magnitude generally has no intrinsic interpretation.
+
+For example, suppose
+
+$$
+u_i(x_i^A)=10,\qquad u_i(x_i^B)=20.
+$$
+
+We cannot conclude that individual $i$ is twice as well off under allocation $B$.
+
+This creates a fundamental problem for applied welfare analysis. We want to quantify **how much better off** someone is under a counterfactual policy.
+
+This motivates money-metric welfare measures.
+
+---
+
+#### 1.2. Social welfare
+
+Suppose an allocation $A$ generates a vector of individual utilities
+
+$$
+\mathbf U^A=
+\left(
+u_1^A,\ldots,u_I^A
+\right).
+$$
+
+A social welfare function aggregates individual welfare into a social objective:
+
+$$
+\boxed{
+W(A)=\mathcal W(u_1^A,\ldots,u_I^A).
+}
+$$
+
+Usually, we impose that
+
+$$
+\frac{\partial\mathcal W}{\partial u_i}\geq 0.
+$$
+
+Several conventional examples are:
+
+| Welfare criterion | Social welfare function |
+|---|---|
+| Utilitarian | $\displaystyle W=\sum_i u_i$ |
+| Weighted utilitarian | $\displaystyle W=\sum_i\omega_i u_i$ |
+| Rawlsian | $\displaystyle W=\min_i u_i$ |
+| Nash welfare | $\displaystyle W=\prod_i (u_i-\bar u_i)$ |
+
+These require appropriate cardinalization and interpersonal comparisons of utility.
+
+A more fundamental criterion that avoids such comparisons is the **Pareto criterion**.
+
+Allocation $B$ Pareto dominates allocation $A$ if
+
+$$
+u_i^B\geq u_i^A \quad \forall i
+$$
+
+with strict inequality for at least one individual.
+
+But most interesting economic policies generate both winners and losers.
+
+For example, in your avocado paper, earlier trade liberalization might generate:
+
+- Gains for US consumers.
+- Losses for Californian growers.
+- Gains for some Mexican growers.
+- Losses for incumbent Mexican exporters.
+- Environmental damages from deforestation.
+
+The Pareto criterion alone cannot rank these allocations when some individuals lose.
+
+We therefore need both a way to measure individual gains and losses and a criterion for aggregating them.
+
+These are two distinct theoretical problems.
+
+---
+
+### 2. Money-metric measures of individual welfare
+
+#### 2.1. Consumer utility maximization
+
+Consider the standard utility maximization problem:
+
+$$
+\max_{x\geq0}u(x)
+$$
+
+subject to
+
+$$
+p\cdot x\leq y,
+$$
+
+where $p$ is a vector of prices and $y$ is income.
+
+Define the Marshallian demand function
+
+$$
+x(p,y)
+=
+\arg\max_{x}
+\{u(x):p\cdot x\leq y\}.
+$$
+
+The associated indirect utility function is
+
+$$
+\boxed{
+v(p,y)=u(x(p,y)).
+}
+$$
+
+Now consider the dual expenditure minimization problem:
+
+$$
+\min_{x\geq0}p\cdot x
+$$
+
+subject to
+
+$$
+u(x)\geq\bar u.
+$$
+
+Define Hicksian demand as
+
+$$
+h(p,\bar u)
+=
+\arg\min_x
+\{p\cdot x:u(x)\geq\bar u\}.
+$$
+
+The associated expenditure function is
+
+$$
+\boxed{
+e(p,\bar u)=p\cdot h(p,\bar u).
+}
+$$
+
+Recall the key duality identities:
+
+$$
+e(p,v(p,y))=y,
+$$
+
+$$
+v(p,e(p,u))=u,
+$$
+
+and
+
+$$
+h(p,v(p,y))=x(p,y).
+$$
+
+These identities allow us to translate utility levels into monetary units.
+
+---
+
+#### 2.2. Money-metric utility
+
+Choose a reference price vector $p^r$.
+
+Define money-metric utility as
+
+$$
+\boxed{
+\mu(p^r;p,y)=e(p^r,v(p,y)).
+}
+$$
+
+This answers the following question:
+
+> At reference prices $p^r$, how much income would the individual need to achieve their current level of utility?
+
+Because the expenditure function is increasing in utility,
+
+$$
+v(p^B,y^B)>v(p^A,y^A)
+$$
+
+if and only if
+
+$$
+e(p^r,v(p^B,y^B))
+>
+e(p^r,v(p^A,y^A)).
+$$
+
+Therefore, we can measure individual welfare changes in dollars:
+
+$$
+\boxed{
+\Delta\mu(p^r)
+=
+e(p^r,u^B)-e(p^r,u^A).
+}
+$$
+
+An important advantage of this measure is that it is invariant to strictly increasing transformations of the original utility representation.
+
+The remaining question is which reference prices to use.
+
+This gives rise to compensating variation and equivalent variation.
+
+---
+
+### 3. Compensating variation and equivalent variation
+
+Suppose a policy changes the economic environment from
+
+$$
+(p^0,y^0)\longrightarrow(p^1,y^1).
+$$
+
+Define
+
+$$
+u^0=v(p^0,y^0),
+$$
+
+$$
+u^1=v(p^1,y^1).
+$$
+
+Throughout, I use the convention that positive CV and EV indicate welfare gains.
+
+#### 3.1. Compensating variation (CV)
+
+Compensating variation evaluates welfare changes at **new prices**.
+
+Formally,
+
+$$
+\boxed{
+CV=e(p^1,u^1)-e(p^1,u^0).
+}
+$$
+
+By duality,
+
+$$
+\boxed{
+CV=y^1-e(p^1,u^0).
+}
+$$
+
+Equivalently,
+
+$$
+v(p^1,y^1-CV)=v(p^0,y^0).
+$$
+
+The economic interpretation is:
+
+> After implementing the policy, how much money could we take away from the consumer while leaving them as well off as before?
+
+For a beneficial policy, this is the consumer's willingness to pay to obtain the policy.
+
+---
+
+#### 3.2. Equivalent variation (EV)
+
+Equivalent variation evaluates welfare changes at **original prices**.
+
+Formally,
+
+$$
+\boxed{
+EV=e(p^0,u^1)-e(p^0,u^0).
+}
+$$
+
+By duality,
+
+$$
+\boxed{
+EV=e(p^0,u^1)-y^0.
+}
+$$
+
+Equivalently,
+
+$$
+v(p^0,y^0+EV)=v(p^1,y^1).
+$$
+
+The economic interpretation is:
+
+> Before implementing the policy, how much additional income would give the consumer the same utility as implementing the policy?
+
+For a beneficial policy, this is the compensation the consumer would require to forgo the policy.
+
+---
+
+#### 3.3. Relationship between CV and EV
+
+Both measures quantify the same underlying preference improvement, evaluated at different reference prices.
+
+| | CV | EV |
+|---|---|---|
+| Reference prices | $p^1$ | $p^0$ |
+| Reference environment | After policy | Before policy |
+| Formula | $e(p^1,u^1)-e(p^1,u^0)$ | $e(p^0,u^1)-e(p^0,u^0)$ |
+| Interpretation for a gain | Willingness to pay for policy | Compensation to forgo policy |
+
+In general,
+
+$$
+CV\neq EV.
+$$
+
+However, both measures identify the direction of the individual welfare change:
+
+$$
+CV>0
+\iff EV>0
+\iff u^1>u^0.
+$$
+
+The difference in magnitudes arises because the purchasing power of money changes with prices.
+
+---
+
+### 4. Connecting CV and EV to consumer surplus
+
+This is the crucial theoretical connection.
+
+For simplicity, consider one good of interest $q$, such as avocados, and a composite numeraire good $m$.
+
+Suppose the policy decreases the avocado price:
+
+$$
+p^1<p^0,
+$$
+
+holding nominal income $y$ fixed.
+
+Other prices are normalized to one and held constant.
+
+#### 4.1. CV as an integral of Hicksian demand
+
+Recall that
+
+$$
+CV=e(p^0,u^0)-e(p^1,u^0).
+$$
+
+By the fundamental theorem of calculus,
+
+$$
+CV=
+\int_{p^1}^{p^0}
+\frac{\partial e(p,u^0)}{\partial p}\,dp.
+$$
+
+By Shephard's lemma,
+
+$$
+\frac{\partial e(p,u)}{\partial p}=h(p,u).
+$$
+
+Therefore,
+
+$$
+\boxed{
+CV=\int_{p^1}^{p^0}h(p,u^0)\,dp.
+}
+$$
+
+CV is the area under the Hicksian demand curve holding utility at its initial level.
+
+---
+
+#### 4.2. EV as an integral of Hicksian demand
+
+Similarly,
+
+$$
+EV=e(p^0,u^1)-e(p^1,u^1).
+$$
+
+Applying Shephard's lemma again,
+
+$$
+\boxed{
+EV=\int_{p^1}^{p^0}h(p,u^1)\,dp.
+}
+$$
+
+EV is the area under the Hicksian demand curve holding utility at its final level.
+
+---
+
+#### 4.3. Marshallian consumer surplus
+
+Conventionally, consumer surplus at price $p$ is defined as
+
+$$
+CS(p,y)=\int_p^\infty q(s,y)\,ds,
+$$
+
+where $q(p,y)$ is Marshallian demand, assuming the integral exists.
+
+Equivalently, using inverse demand $P(q,y)$,
+
+$$
+\boxed{
+CS(p,y)=
+\underbrace{\int_0^{Q}P(q,y)\,dq}_{\text{gross willingness to pay}}
+-
+\underbrace{pQ}_{\text{expenditure}}.
+}
+$$
+
+The change in consumer surplus following a price decrease is
+
+$$
+\boxed{
+\Delta CS=\int_{p^1}^{p^0}q(p,y)\,dp.
+}
+$$
+
+We now have three closely related objects:
+
+$$
+\begin{aligned}
+CV
+&=\int_{p^1}^{p^0}h(p,u^0)\,dp,\\[6pt]
+\Delta CS
+&=\int_{p^1}^{p^0}q(p,y)\,dp,\\[6pt]
+EV
+&=\int_{p^1}^{p^0}h(p,u^1)\,dp.
+\end{aligned}
+$$
+
+The difference is entirely in **which demand curve we integrate**.
+
+| Measure | Demand curve | What is held fixed? |
+|---|---|---|
+| CV | Hicksian | Initial utility |
+| $\Delta CS$ | Marshallian | Nominal income |
+| EV | Hicksian | Final utility |
+
+The distinction arises from income effects.
+
+---
+
+### 5. Why do CV, EV, and CS differ?
+
+Recall the Slutsky equation:
+
+$$
+\boxed{
+\frac{\partial q(p,y)}{\partial p}
+=
+\frac{\partial h(p,u)}{\partial p}
+-
+q(p,y)\frac{\partial q(p,y)}{\partial y}.
+}
+$$
+
+Or equivalently,
+
+$$
+\underbrace{\frac{\partial q}{\partial p}}_{\text{total effect}}
+=
+\underbrace{\frac{\partial h}{\partial p}}_{\text{substitution effect}}
+-
+\underbrace{q\frac{\partial q}{\partial y}}_{\text{income effect}}.
+$$
+
+For a normal good,
+
+$$
+\frac{\partial q}{\partial y}>0.
+$$
+
+A decrease in price increases demand through two channels:
+
+1. The good becomes relatively cheaper.
+2. The consumer becomes effectively richer.
+
+Hicksian demand isolates the substitution effect, while Marshallian demand captures both.
+
+For a normal good and a price decrease, at intermediate prices $p\in[p^1,p^0]$,
+
+$$
+h(p,u^0)\leq q(p,y)\leq h(p,u^1).
+$$
+
+Integrating gives
+
+$$
+\boxed{
+CV\leq \Delta CS\leq EV.
+}
+$$
+
+##### A numerical example using Cobb–Douglas preferences
+
+Suppose
+
+$$
+u(q,m)=q^{1/2}m^{1/2}.
+$$
+
+The budget constraint is
+
+$$
+pq+m=y.
+$$
+
+Marshallian demand is
+
+$$
+q(p,y)=\frac{y}{2p}.
+$$
+
+Indirect utility is
+
+$$
+v(p,y)=\frac{y}{2\sqrt p}.
+$$
+
+The expenditure function is
+
+$$
+e(p,u)=2u\sqrt p.
+$$
+
+Hicksian demand is
+
+$$
+h(p,u)=\frac{u}{\sqrt p}.
+$$
+
+Suppose
+
+$$
+y=100,\qquad p^0=4,\qquad p^1=1.
+$$
+
+Then
+
+$$
+u^0=25,\qquad u^1=50.
+$$
+
+We obtain
+
+$$
+CV=100-2(25)\sqrt{1}=50,
+$$
+
+$$
+EV=2(50)\sqrt{4}-100=100,
+$$
+
+and
+
+$$
+\Delta CS
+=
+\int_1^4\frac{50}{p}\,dp
+=50\ln 4
+\approx69.31.
+$$
+
+The three demand curves underlying these calculations are:
+
+| Price | $h(p,u^0)$ | $q(p,100)$ | $h(p,u^1)$ |
+|---:|---:|---:|---:|
+| 1 | 25.00 | 50.00 | 50.00 |
+| 2 | 17.68 | 25.00 | 35.36 |
+| 3 | 14.43 | 16.67 | 28.87 |
+| 4 | 12.50 | 12.50 | 25.00 |
+
+Hence,
+
+$$
+\boxed{
+\underbrace{50}_{CV}
+<
+\underbrace{69.31}_{\Delta CS}
+<
+\underbrace{100}_{EV}.
+}
+$$
+
+This example illustrates that consumer surplus can differ substantially from exact money-metric welfare measures when income effects are large.
+
+---
+
+### 6. When is consumer surplus an exact welfare measure?
+
+This is where **quasilinear preferences** enter applied microeconomics.
+
+#### 6.1. Quasilinear utility
+
+Suppose the consumer has preferences
+
+$$
+\boxed{
+u(q,m)=B(q)+m,
+}
+$$
+
+where
+
+$$
+B'(q)>0,\qquad B''(q)<0.
+$$
+
+The consumer solves
+
+$$
+\max_{q,m}B(q)+m
+$$
+
+subject to
+
+$$
+pq+m\leq y.
+$$
+
+Substituting the budget constraint gives
+
+$$
+\max_q B(q)+y-pq.
+$$
+
+Assuming an interior solution, the first-order condition is
+
+$$
+B'(q)=p.
+$$
+
+Consequently,
+
+$$
+q(p)=(B')^{-1}(p).
+$$
+
+Notice that
+
+$$
+\boxed{
+\frac{\partial q(p,y)}{\partial y}=0.
+}
+$$
+
+There are no income effects on avocado consumption over the relevant range.
+
+The inverse demand function is precisely marginal utility expressed in dollars:
+
+$$
+\boxed{
+P(q)=B'(q).
+}
+$$
+
+Normalizing $B(0)=0$,
+
+$$
+\boxed{
+B(Q)=\int_0^Q P(q)\,dq.
+}
+$$
+
+This provides the microfoundation for interpreting the area under inverse demand as gross consumption benefits.
+
+---
+
+#### 6.2. Deriving consumer surplus from indirect utility
+
+The indirect utility function is
+
+$$
+v(p,y)
+=
+B(q(p))+y-pq(p).
+$$
+
+Rearranging,
+
+$$
+v(p,y)
+=
+y+
+\underbrace{
+\left[B(q(p))-pq(p)\right]
+}_{CS(p)}.
+$$
+
+Therefore,
+
+$$
+\boxed{
+v(p,y)=y+CS(p).
+}
+$$
+
+This is probably the most important equation for understanding the connection between consumer surplus and welfare.
+
+Under quasilinear utility, consumer surplus is the component of indirect utility attributable to participation in the market, measured in units of the numeraire.
+
+Holding income fixed,
+
+$$
+\begin{aligned}
+\Delta v
+&=v(p^1,y)-v(p^0,y)\\
+&=CS(p^1)-CS(p^0).
+\end{aligned}
+$$
+
+Thus,
+
+$$
+\boxed{\Delta v=\Delta CS.}
+$$
+
+---
+
+#### 6.3. Proving that CV = EV = change in CS
+
+Using the expenditure function identity
+
+$$
+v(p,e(p,u))=u,
+$$
+
+and our quasilinear indirect utility,
+
+$$
+e(p,u)+CS(p)=u.
+$$
+
+Therefore,
+
+$$
+\boxed{
+e(p,u)=u-CS(p).
+}
+$$
+
+Now calculate compensating variation:
+
+$$
+\begin{aligned}
+CV
+&=e(p^1,u^1)-e(p^1,u^0)\\
+&=[u^1-CS(p^1)]-[u^0-CS(p^1)]\\
+&=u^1-u^0.
+\end{aligned}
+$$
+
+Similarly,
+
+$$
+\begin{aligned}
+EV
+&=e(p^0,u^1)-e(p^0,u^0)\\
+&=[u^1-CS(p^0)]-[u^0-CS(p^0)]\\
+&=u^1-u^0.
+\end{aligned}
+$$
+
+Since nominal income is fixed,
+
+$$
+\boxed{
+CV=EV=\Delta CS=\Delta v.
+}
+$$
+
+##### Proposition 1
+
+Suppose preferences are quasilinear in a numeraire good, the relevant choices are interior, and nominal income is unchanged. Then the change in Marshallian consumer surplus is an exact money-metric measure of individual welfare change.
+
+This is the formal justification for computing consumer surplus instead of separately computing CV or EV in many empirical models.
+
+---
+
+#### 6.4. What if preferences are not quasilinear?
+
+Even with income effects, changes in consumer surplus can provide a first-order approximation to CV and EV.
+
+Consider a small price increase $dp$.
+
+By Roy's identity,
+
+$$
+\frac{\partial v(p,y)}{\partial p}
+=
+-q(p,y)\frac{\partial v(p,y)}{\partial y}.
+$$
+
+Consequently,
+
+$$
+\frac{dv}{v_y}=-q(p,y)\,dp.
+$$
+
+Meanwhile,
+
+$$
+dCS=-q(p,y)\,dp.
+$$
+
+Therefore,
+
+$$
+\boxed{
+dCV=dEV=dCS=-q(p,y)\,dp.
+}
+$$
+
+All three measures coincide locally to first order.
+
+For a finite but small price change $\Delta p$, a second-order expansion gives
+
+$$
+\Delta CS-CV
+=
+\frac{1}{2}q q_y(\Delta p)^2
++o((\Delta p)^2),
+$$
+
+and
+
+$$
+EV-\Delta CS
+=
+\frac{1}{2}q q_y(\Delta p)^2
++o((\Delta p)^2),
+$$
+
+where demand and its income derivative are evaluated at the initial equilibrium.
+
+The approximation error depends on:
+
+- The magnitude of the income effect.
+- The magnitude of the price change.
+- The consumption level of the good.
+
+This is especially relevant to your avocado setting. Avocados plausibly represent a small expenditure share for many households, making negligible income effects a potentially reasonable approximation.
+
+But a small expenditure share is an economic justification for the approximation. It does not mathematically establish quasilinearity.
+
+---
+
+### 7. Moving from consumer welfare to social welfare
+
+So far, we have established how to measure consumer welfare.
+
+But a policy changes much more than consumer prices. It also changes:
+
+- Firm profits.
+- Labor income.
+- Government revenue.
+- Resource allocation.
+- Environmental damages.
+
+How do we aggregate these?
+
+The cleanest way is to derive social welfare directly from household utility while recognizing that households ultimately own firms and receive transfers.
+
+#### 7.1. An economy with consumers and firms
+
+Suppose there are $I$ consumers and $J$ firms.
+
+Each consumer has quasilinear preferences
+
+$$
+u_i(q_i,m_i)=B_i(q_i)+m_i.
+$$
+
+Consumer $i$ has:
+
+- Exogenous numeraire income $y_i$.
+- Ownership share $\theta_{ij}$ in firm $j$.
+- Government transfers $T_i$.
+
+Their budget constraint is
+
+$$
+pq_i+m_i
+\leq
+y_i+\sum_j\theta_{ij}\pi_j+T_i.
+$$
+
+Assume all firm profits accrue to households in the welfare calculation:
+
+$$
+\sum_i\theta_{ij}=1.
+$$
+
+Substituting the budget constraint,
+
+$$
+u_i
+=
+B_i(q_i)-pq_i
++y_i
++\sum_j\theta_{ij}\pi_j
++T_i.
+$$
+
+At optimal consumption,
+
+$$
+\boxed{
+v_i=CS_i+y_i+\sum_j\theta_{ij}\pi_j+T_i.
+}
+$$
+
+This is particularly important.
+
+The producer side enters individual welfare through the income households receive from owning firms.
+
+---
+
+#### 7.2. Aggregating individual utility
+
+Suppose we adopt an equally weighted utilitarian welfare criterion using these quasilinear utility representations:
+
+$$
+W=\sum_i v_i.
+$$
+
+Substituting,
+
+$$
+W=
+\sum_i CS_i
++
+\sum_i y_i
++
+\sum_i\sum_j\theta_{ij}\pi_j
++
+\sum_iT_i.
+$$
+
+Since
+
+$$
+\sum_i\theta_{ij}=1,
+$$
+
+we have
+
+$$
+\sum_i\sum_j\theta_{ij}\pi_j
+=
+\sum_j\pi_j.
+$$
+
+Suppose government revenue is rebated lump-sum:
+
+$$
+\sum_iT_i=GR.
+$$
+
+Therefore,
+
+$$
+W=
+\sum_iCS_i+
+\sum_j\pi_j+
+GR+
+\sum_i y_i.
+$$
+
+If exogenous incomes are unchanged across counterfactuals, the final term cancels.
+
+Hence, up to a policy-invariant constant,
+
+$$
+\boxed{
+W=CS+\Pi+GR.
+}
+$$
+
+Taking differences,
+
+$$
+\boxed{
+\Delta W=\Delta CS+\Delta\Pi+\Delta GR.
+}
+$$
+
+**This is the microfoundation for the welfare accounting formula frequently used in empirical IO, trade, and public economics.**
+
+It follows from aggregating household utility under specific assumptions.
+
+---
+
+### 8. Why producer surplus enters welfare
+
+#### 8.1. Producer surplus versus profit
+
+Consider a firm with cost function
+
+$$
+C(q)=F+VC(q).
+$$
+
+Its economic profit is
+
+$$
+\pi=pq-VC(q)-F.
+$$
+
+Conventional short-run producer surplus is
+
+$$
+PS=pq-VC(q).
+$$
+
+Therefore,
+
+$$
+\boxed{
+PS=\pi+F.
+}
+$$
+
+If fixed costs do not change across counterfactuals,
+
+$$
+\Delta PS=\Delta\pi.
+$$
+
+However, if the policy changes entry or investment, fixed costs must be included in welfare accounting:
+
+$$
+\boxed{
+\Delta\pi=\Delta PS-\Delta F.
+}
+$$
+
+This matters enormously in your avocado paper because planting and pond investments are endogenous.
+
+The difference between the two counterfactuals includes the resources used to establish new orchards.
+
+Simply comparing operating producer surplus would omit this channel.
+
+---
+
+### 9. Why do prices cancel in aggregate welfare?
+
+Consider a simple market with consumption $Q$, price $p$, gross consumption benefit $B(Q)$, and total production cost $C(Q)$.
+
+Consumer surplus is
+
+$$
+CS=B(Q)-pQ.
+$$
+
+Producer profit is
+
+$$
+\Pi=pQ-C(Q).
+$$
+
+Adding these gives
+
+$$
+\begin{aligned}
+W
+&=CS+\Pi\\
+&=B(Q)-pQ+pQ-C(Q)\\
+&=B(Q)-C(Q).
+\end{aligned}
+$$
+
+Therefore,
+
+$$
+\boxed{
+W=
+\underbrace{\int_0^Q P_D(q)\,dq}_{\text{gross consumption benefits}}
+-
+\underbrace{C(Q)}_{\text{resource costs}}.
+}
+$$
+
+If $C(0)=0$, we can write
+
+$$
+\boxed{
+W=\int_0^Q
+\left[P_D(q)-MC(q)\right]dq.
+}
+$$
+
+This gives two equivalent ways to calculate welfare:
+
+##### Approach 1. Surplus accounting
+
+$$
+W=CS+\Pi.
+$$
+
+##### Approach 2. Resource accounting
+
+$$
+W=\text{Gross consumption benefits}-\text{Resource costs}.
+$$
+
+Both yield the same result under the assumptions above.
+
+The first approach is particularly useful when we care about the distribution of gains and losses across market participants.
+
+The second approach is particularly useful when we want to understand economic efficiency.
+
+##### Numerical example
+
+Suppose a consumer values an avocado at \$5, its production requires \$2 worth of resources, and it sells for \$3.
+
+| Component | Value |
+|---|---:|
+| Gross consumer benefit | \$5 |
+| Consumer expenditure | \$3 |
+| Consumer surplus | \$2 |
+| Producer revenue | \$3 |
+| Production cost | \$2 |
+| Producer profit | \$1 |
+| **Total welfare** | **\$3** |
+
+Now suppose the price increases to \$4, holding quantity and costs fixed.
+
+| Component | Price = \$3 | Price = \$4 | Change |
+|---|---:|---:|---:|
+| Consumer surplus | \$2 | \$1 | −\$1 |
+| Producer profit | \$1 | \$2 | +\$1 |
+| **Total welfare** | **\$3** | **\$3** | **\$0** |
+
+The price change redistributes surplus between consumers and producers.
+
+Under equal dollar weights, aggregate welfare is unchanged.
+
+This is precisely why a higher export price or higher export revenue does not necessarily imply higher aggregate welfare.
+
+---
+
+### 10. Why government revenue enters welfare
+
+Suppose the government imposes a per-unit tax $\tau$.
+
+Consumers pay $p_c$, producers receive $p_p$, and
+
+$$
+p_c=p_p+\tau.
+$$
+
+Consumer surplus is
+
+$$
+CS=B(Q)-p_cQ.
+$$
+
+Producer profit is
+
+$$
+\Pi=p_pQ-C(Q).
+$$
+
+Government revenue is
+
+$$
+GR=\tau Q.
+$$
+
+Adding everything,
+
+$$
+\begin{aligned}
+W
+&=CS+\Pi+GR\\
+&=B(Q)-p_cQ+p_pQ-C(Q)+\tau Q\\
+&=B(Q)-C(Q).
+\end{aligned}
+$$
+
+Therefore,
+
+$$
+\boxed{
+W=CS+\Pi+GR.
+}
+$$
+
+Government revenue enters because tax payments are transfers from private agents to the government, assuming revenue has a social value of one dollar per dollar collected.
+
+If we omitted government revenue, we would incorrectly treat tax payments as resources destroyed.
+
+The tax can still generate welfare losses through its effect on equilibrium quantities.
+
+Formally,
+
+$$
+\frac{dW}{d\tau}
+=
+[B'(Q)-C'(Q)]\frac{dQ}{d\tau}.
+$$
+
+Under competitive equilibrium,
+
+$$
+B'(Q)-C'(Q)=\tau.
+$$
+
+Hence,
+
+$$
+\boxed{
+\frac{dW}{d\tau}
+=
+\tau\frac{dQ}{d\tau}.
+}
+$$
+
+Since typically
+
+$$
+\frac{dQ}{d\tau}<0,
+$$
+
+a positive tax creates a marginal welfare loss in an otherwise undistorted market.
+
+If raising government funds elsewhere is distortionary, or revenue finances public goods, the appropriate social value of government revenue may differ from one.
+
+---
+
+### 11. Why externalities enter welfare
+
+Suppose production generates emissions $E$, causing monetized environmental damages $D(E)$.
+
+Individual utility becomes
+
+$$
+u_i=B_i(q_i)+m_i-D_i(E).
+$$
+
+Aggregating,
+
+$$
+W=
+CS+\Pi+GR-\sum_iD_i(E).
+$$
+
+Define aggregate damages as
+
+$$
+D(E)=\sum_iD_i(E).
+$$
+
+Then
+
+$$
+\boxed{
+W=CS+\Pi+GR-D(E).
+}
+$$
+
+Equivalently,
+
+$$
+\boxed{
+W=B(Q)-C(Q)-D(E).
+}
+$$
+
+If emissions are a function of output,
+
+$$
+E=E(Q),
+$$
+
+the social planner solves
+
+$$
+\max_Q B(Q)-C(Q)-D(E(Q)).
+$$
+
+The first-order condition is
+
+$$
+B'(Q)=C'(Q)+D'(E)E'(Q).
+$$
+
+Or
+
+$$
+\boxed{
+MB=MPC+MED=MSC.
+}
+$$
+
+This is the conventional social efficiency condition.
+
+In your avocado model, if carbon damages are linear,
+
+$$
+D(E)=SCC\times E,
+$$
+
+so
+
+$$
+\boxed{
+W=CS+\Pi+GR-SCC\times E.
+}
+$$
+
+The environmental term captures welfare consequences experienced by people who may never participate in the avocado market.
+
+---
+
+### 12. Why empirical papers typically calculate surplus changes instead of CV and EV
+
+We can now answer your original question more precisely.
+
+#### 12.1. Under quasilinearity, they are equivalent
+
+Suppose policy changes prices, firm profits, and government transfers.
+
+Define household $i$'s total income as
+
+$$
+Y_i=y_i+\sum_j\theta_{ij}\pi_j+T_i.
+$$
+
+Their indirect utility is
+
+$$
+v_i=Y_i+CS_i.
+$$
+
+Under quasilinearity,
+
+$$
+CV_i=EV_i=\Delta v_i.
+$$
+
+Therefore,
+
+$$
+CV_i=EV_i
+=
+\Delta CS_i+
+\sum_j\theta_{ij}\Delta\pi_j+
+\Delta T_i,
+$$
+
+assuming exogenous income is fixed.
+
+Aggregating,
+
+$$
+\boxed{
+\sum_i CV_i
+=
+\sum_i EV_i
+=
+\Delta CS+\Delta\Pi+\Delta GR.
+}
+$$
+
+Including additive monetized external damages,
+
+$$
+\boxed{
+\sum_i CV_i
+=
+\sum_i EV_i
+=
+\Delta CS+\Delta\Pi+\Delta GR-\Delta D.
+}
+$$
+
+This is the strongest theoretical justification for conventional surplus accounting.
+
+**Under these assumptions, an empirical researcher calculating changes in aggregate surplus is implicitly calculating aggregate money-metric welfare changes.**
+
+There is no need to separately solve expenditure minimization problems for each individual.
+
+Notice, however, that household CV already includes changes in profit income and transfers if those are incorporated into household budgets. Adding those profits again would double-count them.
+
+---
+
+#### 12.2. Surplus accounting is often empirically tractable
+
+In many empirical settings, researchers estimate:
+
+- Demand curves.
+- Price elasticities.
+- Marginal costs.
+- Firm profits.
+- Investment costs.
+- Tax revenue.
+- External damages.
+
+These objects are sufficient for conventional surplus accounting under the relevant assumptions.
+
+Calculating exact CV or EV with unrestricted preferences generally requires more information about:
+
+- Income effects.
+- Household income distributions.
+- Substitution across goods.
+- Expenditure functions.
+- Changes in household factor income.
+
+The additional information may be difficult to identify in a partial-equilibrium empirical setting.
+
+---
+
+#### 12.3. Some empirical models calculate CV directly through consumer surplus
+
+Consider a standard discrete-choice demand model in empirical IO:
+
+$$
+u_{ij}
+=
+\delta_j-\alpha p_j+\epsilon_{ij}.
+$$
+
+Suppose the utility coefficient on income is constant and equal to $\alpha>0$, with an outside option.
+
+Under Type I extreme value errors, expected maximum utility, up to a constant, is
+
+$$
+\mathbb E\max_j u_{ij}
+=
+\log\left(
+1+\sum_j\exp(\delta_j-\alpha p_j)
+\right).
+$$
+
+The monetary consumer surplus measure is
+
+$$
+CS=
+\frac{1}{\alpha}
+\log\left(
+1+\sum_j\exp(\delta_j-\alpha p_j)
+\right).
+$$
+
+The policy-induced welfare change is
+
+$$
+\boxed{
+\Delta CS=
+\frac{1}{\alpha}
+\left[
+\log\left(1+\sum_j e^{\delta_j^1-\alpha p_j^1}\right)
+-
+\log\left(1+\sum_j e^{\delta_j^0-\alpha p_j^0}\right)
+\right].
+}
+$$
+
+With constant marginal utility of income, this is an exact expected compensating variation measure.
+
+This is why empirical IO papers, including many BLP applications, often report consumer surplus even though the underlying theoretical concept is money-metric utility.
+
+---
+
+### 13. What if we do not want equal welfare weights?
+
+This is an important qualification, especially in trade and public economics.
+
+Suppose the social welfare function is
+
+$$
+W=\mathcal W(v_1,\ldots,v_I).
+$$
+
+Taking a total differential,
+
+$$
+dW=
+\sum_i
+\frac{\partial\mathcal W}{\partial v_i}dv_i.
+$$
+
+By Roy's identity,
+
+$$
+dv_i=
+\frac{\partial v_i}{\partial y_i}
+\left[
+dy_i-q_i\,dp
+\right].
+$$
+
+Therefore,
+
+$$
+dW=
+\sum_i
+\underbrace{
+\frac{\partial\mathcal W}{\partial v_i}
+\frac{\partial v_i}{\partial y_i}
+}_{\text{social marginal welfare weight}}
+\left[dy_i-q_i\,dp\right].
+$$
+
+Define
+
+$$
+g_i=
+\frac{\partial\mathcal W}{\partial v_i}
+\frac{\partial v_i}{\partial y_i}.
+$$
+
+Then
+
+$$
+\boxed{
+dW=\sum_i g_i\left[dy_i-q_i\,dp\right].
+}
+$$
+
+The parameter $g_i$ measures the marginal social value of giving one additional dollar to individual $i$.
+
+Standard unweighted surplus accounting effectively imposes
+
+$$
+g_i=1\qquad\forall i,
+$$
+
+after normalization.
+
+But suppose Mexican farmers are substantially poorer than US consumers. A distributionally sensitive planner might assign
+
+$$
+g_{\mathrm{MX\ farmers}}>
+g_{\mathrm{US\ consumers}}.
+$$
+
+Then the identity of the recipient matters even for a pure monetary transfer.
+
+This distinction separates conventional aggregate efficiency analysis from distributionally weighted welfare analysis.
+
+##### Connection to the Kaldor–Hicks criterion
+
+Suppose a policy generates
+
+| Group | Welfare change |
+|---|---:|
+| Consumers | +\$100 |
+| Producers | −\$70 |
+| **Aggregate** | **+\$30** |
+
+Under transferable utility, consumers could compensate producers for their losses and retain \$30.
+
+This is a potential Pareto improvement, commonly associated with the Kaldor–Hicks compensation criterion.
+
+Actual compensation need not occur.
+
+Consequently, a positive change in total surplus does not establish that everyone is better off, nor that every social welfare function would rank the policy higher.
+
+---
+
+### 14. Applying all of this to your avocado paper
+
+Your paper actually contains two equivalent forms of welfare accounting.
+
+#### 14.1. Stylized framework
+
+You specify inverse demand
+
+$$
+P(Q)=\bar p-\phi Q.
+$$
+
+A utility microfoundation consistent with this demand curve is
+
+$$
+\boxed{
+u(Q,m)=
+\bar p Q-\frac{\phi}{2}Q^2+m.
+}
+$$
+
+The consumer solves
+
+$$
+\max_Q
+\bar pQ-\frac{\phi}{2}Q^2+y-pQ.
+$$
+
+The first-order condition gives
+
+$$
+p=\bar p-\phi Q.
+$$
+
+Define gross consumption benefit
+
+$$
+S(Q)=\bar p Q-\frac{\phi}{2}Q^2.
+$$
+
+Consumer surplus is
+
+$$
+\begin{aligned}
+CS
+&=S(Q)-P(Q)Q\\
+&=\bar pQ-\frac{\phi}{2}Q^2
+-(\bar p-\phi Q)Q\\
+&=\frac{\phi}{2}Q^2.
+\end{aligned}
+$$
+
+Producer profits in period $t$ are
+
+$$
+\Pi_t=P(Q_t)Q_t-f\int e_j(t)\,dj.
+$$
+
+Adding them,
+
+$$
+\begin{aligned}
+W_t
+&=CS_t+\Pi_t\\
+&=S(Q_t)-P(Q_t)Q_t\\
+&\quad+P(Q_t)Q_t-f\int e_j(t)\,dj\\
+&=S(Q_t)-f\int e_j(t)\,dj.
+\end{aligned}
+$$
+
+Discounting,
+
+$$
+\boxed{
+W=
+\sum_{t\geq1}\beta^{t-1}
+\left[
+S(Q_t)-f\int e_j(t)\,dj
+\right].
+}
+$$
+
+This is precisely your paper's stylized welfare equation.
+
+You are using the resource accounting representation of aggregate welfare.
+
+The counterfactual welfare gain is
+
+$$
+\boxed{
+W^U-W^D
+=
+\sum_{t\geq1}\beta^{t-1}
+\left[
+\int_{Q_t^D}^{Q_t^U}P(q)\,dq
+-
+f(N_t^U-N_t^D)
+\right].
+}
+$$
+
+This measures the additional consumption benefits from upfront access, net of changes in planting resource costs.
+
+Under the quasilinear microfoundation and common discounting, this has an exact aggregate money-metric welfare interpretation.
+
+---
+
+#### 14.2. Full empirical model
+
+Your empirical model specifies constant-elasticity demand.
+
+Suppressing market and time subscripts, write demand using the price faced by buyers:
+
+$$
+Q(P)=AP^\alpha,\qquad \alpha<-1.
+$$
+
+Then consumer surplus is
+
+$$
+CS(P)=\int_P^\infty As^\alpha\,ds.
+$$
+
+Integrating,
+
+$$
+CS(P)
+=
+\left[
+\frac{As^{\alpha+1}}{\alpha+1}
+\right]_P^\infty.
+$$
+
+Since $\alpha<-1$,
+
+$$
+CS(P)
+=
+-\frac{AP^{\alpha+1}}{\alpha+1}.
+$$
+
+Using $Q=AP^\alpha$,
+
+$$
+\boxed{
+CS(P)=\frac{PQ}{|\alpha|-1}.
+}
+$$
+
+This is exactly the consumer surplus expression in your full model.
+
+Moreover, there exists a quasilinear utility function that rationalizes this demand:
+
+$$
+u(Q,m)=
+\frac{\alpha}{\alpha+1}
+A^{-1/\alpha}
+Q^{(\alpha+1)/\alpha}+m.
+$$
+
+Its marginal utility is
+
+$$
+\frac{\partial u}{\partial Q}
+=
+A^{-1/\alpha}Q^{1/\alpha}
+=P(Q).
+$$
+
+Thus, your empirical demand specification is consistent with a quasilinear welfare microfoundation.
+
+However, **estimating a constant price elasticity alone does not establish the absence of income effects**. Quasilinearity remains an additional maintained assumption for an exact money-metric interpretation.
+
+---
+
+#### 14.3. Why your full welfare equation includes packers
+
+Write:
+
+- $P$ as the wholesale market price.
+- $p=e^mP$ as the grower price.
+- $S$ as modeled orchard supply.
+- $\bar S$ as other supply.
+- $Q=S+\bar S$ as total consumption.
+
+Suppress dynamics for illustration.
+
+Consumer surplus is
+
+$$
+CS=B(Q)-PQ.
+$$
+
+Orchard profits are
+
+$$
+\Pi^{orchard}=pS-C^{orchard}.
+$$
+
+Packer profits are
+
+$$
+\Pi^{packer}=(P-p)S-C^{packer}.
+$$
+
+Other supplier profits are
+
+$$
+\Pi^{other}=P\bar S-C^{other}.
+$$
+
+Summing,
+
+$$
+\begin{aligned}
+W={}&B(Q)-PQ\\
+&+pS-C^{orchard}\\
+&+(P-p)S-C^{packer}\\
+&+P\bar S-C^{other}.
+\end{aligned}
+$$
+
+Since $Q=S+\bar S$,
+
+$$
+\boxed{
+W=B(Q)-C^{orchard}-C^{packer}-C^{other}.
+}
+$$
+
+All transactions within the value chain cancel.
+
+This shows why your paper must account for packers when computing consumer and grower surplus separately.
+
+It also reveals an important assumption in your current draft. Counting the entire packer margin as surplus implicitly assumes that additional packing and distribution resource costs are zero, already accounted for elsewhere, or invariant across counterfactuals.
+
+If those costs change with trade volumes, they should enter the welfare calculation.
+
+---
+
+### 15. Three different welfare concepts in your paper
+
+I would distinguish the following three objectives explicitly.
+
+##### A. Aggregate private market welfare
+
+$$
+\boxed{
+W^{market}
+=
+\sum_t\beta^t
+\left[
+CS_t^{US}
++CS_t^{MX}
++\Pi_t^{orchards}
++\Pi_t^{packers}
++\Pi_t^{other}
+\right].
+}
+$$
+
+Here, orchard profits should include investment costs and any welfare-relevant shocks, consistently with your dynamic model.
+
+This measures aggregate private gains from economic activity.
+
+##### B. Aggregate social welfare including environmental damages
+
+$$
+\boxed{
+W^{social}
+=
+W^{market}
+-
+\sum_t\beta^t SCC_tE_t.
+}
+$$
+
+This measures aggregate gains after accounting for climate externalities.
+
+##### C. Politically weighted US welfare
+
+$$
+\boxed{
+W^{US}=
+\sum_t\beta^t
+\left[
+CS_t^{US}
++\psi\Pi_t^{US\ growers}
+\right].
+}
+$$
+
+This represents a government objective that assigns relative weight $\psi$ to domestic growers.
+
+For example,
+
+$$
+\psi=3.5
+$$
+
+means that the government is indifferent at the margin between one additional dollar of domestic grower surplus and \$3.50 of consumer surplus.
+
+This provides a rationale for delayed liberalization even when delay reduces aggregate market surplus.
+
+One detail to address in your draft is that $\bar S_t(1)$ includes suppliers from other countries as currently defined. You would need to isolate US domestic production to interpret this term specifically as Californian grower welfare.
+
+---
+
+### 16. Summary of the theoretical hierarchy
+
+The overall connection can be summarized as follows.
+
+| Level | Concept | Mathematical expression |
+|---|---|---|
+| 1 | Individual welfare | $u_i(x_i)$ |
+| 2 | Indirect utility | $v_i(p,y)$ |
+| 3 | Money-metric utility | $e_i(p^r,v_i(p,y))$ |
+| 4 | Exact individual welfare change | $CV_i,\ EV_i$ |
+| 5 | Consumer surplus change | $\displaystyle-\int_{p^0}^{p^1}q_i(p,y)\,dp$ |
+| 6 | Quasilinear equivalence at fixed income | $CV_i=EV_i=\Delta CS_i$ |
+| 7 | Aggregate private welfare change | $\Delta CS+\Delta\Pi+\Delta GR$ |
+| 8 | Aggregate social welfare change | $\Delta CS+\Delta\Pi+\Delta GR-\Delta D$ |
+| 9 | Distributionally weighted welfare | $\mathcal W(v_1,\ldots,v_I)$ |
+
+The central result to remember is
+
+$$
+\boxed{
+\begin{gathered}
+\text{Quasilinear preferences}\\
++\ \text{equal social value of a dollar}\\
++\ \text{consistent accounting of income and costs}\\
+\Downarrow\\[4pt]
+\sum_i CV_i=\sum_i EV_i\\
+=\Delta CS+\Delta\Pi+\Delta GR-\Delta D.
+\end{gathered}
+}
+$$
+
+For your paper, I would explicitly introduce the welfare section with something along these lines:
+
+> We adopt a partial-equilibrium welfare criterion that assigns equal social value to a dollar of surplus accruing to any market participant. We assume preferences are quasilinear in a numeraire good, so that changes in consumer surplus coincide with compensating and equivalent variation for changes in avocado prices holding income fixed. Aggregating across consumers and firm owners, we measure private welfare as the discounted sum of consumer surplus and economic profits along the avocado supply chain. We additionally account for the climate externality associated with land conversion by subtracting the monetized value of net carbon emissions.
+
+That would formally connect your empirical welfare accounting to standard microeconomic welfare theory while making the underlying normative and behavioral assumptions transparent.
+
+<a id="exchange-7"></a>
+
+## 7. Hicksian demand and the substitution effect
+
+**User**
+
+Hicksian demand isolates the substitution effect, while Marshallian demand captures both. Why was this? Remindmen?
+
+**Assistant**
+
+The key is **what we hold constant when the price changes**.
+
+- **Marshallian demand** holds nominal income constant.
+- **Hicksian demand** holds utility constant by adjusting nominal income.
+
+When the price of a good changes, two things happen simultaneously:
+
+1. **Substitution effect:** The relative attractiveness of the good changes compared with other goods.
+2. **Income effect:** The purchasing power of the consumer's income changes.
+
+Hicksian demand removes the second effect through compensation.
+
+Let's derive this formally.
+
+---
+
+### 1. Marshallian demand
+
+Consider a consumer with two goods, $q$ (avocados) and $m$ (numeraire).
+
+The consumer solves the utility maximization problem (UMP)
+
+$$
+\max_{q,m}u(q,m)
+$$
+
+subject to
+
+$$
+pq+m\leq y.
+$$
+
+The solution gives Marshallian demand
+
+$$
+\boxed{q=q(p,y).}
+$$
+
+Suppose the avocado price decreases from $p^0$ to $p^1$, holding income fixed.
+
+$$
+p^1<p^0.
+$$
+
+The budget constraint changes from
+
+$$
+m=y-p^0q
+$$
+
+to
+
+$$
+m=y-p^1q.
+$$
+
+Two things happen.
+
+##### Substitution effect
+
+Avocados become relatively cheaper compared with the numeraire.
+
+The interior optimality condition changes from
+
+$$
+MRS_{q,m}=\frac{u_q}{u_m}=p^0
+$$
+
+to
+
+$$
+MRS_{q,m}=\frac{u_q}{u_m}=p^1.
+$$
+
+This induces the consumer to substitute toward avocados.
+
+##### Income effect
+
+The consumer can now afford their original consumption bundle with money left over.
+
+Suppose the original optimal bundle was $(q^0,m^0)$.
+
+Originally,
+
+$$
+p^0q^0+m^0=y.
+$$
+
+At the new price,
+
+$$
+p^1q^0+m^0<y.
+$$
+
+In fact, the consumer saves
+
+$$
+(p^0-p^1)q^0>0
+$$
+
+when purchasing the original bundle.
+
+Although nominal income has not changed, **real purchasing power has increased**.
+
+If avocados are a normal good, this additional purchasing power further increases avocado consumption.
+
+Therefore,
+
+$$
+\boxed{
+\text{Marshallian price effect}
+=
+\text{Substitution effect}
++
+\text{Income effect}.
+}
+$$
+
+---
+
+### 2. Hicksian demand
+
+Now consider the expenditure minimization problem (EMP):
+
+$$
+\min_{q,m}pq+m
+$$
+
+subject to
+
+$$
+u(q,m)\geq\bar u.
+$$
+
+The solution gives Hicksian demand
+
+$$
+\boxed{q=h(p,\bar u).}
+$$
+
+Suppose again that the price decreases from $p^0$ to $p^1$.
+
+However, this time, we require the consumer to remain at their original utility:
+
+$$
+u^0=v(p^0,y).
+$$
+
+The consumer solves
+
+$$
+\min_{q,m}p^1q+m
+$$
+
+subject to
+
+$$
+u(q,m)\geq u^0.
+$$
+
+The optimality conditions are
+
+$$
+\frac{u_q}{u_m}=p^1
+$$
+
+and
+
+$$
+u(q,m)=u^0.
+$$
+
+Notice what happens:
+
+- Relative prices change.
+- The optimal consumption bundle changes.
+- Utility remains unchanged.
+- Income is adjusted endogenously.
+
+The required income is now
+
+$$
+y^c=e(p^1,u^0)<y.
+$$
+
+We take away exactly enough income to eliminate the welfare gain associated with the price decrease.
+
+In fact,
+
+$$
+\boxed{
+y^c=y-CV.
+}
+$$
+
+The consumer still faces the new relative prices and therefore has an incentive to substitute toward avocados. However, they no longer enjoy the increase in real income, measured by attainable utility.
+
+This is why Hicksian demand isolates the substitution effect.
+
+---
+
+### 3. Geometric intuition
+
+There are three relevant consumption bundles.
+
+| Bundle | Prices | Income | Utility | Demand |
+|---|---|---|---|---|
+| $A$ Original optimum | $p^0$ | $y$ | $u^0$ | $q(p^0,y)$ |
+| $B$ Compensated optimum | $p^1$ | $e(p^1,u^0)$ | $u^0$ | $h(p^1,u^0)$ |
+| $C$ Final optimum | $p^1$ | $y$ | $u^1$ | $q(p^1,y)$ |
+
+Imagine the standard indifference curve diagram with avocados on the horizontal axis and the numeraire on the vertical axis.
+
+##### Movement from $A$ to $B$ — substitution effect
+
+The budget line rotates to reflect the new relative prices and then shifts inward until it is tangent to the original indifference curve.
+
+The consumer moves along the same indifference curve.
+
+$$
+\boxed{
+SE=h(p^1,u^0)-q(p^0,y).
+}
+$$
+
+##### Movement from $B$ to $C$ — income effect
+
+We restore the consumer's original nominal income while keeping the new relative prices fixed.
+
+The budget line shifts outward in parallel.
+
+The consumer moves to a higher indifference curve.
+
+$$
+\boxed{
+IE=q(p^1,y)-h(p^1,u^0).
+}
+$$
+
+##### Movement from $A$ to $C$ — total effect
+
+Adding these together,
+
+$$
+\begin{aligned}
+\underbrace{q(p^1,y)-q(p^0,y)}_{\text{Total effect}}
+={}&
+\underbrace{h(p^1,u^0)-q(p^0,y)}_{\text{Substitution effect}}\\
+&+
+\underbrace{q(p^1,y)-h(p^1,u^0)}_{\text{Income effect}}.
+\end{aligned}
+$$
+
+This is the **Hicks decomposition** of a finite price change.
+
+---
+
+### 4. Numerical example with Cobb–Douglas preferences
+
+Suppose
+
+$$
+u(q,m)=q^{1/2}m^{1/2}
+$$
+
+with
+
+$$
+y=100,\qquad p^0=4,\qquad p^1=1.
+$$
+
+Recall that Marshallian demand is
+
+$$
+q(p,y)=\frac{y}{2p},
+\qquad
+m(p,y)=\frac{y}{2}.
+$$
+
+Hicksian demand is
+
+$$
+h_q(p,u)=\frac{u}{\sqrt p},
+\qquad
+h_m(p,u)=u\sqrt p.
+$$
+
+#### Step 1. Original optimum $A$
+
+$$
+q^0=\frac{100}{2(4)}=12.5
+$$
+
+$$
+m^0=50.
+$$
+
+Utility is
+
+$$
+u^0=\sqrt{12.5\times50}=25.
+$$
+
+Therefore,
+
+$$
+A=(12.5,50).
+$$
+
+#### Step 2. Compensated optimum $B$
+
+Change the price to $p^1=1$, maintaining utility at $25$.
+
+$$
+h_q(1,25)=\frac{25}{\sqrt1}=25
+$$
+
+$$
+h_m(1,25)=25\sqrt1=25.
+$$
+
+Therefore,
+
+$$
+B=(25,25).
+$$
+
+The required income is
+
+$$
+e(1,25)=1(25)+25=50.
+$$
+
+We have taken away \$50 from the consumer, leaving them exactly as well off as before.
+
+Yet avocado consumption has increased from $12.5$ to $25$.
+
+**That increase is entirely due to substitution.**
+
+#### Step 3. Final optimum $C$
+
+Restore nominal income to \$100 at the new price.
+
+$$
+q^1=\frac{100}{2(1)}=50
+$$
+
+$$
+m^1=50.
+$$
+
+Therefore,
+
+$$
+C=(50,50).
+$$
+
+Utility becomes
+
+$$
+u^1=\sqrt{50\times50}=50.
+$$
+
+#### Summary
+
+| | $A$ Original | $B$ Compensated | $C$ Final |
+|---|---:|---:|---:|
+| Price | 4 | 1 | 1 |
+| Income | 100 | 50 | 100 |
+| Avocados $q$ | 12.5 | 25 | 50 |
+| Numeraire $m$ | 50 | 25 | 50 |
+| Utility | 25 | 25 | 50 |
+| MRS | 4 | 1 | 1 |
+
+The resulting decomposition is
+
+$$
+\underbrace{50-12.5}_{37.5}
+=
+\underbrace{25-12.5}_{12.5}
++
+\underbrace{50-25}_{25}.
+$$
+
+$$
+\boxed{
+\text{Total effect }37.5
+=
+\text{Substitution effect }12.5
++
+\text{Income effect }25.
+}
+$$
+
+Notice that $A$ and $B$ have identical utility but different relative prices, while $B$ and $C$ have identical relative prices but different income.
+
+That is exactly how we isolate each effect.
+
+---
+
+### 5. Formal derivation of the Slutsky equation
+
+Now let's derive the differential version using consumer duality.
+
+Recall the identity
+
+$$
+\boxed{
+h(p,u)=q(p,e(p,u)).
+}
+$$
+
+This says that Hicksian demand is Marshallian demand evaluated at the income necessary to attain utility $u$.
+
+Differentiate both sides with respect to price, holding utility fixed.
+
+By the chain rule,
+
+$$
+\frac{\partial h(p,u)}{\partial p}
+=
+\frac{\partial q(p,e(p,u))}{\partial p}
++
+\frac{\partial q(p,e(p,u))}{\partial y}
+\frac{\partial e(p,u)}{\partial p}.
+$$
+
+By Shephard's lemma,
+
+$$
+\frac{\partial e(p,u)}{\partial p}=h(p,u).
+$$
+
+Therefore,
+
+$$
+\frac{\partial h(p,u)}{\partial p}
+=
+\frac{\partial q}{\partial p}
++
+\frac{\partial q}{\partial y}h(p,u).
+$$
+
+Evaluate at $u=v(p,y)$, where
+
+$$
+h(p,u)=q(p,y).
+$$
+
+Rearranging gives the **Slutsky equation**:
+
+$$
+\boxed{
+\underbrace{\frac{\partial q}{\partial p}}_{\text{Marshallian price effect}}
+=
+\underbrace{\frac{\partial h}{\partial p}}_{\text{Substitution effect}}
+-
+\underbrace{q\frac{\partial q}{\partial y}}_{\text{Income-effect term}}.
+}
+$$
+
+Multiplying by $dp$,
+
+$$
+dq=
+\frac{\partial h}{\partial p}dp
++
+\frac{\partial q}{\partial y}(-q\,dp).
+$$
+
+This expression has a particularly intuitive interpretation.
+
+A price change $dp$ generates a first-order change in purchasing power equal to
+
+$$
+\boxed{dy^{real}=-q\,dp.}
+$$
+
+The demand response to that purchasing power change is
+
+$$
+\frac{\partial q}{\partial y}dy^{real}
+=
+-q\frac{\partial q}{\partial y}dp.
+$$
+
+That is precisely the income effect.
+
+---
+
+### 6. Why Hicksian demand always satisfies the law of demand
+
+Recall that the expenditure function is concave in prices.
+
+By Shephard's lemma,
+
+$$
+h(p,u)=\frac{\partial e(p,u)}{\partial p}.
+$$
+
+Therefore,
+
+$$
+\boxed{
+\frac{\partial h(p,u)}{\partial p}
+=
+\frac{\partial^2 e(p,u)}{\partial p^2}
+\leq0.
+}
+$$
+
+The own-price substitution effect is always weakly negative.
+
+Marshallian demand, however, satisfies
+
+$$
+\frac{\partial q}{\partial p}
+=
+\frac{\partial h}{\partial p}
+-
+q\frac{\partial q}{\partial y}.
+$$
+
+Its sign also depends on the income effect.
+
+| Type of good | Income derivative | Marshallian own-price derivative |
+|---|---|---|
+| Normal good | $q_y>0$ | Negative |
+| Zero income effect | $q_y=0$ | Same as Hicksian |
+| Inferior good | $q_y<0$ | Potentially negative or positive |
+| Giffen good | $q_y<0$ | Positive |
+
+For a Giffen good, the income effect dominates the substitution effect.
+
+A compensated Giffen good cannot exhibit upward-sloping own-price Hicksian demand.
+
+---
+
+### 7. The elasticity version — particularly useful for empirical work
+
+Multiply the Slutsky equation by $p/q$:
+
+$$
+\frac{\partial q}{\partial p}\frac{p}{q}
+=
+\frac{\partial h}{\partial p}\frac{p}{q}
+-
+p\frac{\partial q}{\partial y}.
+$$
+
+Define Marshallian price elasticity
+
+$$
+\varepsilon^M
+=
+\frac{\partial q}{\partial p}\frac{p}{q},
+$$
+
+Hicksian price elasticity
+
+$$
+\varepsilon^H
+=
+\frac{\partial h}{\partial p}\frac{p}{q},
+$$
+
+income elasticity
+
+$$
+\eta=
+\frac{\partial q}{\partial y}\frac{y}{q},
+$$
+
+and expenditure share
+
+$$
+s=\frac{pq}{y}.
+$$
+
+We obtain
+
+$$
+\boxed{
+\varepsilon^M=\varepsilon^H-s\eta.
+}
+$$
+
+This equation is particularly relevant to your avocado paper.
+
+Suppose, hypothetically, that
+
+$$
+\varepsilon^M=-1.5,
+$$
+
+$$
+s=0.001,
+$$
+
+$$
+\eta=1.2.
+$$
+
+Then
+
+$$
+\varepsilon^H
+=
+-1.5+0.001(1.2)
+=-1.4988.
+$$
+
+The compensated and uncompensated elasticities are nearly identical.
+
+This provides an economic justification for approximating Hicksian demand with Marshallian demand when the expenditure share is sufficiently small and income elasticity is moderate.
+
+---
+
+### 8. Connecting back to welfare and consumer surplus
+
+Recall our three welfare measures for a price decrease:
+
+$$
+\begin{aligned}
+CV&=\int_{p^1}^{p^0}h(p,u^0)\,dp,\\
+\Delta CS&=\int_{p^1}^{p^0}q(p,y)\,dp,\\
+EV&=\int_{p^1}^{p^0}h(p,u^1)\,dp.
+\end{aligned}
+$$
+
+The Slutsky equation explains exactly why these differ.
+
+If preferences are quasilinear,
+
+$$
+u(q,m)=B(q)+m,
+$$
+
+then
+
+$$
+\frac{\partial q}{\partial y}=0.
+$$
+
+Consequently,
+
+$$
+\frac{\partial q}{\partial p}
+=
+\frac{\partial h}{\partial p}.
+$$
+
+Over the relevant interior range,
+
+$$
+h(p,u^0)=q(p,y)=h(p,u^1).
+$$
+
+Therefore,
+
+$$
+\boxed{CV=\Delta CS=EV.}
+$$
+
+This is the entire theoretical connection.
+
+**The reason ordinary consumer surplus can differ from exact money-metric welfare measures is that Marshallian demand incorporates income effects.** Once income effects disappear, the distinction between compensated and uncompensated demand disappears as well, and consumer surplus becomes an exact measure of the consumer welfare change from prices.
+
+<a id="exchange-8"></a>
+
+## 8. Expected compensating variation in discrete choice
+
+**User**
+
+With constant marginal utility of income, this is an exact expected compensating variation measure.why?
+
+**Assistant**
+
+The key is that **compensating variation converts a change in utility into a change in income**. When the marginal utility of income is constant, this conversion is linear and therefore particularly simple.
+
+Let's derive this formally, first in a general consumer problem and then in a discrete-choice logit model as in empirical IO.
+
+### 1. Start from the definition of CV
+
+Suppose a policy changes prices and product characteristics from environment $0$ to environment $1$.
+
+Let the indirect utility function be
+
+$$
+v(p,y),
+$$
+
+where $p$ denotes prices and $y$ denotes income.
+
+For simplicity, hold nominal income constant across counterfactuals.
+
+Recall that compensating variation is implicitly defined by
+
+$$
+\boxed{
+v(p^1,y-CV)=v(p^0,y).
+}
+$$
+
+That is, how much income can we take away from the consumer after implementing the policy so that they are indifferent between the two environments?
+
+Define the utility gain from the policy as
+
+$$
+\Delta v=v(p^1,y)-v(p^0,y).
+$$
+
+Substituting the definition of CV,
+
+$$
+\Delta v
+=
+v(p^1,y)-v(p^1,y-CV).
+$$
+
+By the fundamental theorem of calculus,
+
+$$
+\boxed{
+\Delta v
+=
+\int_{y-CV}^{y}
+\frac{\partial v(p^1,s)}{\partial s}\,ds.
+}
+$$
+
+This equation is completely general, assuming differentiability.
+
+It says that the utility gain from the policy equals the utility loss from taking away $CV$ dollars.
+
+---
+
+### 2. Impose constant marginal utility of income
+
+Suppose
+
+$$
+\boxed{
+\frac{\partial v(p,y)}{\partial y}=\alpha>0
+}
+$$
+
+for all relevant prices and income levels.
+
+Then
+
+$$
+\begin{aligned}
+\Delta v
+&=\int_{y-CV}^{y}\alpha\,ds\\
+&=\alpha CV.
+\end{aligned}
+$$
+
+Rearranging,
+
+$$
+\boxed{
+CV=\frac{\Delta v}{\alpha}.
+}
+$$
+
+This is an **exact equality**, even for large policy changes.
+
+Similarly, recall the definition of EV:
+
+$$
+v(p^0,y+EV)=v(p^1,y).
+$$
+
+Therefore,
+
+$$
+\begin{aligned}
+\Delta v
+&=v(p^0,y+EV)-v(p^0,y)\\
+&=\int_y^{y+EV}\alpha\,ds\\
+&=\alpha EV.
+\end{aligned}
+$$
+
+Hence,
+
+$$
+\boxed{
+CV=EV=\frac{\Delta v}{\alpha}.
+}
+$$
+
+The marginal utility of income acts as a conversion factor between utility units and monetary units.
+
+##### Intuition using units
+
+Suppose
+
+$$
+\alpha=2\quad\frac{\text{utility units}}{\text{dollar}}
+$$
+
+and a policy generates
+
+$$
+\Delta v=10\quad\text{utility units}.
+$$
+
+Then
+
+$$
+CV=\frac{10}{2}=\$5.
+$$
+
+Taking away \$5 exactly eliminates the utility improvement because every dollar generates precisely two units of utility.
+
+---
+
+### 3. Why does this fail with nonconstant marginal utility of income?
+
+Suppose instead that
+
+$$
+v(p,y)=g(p)+\ln y.
+$$
+
+Then
+
+$$
+\frac{\partial v}{\partial y}=\frac1y.
+$$
+
+The marginal utility of income decreases with income.
+
+Define
+
+$$
+\Delta g=g(p^1)-g(p^0)>0.
+$$
+
+By the definition of CV,
+
+$$
+g(p^1)+\ln(y-CV)
+=
+g(p^0)+\ln y.
+$$
+
+Rearranging,
+
+$$
+\ln(y-CV)=\ln y-\Delta g.
+$$
+
+Therefore,
+
+$$
+\boxed{
+CV=y(1-e^{-\Delta g}).
+}
+$$
+
+Similarly,
+
+$$
+\boxed{
+EV=y(e^{\Delta g}-1).
+}
+$$
+
+But dividing the utility gain by the initial marginal utility of income gives
+
+$$
+\frac{\Delta v}{v_y}
+=
+y\Delta g.
+$$
+
+These three objects generally differ.
+
+For example, suppose $y=100$ and $\Delta g=0.2$.
+
+| Measure | Value |
+|---|---:|
+| Exact CV | \$18.13 |
+| $\Delta v/v_y$ | \$20.00 |
+| Exact EV | \$22.14 |
+
+Dividing by the initial marginal utility of income only gives a first-order approximation in this case.
+
+The reason is that taking money away changes the marginal utility of the remaining income.
+
+---
+
+### 4. Applying this to discrete-choice models in empirical IO
+
+Now consider a standard random utility model.
+
+Consumer $i$ chooses one product $j\in\{0,\ldots,J\}$, including the outside option $j=0$.
+
+Suppose utility is
+
+$$
+\boxed{
+u_{ij}
+=
+x_j'\beta
++
+\alpha(y_i-p_j)
++
+\xi_j
++
+\epsilon_{ij}.
+}
+$$
+
+Here,
+
+- $x_j'\beta$ is utility from observed product characteristics.
+- $\xi_j$ is utility from unobserved product characteristics.
+- $y_i-p_j$ is remaining income after purchasing product $j$.
+- $\alpha>0$ is the marginal utility of income.
+- $\epsilon_{ij}$ is an idiosyncratic preference shock.
+
+Notice that
+
+$$
+\frac{\partial u_{ij}}{\partial y_i}=\alpha
+$$
+
+for every alternative $j$.
+
+Rewrite utility as
+
+$$
+u_{ij}
+=
+\underbrace{x_j'\beta+\xi_j-\alpha p_j}_{\delta_j}
++
+\alpha y_i+\epsilon_{ij}.
+$$
+
+Thus,
+
+$$
+u_{ij}=\delta_j+\alpha y_i+\epsilon_{ij}.
+$$
+
+The consumer chooses
+
+$$
+j^*=\arg\max_j u_{ij}.
+$$
+
+Since $\alpha y_i$ is common across alternatives, it does not affect product choice:
+
+$$
+j^*=\arg\max_j\{\delta_j+\epsilon_{ij}\}.
+$$
+
+This is why income often disappears from the standard logit demand specification.
+
+**But we should restore the income term when deriving welfare.**
+
+---
+
+### 5. Deriving CV conditional on preference shocks
+
+Let $k\in\{0,1\}$ denote the counterfactual environment.
+
+The realized indirect utility of consumer $i$ is
+
+$$
+V_i^k(y_i,\epsilon_i)
+=
+\max_j
+\left\{
+\delta_j^k+\alpha y_i+\epsilon_{ij}
+\right\}.
+$$
+
+Because income enters additively,
+
+$$
+V_i^k(y_i,\epsilon_i)
+=
+\alpha y_i+
+\max_j\{\delta_j^k+\epsilon_{ij}\}.
+$$
+
+Define
+
+$$
+M_i^k(\epsilon_i)
+=
+\max_j\{\delta_j^k+\epsilon_{ij}\}.
+$$
+
+Then
+
+$$
+V_i^k(y_i,\epsilon_i)
+=
+\alpha y_i+M_i^k(\epsilon_i).
+$$
+
+Now apply the formal definition of CV, holding the preference realization fixed:
+
+$$
+V_i^1(y_i-CV_i,\epsilon_i)
+=
+V_i^0(y_i,\epsilon_i).
+$$
+
+Substituting,
+
+$$
+\alpha(y_i-CV_i)+M_i^1(\epsilon_i)
+=
+\alpha y_i+M_i^0(\epsilon_i).
+$$
+
+Canceling income,
+
+$$
+\alpha CV_i
+=
+M_i^1(\epsilon_i)-M_i^0(\epsilon_i).
+$$
+
+Therefore,
+
+$$
+\boxed{
+CV_i(\epsilon_i)
+=
+\frac{1}{\alpha}
+\left[
+\max_j\{\delta_j^1+\epsilon_{ij}\}
+-
+\max_j\{\delta_j^0+\epsilon_{ij}\}
+\right].
+}
+$$
+
+This is the **exact realized compensating variation** for consumer $i$.
+
+Notice that we have not yet imposed any distributional assumptions on $\epsilon_{ij}$.
+
+We have not used the logit assumption at all.
+
+The result follows solely from the additive, constant marginal utility of income.
+
+---
+
+### 6. From realized CV to expected CV
+
+In empirical IO, the econometrician generally does not observe the individual preference shocks $\epsilon_{ij}$.
+
+Consequently, we calculate expected compensating variation by integrating over those shocks.
+
+Taking expectations,
+
+$$
+\begin{aligned}
+\mathbb E_\epsilon[CV_i]
+&=
+\frac{1}{\alpha}
+\mathbb E_\epsilon
+\left[
+M_i^1(\epsilon_i)-M_i^0(\epsilon_i)
+\right]\\[6pt]
+&=
+\frac{1}{\alpha}
+\left[
+\mathbb E_\epsilon M_i^1(\epsilon_i)
+-
+\mathbb E_\epsilon M_i^0(\epsilon_i)
+\right].
+\end{aligned}
+$$
+
+Hence,
+
+$$
+\boxed{
+\mathbb E_\epsilon[CV_i]
+=
+\frac{
+\mathbb E_\epsilon[V_i^1]
+-
+\mathbb E_\epsilon[V_i^0]
+}{\alpha}.
+}
+$$
+
+This is why we call it **expected compensating variation**.
+
+We calculate the expected improvement in maximized utility and convert it into dollars using the marginal utility of income.
+
+---
+
+### 7. Introducing the Type I extreme value assumption
+
+Suppose
+
+$$
+\epsilon_{ij}\overset{iid}{\sim}\text{Type I Extreme Value}
+$$
+
+with unit scale and standard location.
+
+Recall the expected maximum property:
+
+$$
+\mathbb E_\epsilon
+\left[
+\max_j\{\delta_j+\epsilon_{ij}\}
+\right]
+=
+\gamma_E+\ln\left(\sum_j e^{\delta_j}\right),
+$$
+
+where $\gamma_E\approx0.5772$ is Euler's constant.
+
+Therefore,
+
+$$
+\mathbb E[M_i^1]
+=
+\gamma_E+
+\ln\left(\sum_j e^{\delta_j^1}\right),
+$$
+
+and
+
+$$
+\mathbb E[M_i^0]
+=
+\gamma_E+
+\ln\left(\sum_j e^{\delta_j^0}\right).
+$$
+
+Substituting into expected CV, Euler's constant cancels:
+
+$$
+\boxed{
+\mathbb E[CV_i]
+=
+\frac{1}{\alpha}
+\left[
+\ln\left(\sum_{j=0}^J e^{\delta_j^1}\right)
+-
+\ln\left(\sum_{j=0}^J e^{\delta_j^0}\right)
+\right].
+}
+$$
+
+Normalizing the outside option's mean utility to zero,
+
+$$
+\delta_0=0,
+$$
+
+we obtain the familiar log-sum formula:
+
+$$
+\boxed{
+\mathbb E[CV_i]
+=
+\frac{1}{\alpha}
+\ln
+\left(
+\frac{
+1+\sum_{j=1}^J e^{\delta_j^1}
+}{
+1+\sum_{j=1}^J e^{\delta_j^0}
+}
+\right).
+}
+$$
+
+This is exactly the conventional change in consumer surplus reported in standard logit demand models.
+
+Two different assumptions play two different roles.
+
+| Assumption | Role |
+|---|---|
+| Constant marginal utility of income | Makes utility changes exactly convertible into monetary welfare changes |
+| Type I extreme value shocks | Provides a closed-form expression for expected maximum utility |
+
+You could replace the logit model with a multinomial probit model and retain the exact CV interpretation, provided income still enters linearly with a common coefficient. You would generally have to calculate expected maximum utility numerically.
+
+---
+
+### 8. Why is the log-sum formula also called consumer surplus?
+
+Recall the conventional definition of consumer surplus as an integral of demand.
+
+We can establish that the log-sum formula satisfies precisely this property.
+
+Define
+
+$$
+CS(p)=
+\frac{1}{\alpha}
+\ln\left(
+1+\sum_{j=1}^J
+e^{x_j'\beta+\xi_j-\alpha p_j}
+\right).
+$$
+
+Differentiate with respect to product $j$'s price:
+
+$$
+\begin{aligned}
+\frac{\partial CS}{\partial p_j}
+&=
+\frac{1}{\alpha}
+\frac{-\alpha e^{\delta_j}}
+{1+\sum_{k=1}^Je^{\delta_k}}\\[6pt]
+&=
+-\frac{e^{\delta_j}}
+{1+\sum_{k=1}^Je^{\delta_k}}.
+\end{aligned}
+$$
+
+Recall that logit choice probabilities are
+
+$$
+s_j(p)=
+\frac{e^{\delta_j}}
+{1+\sum_{k=1}^Je^{\delta_k}}.
+$$
+
+Therefore,
+
+$$
+\boxed{
+\frac{\partial CS(p)}{\partial p_j}=-s_j(p).
+}
+$$
+
+Integrating over a change in product $j$'s price, holding other prices and characteristics fixed,
+
+$$
+\boxed{
+CS(p^1)-CS(p^0)
+=
+-\int_{p_j^0}^{p_j^1}s_j(p_j,p_{-j})\,dp_j.
+}
+$$
+
+This is precisely the conventional area under the Marshallian demand curve, expressed per consumer.
+
+We have therefore established three equivalent representations:
+
+$$
+\boxed{
+\begin{aligned}
+\mathbb E[CV_i]
+&=\mathbb E[EV_i]\\
+&=\frac{\Delta\mathbb E[\max_j u_{ij}]}{\alpha}\\
+&=\Delta CS_i\\
+&=-\int_{p_j^0}^{p_j^1}s_j(p_j,p_{-j})\,dp_j.
+\end{aligned}
+}
+$$
+
+The last equality is for a price-only change in one product.
+
+---
+
+### 9. A subtle but important distinction about expectations
+
+There are actually two welfare concepts we could consider in a random utility framework.
+
+##### Ex-post compensating variation
+
+The preference shocks have already been realized.
+
+$$
+V_i^1(y_i-CV_i(\epsilon_i),\epsilon_i)
+=
+V_i^0(y_i,\epsilon_i).
+$$
+
+We calculate compensation separately for each realization and then average:
+
+$$
+\mathbb E_\epsilon[CV_i(\epsilon_i)].
+$$
+
+##### Ex-ante compensating variation
+
+The preference shocks have not yet been realized.
+
+We ask how much certain compensation would make the consumer indifferent in expected utility terms:
+
+$$
+\mathbb E_\epsilon[V_i^1(y_i-CV_i^{EA},\epsilon_i)]
+=
+\mathbb E_\epsilon[V_i^0(y_i,\epsilon_i)].
+$$
+
+Under constant marginal utility of income,
+
+$$
+CV_i^{EA}
+=
+\frac{\mathbb E[V_i^1]-\mathbb E[V_i^0]}{\alpha}.
+$$
+
+Thus,
+
+$$
+\boxed{
+CV_i^{EA}
+=
+\mathbb E_\epsilon[CV_i(\epsilon_i)].
+}
+$$
+
+This equivalence is another particularly convenient implication of linearity in income.
+
+With nonlinear utility in income, these two objects generally differ because compensation across realizations and taking expectations need not commute.
+
+---
+
+### 10. Connection to your avocado model
+
+There is a closely related argument behind the inclusive value in your orchard investment model.
+
+You specify
+
+$$
+V_{it}(s)
+=
+\max_d
+\left\{
+v_{it}(d\mid s)+\frac1\gamma\epsilon_{ijt}(d)
+\right\}.
+$$
+
+Assuming mean-zero Type I extreme value shocks, the expected maximum is
+
+$$
+\boxed{
+\bar V_{it}(s)
+=
+\frac1\gamma
+\ln\left(
+\sum_d\exp[\gamma v_{it}(d\mid s)]
+\right).
+}
+$$
+
+Compare this with the logit consumer surplus formula:
+
+$$
+CS_i=
+\frac1\alpha
+\ln\left(
+\sum_j\exp[\delta_{ij}]
+\right).
+$$
+
+The mathematical structure is the same, but the economic units differ.
+
+| | Consumer demand model | Your orchard investment model |
+|---|---|---|
+| Objective | Utility maximization | Expected discounted profit maximization |
+| Deterministic payoff | Utility units | Dollars per hectare |
+| Scaling parameter | Marginal utility of income under the utility normalization | Inverse scale of monetary payoff shocks |
+| Inclusive value | Expected maximum utility converted into dollars | Expected maximum monetary payoff |
+| Welfare interpretation | Expected consumer surplus change | Expected change in landowner value |
+
+In your orchard model, $v_{it}$ is already denominated in dollars per hectare. You do not need a further marginal utility of income conversion.
+
+One substantive assumption matters here, however. Your idiosyncratic shocks must represent genuine payoff components, such as unobserved investment costs or revenues, for their contribution to the inclusive value to enter economic welfare. If they represent decision mistakes or measurement error, the welfare interpretation requires more care.
+
+---
+
+#### The main takeaway
+
+The fundamental result comes directly from the definition of compensating variation:
+
+$$
+v^1(y-CV)=v^0(y).
+$$
+
+Whenever indirect utility is linear in income,
+
+$$
+v^k(y)=\alpha y+g^k,
+$$
+
+we immediately obtain
+
+$$
+\boxed{
+CV=EV=\frac{v^1(y)-v^0(y)}{\alpha}.
+}
+$$
+
+With random preferences, taking expectations yields
+
+$$
+\boxed{
+\mathbb E[CV]
+=
+\frac{\Delta\mathbb E[V]}{\alpha}.
+}
+$$
+
+With Type I extreme value shocks, expected maximum utility becomes the log-sum expression.
+
+**Constant marginal utility of income gives the exact welfare interpretation. The logit assumption gives the computational convenience.**
+
+<a id="exchange-9"></a>
+
+## 9. Does the result depend on partial equilibrium?
+
+**User**
+
+So in som sense this is working bc we are assuming partial eqm?
+
+**Assistant**
+
+**Partly, but the more fundamental assumption is quasilinearity, rather than partial equilibrium itself.** These are closely related assumptions in applied microeconomics, but they serve different purposes.
+
+- **Partial equilibrium (PE)** determines which markets and equilibrium responses we consider.
+- **Quasilinear preferences** determine how we translate utility changes into monetary welfare changes.
+- **Equal social marginal welfare weights** determine how we aggregate monetary gains and losses across individuals.
+
+Let's distinguish them formally.
+
+### 1. What does partial equilibrium assume?
+
+Consider an economy with $L+1$ goods, where $q$ denotes avocados and $\mathbf{x}$ denotes all other consumption goods.
+
+The household solves
+
+$$
+\max_{q,\mathbf{x}}u(q,\mathbf{x})
+$$
+
+subject to
+
+$$
+pq+\mathbf{P}\cdot\mathbf{x}\leq y.
+$$
+
+Indirect utility is
+
+$$
+v(p,\mathbf P,y).
+$$
+
+Suppose a trade liberalization policy $\tau$ changes the economic environment.
+
+In general equilibrium, all of the following can respond:
+
+$$
+p=p(\tau),\qquad
+\mathbf P=\mathbf P(\tau),\qquad
+y=y(\tau).
+$$
+
+Taking the total derivative,
+
+$$
+\frac{dv}{d\tau}
+=
+v_p\frac{dp}{d\tau}
++
+\sum_{\ell=1}^L
+v_{P_\ell}\frac{dP_\ell}{d\tau}
++
+v_y\frac{dy}{d\tau}.
+$$
+
+By Roy's identity,
+
+$$
+\boxed{
+\frac{1}{v_y}\frac{dv}{d\tau}
+=
+-q\frac{dp}{d\tau}
+-
+\sum_{\ell=1}^L x_\ell\frac{dP_\ell}{d\tau}
++
+\frac{dy}{d\tau}.
+}
+$$
+
+This is a first-order money-metric welfare change.
+
+It captures three channels:
+
+1. Changes in avocado prices.
+2. Changes in other consumption prices.
+3. Changes in income, including wages, profits, and transfers.
+
+In a conventional partial-equilibrium analysis, we hold other market prices fixed:
+
+$$
+\frac{dP_\ell}{d\tau}=0
+\qquad\forall\ell.
+$$
+
+Therefore,
+
+$$
+\boxed{
+\frac{dv}{v_y}=-q\,dp+dy.
+}
+$$
+
+If we also hold consumer income fixed when calculating the direct consumption effect,
+
+$$
+\boxed{
+\frac{dv}{v_y}=-q\,dp=dCS.
+}
+$$
+
+Notice that this is a **local, first-order result**. We have not imposed quasilinear preferences yet.
+
+---
+
+### 2. Why partial equilibrium alone is insufficient
+
+Suppose we consider a completely partial-equilibrium model with two goods:
+
+$$
+u(q,m)=q^{1/2}m^{1/2}
+$$
+
+subject to
+
+$$
+pq+m=y.
+$$
+
+We hold the numeraire price and nominal income fixed. Only the avocado price changes.
+
+This is a perfectly valid partial-equilibrium setting.
+
+Nevertheless, recall our previous numerical example:
+
+$$
+y=100,\qquad p^0=4,\qquad p^1=1.
+$$
+
+We obtained
+
+$$
+CV=50,
+$$
+
+$$
+\Delta CS=69.31,
+$$
+
+$$
+EV=100.
+$$
+
+Thus,
+
+$$
+\boxed{CV\neq\Delta CS\neq EV.}
+$$
+
+Even in partial equilibrium, consumer surplus does not necessarily provide an exact money-metric welfare measure.
+
+Why? Because avocado consumption still has income effects:
+
+$$
+q(p,y)=\frac{y}{2p}
+$$
+
+and therefore
+
+$$
+\frac{\partial q}{\partial y}
+=
+\frac{1}{2p}>0.
+$$
+
+**Holding nominal income fixed does not eliminate income effects.** A price change still changes the purchasing power of that income.
+
+This is an important distinction.
+
+---
+
+### 3. What quasilinearity adds
+
+Now suppose
+
+$$
+u(q,m)=B(q)+m.
+$$
+
+The consumer solves
+
+$$
+\max_q B(q)+y-pq.
+$$
+
+We obtain
+
+$$
+B'(q)=p
+$$
+
+and
+
+$$
+q=q(p).
+$$
+
+Thus,
+
+$$
+\frac{\partial q}{\partial y}=0.
+$$
+
+The indirect utility function is
+
+$$
+v(p,y)=y+CS(p).
+$$
+
+Taking the total differential,
+
+$$
+dv=dy-q(p)\,dp.
+$$
+
+Integrating between two equilibria,
+
+$$
+\boxed{
+v^1-v^0
+=
+y^1-y^0
+-
+\int_{p^0}^{p^1}q(p)\,dp.
+}
+$$
+
+Consequently,
+
+$$
+\boxed{
+CV=EV=\Delta y+\Delta CS.
+}
+$$
+
+This is an exact result for finite policy changes over the relevant interior range.
+
+Moreover, income can change across counterfactuals. For example, a household may experience a change in income because it owns an avocado-producing firm.
+
+If
+
+$$
+y_i=\bar y_i+\sum_j\theta_{ij}\pi_j,
+$$
+
+then
+
+$$
+CV_i
+=
+\Delta CS_i+
+\sum_j\theta_{ij}\Delta\pi_j.
+$$
+
+Aggregating across households,
+
+$$
+\boxed{
+\sum_iCV_i=\Delta CS+\Delta\Pi.
+}
+$$
+
+Therefore, the exact surplus-based welfare interpretation follows from quasilinearity and the ownership accounting.
+
+---
+
+### 4. Why are partial equilibrium and quasilinearity so often used together?
+
+There is an economic justification for combining them.
+
+Suppose the avocado market is very small relative to the overall economy and individual household budgets.
+
+Then two approximations may be reasonable.
+
+#### 4.1. General equilibrium effects may be small
+
+An avocado trade policy might substantially affect avocado prices while having negligible effects on:
+
+- Aggregate wages.
+- Interest rates.
+- Prices of unrelated consumption goods.
+- Aggregate household income.
+
+This motivates a partial-equilibrium model.
+
+#### 4.2. Income effects may be small
+
+Recall the elasticity version of the Slutsky equation:
+
+$$
+\boxed{
+\varepsilon^M=\varepsilon^H-s\eta,
+}
+$$
+
+where
+
+$$
+s=\frac{pq}{y}
+$$
+
+is the expenditure share and $\eta$ is the income elasticity of demand.
+
+If
+
+$$
+s\approx0
+$$
+
+and income elasticity is moderate, then
+
+$$
+\varepsilon^M\approx\varepsilon^H.
+$$
+
+Consequently, Marshallian and Hicksian demand responses are approximately equal.
+
+This motivates treating preferences as locally quasilinear for the purpose of analyzing that particular market.
+
+These are two distinct consequences of the market being relatively small.
+
+| Economic consideration | Modeling implication |
+|---|---|
+| Small relative to the overall economy | Partial equilibrium may be appropriate |
+| Small relative to household expenditure | Income effects may be negligible |
+| Negligible income effects | Consumer surplus approximates CV and EV |
+| Equal social value of dollars | Surplus changes can be aggregated directly |
+
+This explains why these assumptions tend to appear together in empirical IO and public economics.
+
+---
+
+### 5. Can we have general equilibrium with quasilinear preferences?
+
+Absolutely.
+
+Suppose households have preferences over multiple goods and a numeraire:
+
+$$
+u_i(q_{i1},\ldots,q_{iJ},m_i)
+=
+B_i(q_{i1},\ldots,q_{iJ})+m_i.
+$$
+
+Suppose all goods prices are endogenous and determined through market clearing.
+
+The indirect utility function is
+
+$$
+v_i(\mathbf p,y_i)
+=
+y_i+
+\max_{\mathbf q_i}
+\left\{
+B_i(\mathbf q_i)-\mathbf p\cdot\mathbf q_i
+\right\}.
+$$
+
+Define generalized consumer surplus:
+
+$$
+CS_i(\mathbf p)=
+\max_{\mathbf q_i}
+\left\{
+B_i(\mathbf q_i)-\mathbf p\cdot\mathbf q_i
+\right\}.
+$$
+
+Then
+
+$$
+v_i(\mathbf p,y_i)=y_i+CS_i(\mathbf p).
+$$
+
+Even if every equilibrium price and household income changes,
+
+$$
+\boxed{
+CV_i=EV_i=\Delta CS_i+\Delta y_i.
+}
+$$
+
+The difference is that we must now account for all relevant equilibrium price and income changes.
+
+So we can summarize the theoretical possibilities as follows:
+
+| | Quasilinear preferences | General preferences with income effects |
+|---|---|---|
+| **Partial equilibrium** | Exact surplus-based welfare accounting under standard aggregation assumptions | CS generally approximates CV/EV |
+| **General equilibrium** | Exact generalized surplus accounting with all relevant markets included | Usually requires expenditure functions, real income measures, or direct utility comparisons |
+
+---
+
+### 6. Why do quantitative trade papers often calculate real income instead?
+
+This is where the distinction becomes especially relevant to your research.
+
+Consider a standard quantitative trade model with homothetic preferences and indirect utility
+
+$$
+V_i=\frac{Y_i}{P_i},
+$$
+
+where $Y_i$ is nominal income and $P_i$ is the ideal price index.
+
+Suppose trade liberalization affects both wages and consumption prices.
+
+Then welfare changes are commonly calculated as
+
+$$
+\boxed{
+\widehat V_i=
+\frac{\widehat Y_i}{\widehat P_i}.
+}
+$$
+
+Taking logs,
+
+$$
+\Delta\ln V_i
+=
+\Delta\ln Y_i-\Delta\ln P_i.
+$$
+
+This captures both the income and cost-of-living effects of trade liberalization.
+
+The expenditure function is
+
+$$
+e(\mathbf p,u)=P(\mathbf p)u.
+$$
+
+Therefore, equivalent variation is
+
+$$
+\begin{aligned}
+EV_i
+&=e(\mathbf p^0,u_i^1)-Y_i^0\\
+&=P_i^0\frac{Y_i^1}{P_i^1}-Y_i^0\\
+&=Y_i^0\left(
+\frac{\widehat Y_i}{\widehat P_i}-1
+\right).
+\end{aligned}
+$$
+
+Consequently,
+
+$$
+\boxed{
+\frac{EV_i}{Y_i^0}
+=
+\widehat V_i-1.
+}
+$$
+
+So when a quantitative trade paper reports a 5% welfare gain measured by real income under these preferences, it is implicitly reporting equivalent variation equal to 5% of baseline income.
+
+The welfare measures used in trade and empirical IO are therefore closely connected through consumer duality.
+
+| Typical empirical IO model | Typical quantitative trade model |
+|---|---|
+| Quasilinear preferences | Homothetic preferences |
+| Partial equilibrium | General equilibrium |
+| $V=y+CS$ | $V=Y/P$ |
+| $\Delta CS+\Delta\Pi$ | Change in real income |
+| Often reports dollars | Often reports percentages |
+
+These are common modeling conventions, rather than necessary distinctions between the fields.
+
+---
+
+### 7. What does this mean for your avocado paper?
+
+Your avocado model is a **dynamic, multi-market partial-equilibrium model**.
+
+You endogenize:
+
+- US avocado prices.
+- Mexican avocado prices.
+- Orchard entry.
+- Irrigation investment.
+- Avocado production.
+- Land conversion.
+- Carbon emissions.
+
+But you largely hold fixed equilibrium responses in other markets, such as:
+
+- Agricultural labor markets.
+- Alternative crop markets.
+- Land rental markets.
+- Water markets.
+- Household consumption outside avocados.
+
+Your welfare accounting is essentially
+
+$$
+W=
+\sum_t\beta^t
+\left[
+CS_t^{US}
++CS_t^{MX}
++\Pi_t^{growers}
++\Pi_t^{packers}
++\Pi_t^{others}
+-D_t
+\right].
+$$
+
+There are three separate assumptions that justify this calculation.
+
+##### Assumption 1. Partial equilibrium
+
+Effects outside the modeled markets are negligible or appropriately incorporated into resource costs.
+
+For example, the opportunity cost of converting maize farmland into avocado orchards should be captured by your planting or land-use costs.
+
+##### Assumption 2. Quasilinear preferences
+
+Consumers have preferences consistent with
+
+$$
+u_x(Q_x,m_x)=B_x(Q_x)+m_x.
+$$
+
+This allows the interpretation
+
+$$
+\Delta CS_x=CV_x=EV_x
+$$
+
+for the direct avocado price effect at fixed income.
+
+##### Assumption 3. Equal welfare weights
+
+A dollar of surplus accruing to a Mexican orchard owner receives the same social weight as a dollar accruing to a US consumer.
+
+This allows you to aggregate the different welfare components directly.
+
+One potentially important issue in your application is that avocados may represent a small expenditure share for US consumers while representing a very large share of income for Mexican orchard owners. Therefore, negligible consumer income effects may be quite defensible even when distributional considerations and local general equilibrium effects on the production side are substantial.
+
+---
+
+#### The conceptual distinction to remember
+
+I would organize it around three questions:
+
+| Question | Relevant assumption |
+|---|---|
+| Which equilibrium responses do we need to account for? | Partial versus general equilibrium |
+| How do we translate utility changes into dollars? | Preferences, income effects, and money-metric utility |
+| How do we add dollars across different individuals? | Social welfare function and welfare weights |
+
+Your intuition is right that partial equilibrium makes conventional surplus accounting particularly convenient. But **the mathematical reason that $\Delta CS=CV=EV$ is the absence of income effects under quasilinearity. The reason that we can restrict attention to surplus changes in the avocado market is the partial-equilibrium assumption.**
+
+<a id="exchange-10"></a>
+
+## 10. Definitions and assumptions for GE, PE, and quasilinearity
+
+**User**
+
+So define partial and ge def for me and then quasi and state assumptions
+
+**Assistant**
+
+There are three distinct concepts worth separating formally:
+
+1. **Partial equilibrium (PE)** — the scope of equilibrium determination.
+2. **General equilibrium (GE)** — the joint determination of equilibrium across markets.
+3. **Quasilinear preferences** — a restriction on the structure of consumer preferences.
+
+The first two concern the economic environment. The third concerns individual behavior and welfare measurement.
+
+### 1. General equilibrium (GE)
+
+#### Definition
+
+**A general equilibrium is a collection of prices and allocations such that all economic agents optimize given prices and constraints, and all markets simultaneously clear.**
+
+Consider an economy with:
+
+- $I$ consumers indexed by $i$.
+- $J$ firms indexed by $j$.
+- $L$ commodities indexed by $\ell$.
+- Consumer endowments $\omega_i\in\mathbb R_+^L$.
+- Consumer preferences $u_i(x_i)$.
+- Firm production sets $Y_j\subseteq\mathbb R^L$.
+- Firm ownership shares $\theta_{ij}$, where $\sum_i\theta_{ij}=1$.
+- Price vector $p\in\mathbb R_+^L$.
+
+Let $\tau$ denote a policy parameter.
+
+##### Definition 1. Competitive general equilibrium
+
+A competitive general equilibrium is a tuple
+
+$$
+\left(p^*,\{x_i^*\}_{i=1}^I,\{y_j^*\}_{j=1}^J\right)
+$$
+
+satisfying the following conditions.
+
+**(i) Consumer optimization**
+
+For every consumer $i$,
+
+$$
+x_i^*\in
+\arg\max_{x_i\geq0}u_i(x_i)
+$$
+
+subject to
+
+$$
+p^*\cdot x_i
+\leq
+p^*\cdot\omega_i+
+\sum_j\theta_{ij}\pi_j^*.
+$$
+
+**(ii) Firm optimization**
+
+For every firm $j$,
+
+$$
+y_j^*\in
+\arg\max_{y_j\in Y_j(\tau)}
+p^*\cdot y_j,
+$$
+
+where $y_j$ is a net production vector, with negative entries representing inputs and positive entries representing outputs.
+
+**(iii) Market clearing**
+
+$$
+\boxed{
+\sum_{i=1}^I x_i^*
+=
+\sum_{i=1}^I\omega_i+
+\sum_{j=1}^J y_j^*.
+}
+$$
+
+This condition holds simultaneously for every commodity.
+
+**(iv) Price normalization**
+
+For example, choose one commodity as the numeraire:
+
+$$
+p_L^*=1.
+$$
+
+This is the standard competitive GE formulation. General equilibrium can also accommodate imperfect competition, taxes, externalities, and other distortions by modifying the relevant equilibrium conditions.
+
+#### What happens in a counterfactual?
+
+Suppose a policy changes from $\tau^0$ to $\tau^1$.
+
+In general equilibrium, the model allows the entire equilibrium system to respond:
+
+$$
+\tau
+\longrightarrow
+\begin{cases}
+p^*(\tau) & \text{Commodity prices}\\
+w^*(\tau) & \text{Wages}\\
+r^*(\tau) & \text{Capital returns}\\
+\pi_j^*(\tau) & \text{Firm profits}\\
+Y_i^*(\tau) & \text{Household income}\\
+x_i^*(\tau) & \text{Consumption}\\
+y_j^*(\tau) & \text{Production}.
+\end{cases}
+$$
+
+For example, Mexican avocado liberalization could increase demand for agricultural labor, raise agricultural wages, reduce maize production, increase maize prices, and change household consumption.
+
+A GE model can capture these feedback effects when the corresponding markets are included.
+
+#### Key assumptions and features
+
+A standard competitive GE model typically includes:
+
+- Optimizing consumers and firms.
+- Consistent household budget constraints.
+- Endogenous relative prices.
+- Simultaneous market clearing.
+- Explicit resource constraints.
+- Consistent determination of income and firm ownership.
+
+Quasilinearity, homotheticity, and the absence of externalities are **not necessary for defining GE**. These are additional modeling restrictions.
+
+---
+
+### 2. Partial equilibrium (PE)
+
+#### Definition
+
+**A partial equilibrium is an equilibrium in a specified subset of markets, conditional on economic variables determined outside those markets being treated as exogenous.**
+
+Suppose we partition the price vector into
+
+$$
+p=(p_A,p_B),
+$$
+
+where
+
+- $p_A$ denotes prices in the markets of interest.
+- $p_B$ denotes prices in the remaining markets.
+
+Define excess demand functions
+
+$$
+Z_A(p_A,p_B,\tau)
+$$
+
+and
+
+$$
+Z_B(p_A,p_B,\tau).
+$$
+
+In general equilibrium, we jointly solve
+
+$$
+\begin{cases}
+Z_A(p_A^*,p_B^*,\tau)=0,\\
+Z_B(p_A^*,p_B^*,\tau)=0.
+\end{cases}
+$$
+
+In partial equilibrium, we fix
+
+$$
+p_B=\bar p_B
+$$
+
+and solve only
+
+$$
+\boxed{
+Z_A(p_A^*,\bar p_B,\tau)=0.
+}
+$$
+
+We do not require the outside markets to clear at their maintained prices following the counterfactual.
+
+More generally, we can condition on a vector of outside economic variables $\bar z$, including wages, interest rates, other commodity prices, and exogenous income components.
+
+##### Definition 2. Partial equilibrium
+
+A partial equilibrium is a tuple of prices and allocations
+
+$$
+\left(p_A^*,x_A^*,y_A^*\right)
+$$
+
+such that, conditional on $\bar z$,
+
+1. Consumers optimize their relevant choices.
+2. Firms optimize their relevant choices.
+3. All modeled markets clear.
+4. Outside economic variables are taken as given.
+
+---
+
+#### 2.1. Formal difference between PE and GE comparative statics
+
+Consider two markets, $A$ and $B$, each with a scalar price.
+
+The GE system is
+
+$$
+Z_A(p_A,p_B,\tau)=0,
+$$
+
+$$
+Z_B(p_A,p_B,\tau)=0.
+$$
+
+Totally differentiating the first condition,
+
+$$
+\frac{\partial Z_A}{\partial p_A}
+\frac{dp_A}{d\tau}
++
+\frac{\partial Z_A}{\partial p_B}
+\frac{dp_B}{d\tau}
++
+\frac{\partial Z_A}{\partial\tau}
+=0.
+$$
+
+Rearranging,
+
+$$
+\boxed{
+\frac{dp_A^{GE}}{d\tau}
+=
+-\frac{Z_{A,\tau}}{Z_{A,p_A}}
+-
+\frac{Z_{A,p_B}}{Z_{A,p_A}}
+\frac{dp_B^{GE}}{d\tau}.
+}
+$$
+
+Under partial equilibrium, we impose
+
+$$
+\frac{dp_B}{d\tau}=0.
+$$
+
+Consequently,
+
+$$
+\boxed{
+\frac{dp_A^{PE}}{d\tau}
+=
+-\frac{Z_{A,\tau}}{Z_{A,p_A}}.
+}
+$$
+
+Thus, evaluating both at the same initial equilibrium,
+
+$$
+\boxed{
+\underbrace{\frac{dp_A^{GE}}{d\tau}}_{\text{GE response}}
+=
+\underbrace{\frac{dp_A^{PE}}{d\tau}}_{\text{PE response}}
+-
+\underbrace{
+\frac{Z_{A,p_B}}{Z_{A,p_A}}
+\frac{dp_B^{GE}}{d\tau}
+}_{\text{Feedback through other market}}.
+}
+$$
+
+This shows precisely what partial equilibrium abstracts from.
+
+The approximation is particularly reasonable when either
+
+$$
+\frac{dp_B^{GE}}{d\tau}\approx0
+$$
+
+or
+
+$$
+\frac{\partial Z_A}{\partial p_B}\approx0.
+$$
+
+The first means the policy has little effect on outside market prices. The second means outside market prices have little effect on the focal market.
+
+---
+
+#### 2.2. Assumptions commonly maintained in PE analysis
+
+A conventional partial-equilibrium model often assumes:
+
+- Prices of other consumption goods are fixed.
+- Input prices, such as wages and capital costs, are fixed.
+- Exogenous components of household income are fixed.
+- Feedback effects through unmodeled markets are negligible.
+- Opportunity costs of resources can be evaluated at given prices.
+
+These assumptions vary by application. A PE model can endogenize multiple markets, wages, entry, investment, and income components.
+
+For example, a model with endogenous US and Mexican avocado prices is still a partial-equilibrium model if other commodity and factor markets are treated as exogenous.
+
+---
+
+### 3. Quasilinear preferences
+
+#### Definition
+
+Let a consumer choose a consumption bundle $q\in\mathbb R_+^L$ and a numeraire good $m$.
+
+**Preferences are quasilinear in the numeraire if they admit a utility representation of the form**
+
+$$
+\boxed{
+u(q,m)=B(q)+\alpha m,
+\qquad \alpha>0.
+}
+$$
+
+Here,
+
+- $B(q)$ captures utility from the goods of interest.
+- $m$ captures consumption of the numeraire.
+- $\alpha$ is the constant marginal utility of the numeraire in this representation.
+
+Since utility is ordinal, we can divide by $\alpha$ and normalize the representation to
+
+$$
+\boxed{
+u(q,m)=b(q)+m,
+}
+$$
+
+where $b(q)=B(q)/\alpha$.
+
+This normalization expresses utility in monetary units when the numeraire price is one.
+
+#### 3.1. Fundamental preference property
+
+Quasilinearity implies translation invariance in the numeraire.
+
+For any feasible $c$,
+
+$$
+(q,m)\succeq(q',m')
+$$
+
+if and only if
+
+$$
+(q,m+c)\succeq(q',m'+c).
+$$
+
+Adding the same amount of numeraire to both bundles preserves their preference ranking.
+
+This is the underlying ordinal property of quasilinear preferences.
+
+---
+
+#### 3.2. Assumptions for the standard quasilinear consumer problem
+
+For simplicity, assume one consumption good $q$ and one numeraire $m$.
+
+**Assumption Q1. Quasilinearity**
+
+$$
+u(q,m)=B(q)+m.
+$$
+
+**Assumption Q2. Increasing and strictly concave gross benefits**
+
+$$
+B'(q)>0,\qquad B''(q)<0.
+$$
+
+**Assumption Q3. Numeraire price normalization**
+
+$$
+p_m=1.
+$$
+
+**Assumption Q4. Interior numeraire consumption**
+
+The consumer has sufficient income such that
+
+$$
+m^*=y-pq^*>0
+$$
+
+over the relevant price and income range, including the compensated allocations.
+
+Alternatively, the model allows unrestricted numeraire holdings.
+
+**Assumption Q5. Standard budget constraint**
+
+$$
+pq+m\leq y.
+$$
+
+Q1 defines the preference structure. The remaining assumptions facilitate the familiar demand and welfare results.
+
+---
+
+### 4. Implications of quasilinear preferences
+
+#### Proposition 1. Absence of income effects
+
+The consumer solves
+
+$$
+\max_{q,m}B(q)+m
+$$
+
+subject to
+
+$$
+pq+m\leq y.
+$$
+
+Substituting the budget constraint,
+
+$$
+\max_q B(q)+y-pq.
+$$
+
+The interior first-order condition is
+
+$$
+B'(q)=p.
+$$
+
+Therefore,
+
+$$
+q^*(p,y)=(B')^{-1}(p).
+$$
+
+It follows that
+
+$$
+\boxed{
+\frac{\partial q^*(p,y)}{\partial y}=0.
+}
+$$
+
+Meanwhile,
+
+$$
+m^*=y-pq^*(p)
+$$
+
+implies
+
+$$
+\frac{\partial m^*}{\partial y}=1.
+$$
+
+All additional income is spent on the numeraire.
+
+---
+
+#### Proposition 2. Constant marginal utility of income
+
+The indirect utility function is
+
+$$
+\begin{aligned}
+v(p,y)
+&=\max_q\{B(q)+y-pq\}\\
+&=y+\max_q\{B(q)-pq\}.
+\end{aligned}
+$$
+
+Define
+
+$$
+CS(p)=\max_q\{B(q)-pq\},
+$$
+
+with $B(0)=0$.
+
+Therefore,
+
+$$
+\boxed{
+v(p,y)=y+CS(p).
+}
+$$
+
+It immediately follows that
+
+$$
+\boxed{
+\frac{\partial v(p,y)}{\partial y}=1.
+}
+$$
+
+Under the unnormalized representation $B(q)+\alpha m$, the marginal utility of income is instead $\alpha$.
+
+Strictly speaking, constant marginal utility of income is a property of this particular utility representation. Quasilinear preferences guarantee that such a representation exists.
+
+---
+
+#### Proposition 3. Marshallian and Hicksian demand coincide
+
+The expenditure minimization problem is
+
+$$
+\min_{q,m}pq+m
+$$
+
+subject to
+
+$$
+B(q)+m\geq\bar u.
+$$
+
+Substituting the binding utility constraint,
+
+$$
+\min_q pq+\bar u-B(q).
+$$
+
+The first-order condition is
+
+$$
+B'(q)=p.
+$$
+
+This is identical to the Marshallian demand condition.
+
+Therefore,
+
+$$
+\boxed{
+h(p,u)=q(p,y)=q(p).
+}
+$$
+
+Equivalently, by the Slutsky equation,
+
+$$
+\frac{\partial q}{\partial p}
+=
+\frac{\partial h}{\partial p}
+-
+q\underbrace{\frac{\partial q}{\partial y}}_{=0}.
+$$
+
+Thus,
+
+$$
+\boxed{
+\frac{\partial q}{\partial p}
+=
+\frac{\partial h}{\partial p}.
+}
+$$
+
+All demand responses to price changes arise from substitution effects.
+
+---
+
+#### Proposition 4. Consumer surplus is an exact money-metric welfare measure
+
+Recall
+
+$$
+v(p,y)=y+CS(p).
+$$
+
+By duality,
+
+$$
+e(p,u)=u-CS(p).
+$$
+
+Consider two counterfactual equilibria
+
+$$
+(p^0,y^0)\longrightarrow(p^1,y^1).
+$$
+
+Then
+
+$$
+\begin{aligned}
+CV
+&=e(p^1,u^1)-e(p^1,u^0)\\
+&=u^1-u^0\\
+&=\Delta y+\Delta CS.
+\end{aligned}
+$$
+
+Similarly,
+
+$$
+EV=u^1-u^0.
+$$
+
+Hence,
+
+$$
+\boxed{
+CV=EV=\Delta y+\Delta CS.
+}
+$$
+
+Holding income fixed,
+
+$$
+\boxed{
+CV=EV=\Delta CS.
+}
+$$
+
+This is an exact equality for finite counterfactual changes under the maintained assumptions.
+
+---
+
+### 5. Additional assumptions required for aggregate surplus welfare
+
+Quasilinearity establishes the individual welfare result. We need further assumptions to obtain the conventional aggregate welfare formula.
+
+##### Assumption W1. Quasilinear household preferences
+
+Each household has utility
+
+$$
+u_i=B_i(q_i)+m_i-D_i(E).
+$$
+
+##### Assumption W2. Equal social marginal welfare weights
+
+The planner maximizes the sum of money-normalized individual utilities:
+
+$$
+W=\sum_i u_i.
+$$
+
+One dollar of welfare receives the same social weight regardless of its recipient.
+
+##### Assumption W3. Consistent profit ownership
+
+Households receive firm profits according to ownership shares:
+
+$$
+y_i=\bar y_i+\sum_j\theta_{ij}\pi_j+T_i,
+$$
+
+where
+
+$$
+\sum_i\theta_{ij}=1.
+$$
+
+##### Assumption W4. Government revenue is valued dollar-for-dollar
+
+For example, government revenue is rebated lump-sum:
+
+$$
+\sum_iT_i=GR.
+$$
+
+##### Assumption W5. Complete resource and externality accounting
+
+All policy-dependent economic costs are captured, including investment and opportunity costs, and external damages are monetized consistently.
+
+##### Assumption W6. Outside welfare components are invariant or accounted for
+
+Any omitted market effects and exogenous income components are either unchanged across counterfactuals or explicitly incorporated elsewhere.
+
+Under these assumptions,
+
+$$
+u_i=
+CS_i+\bar y_i+\sum_j\theta_{ij}\pi_j+T_i-D_i(E).
+$$
+
+Aggregating,
+
+$$
+W=
+\sum_iCS_i+
+\sum_i\bar y_i+
+\sum_j\pi_j+
+GR-D(E).
+$$
+
+Taking counterfactual differences,
+
+$$
+\boxed{
+\Delta W
+=
+\Delta CS+
+\Delta\Pi+
+\Delta GR-
+\Delta D.
+}
+$$
+
+When producer surplus is defined net of all changing investment and fixed costs, this becomes the familiar expression
+
+$$
+\boxed{
+\Delta W
+=
+\Delta CS+
+\Delta PS+
+\Delta GR-
+\Delta D.
+}
+$$
+
+---
+
+### 6. Summary of the distinctions
+
+| | Partial equilibrium | General equilibrium | Quasilinear preferences |
+|---|---|---|---|
+| Concept | Equilibrium scope | Equilibrium scope | Preference structure |
+| Formal object | $Z_A(p_A,\bar p_B)=0$ | $Z(p)=0$ | $u(q,m)=B(q)+m$ |
+| Outside market prices | Exogenous | Jointly determined within the economy | Unrestricted |
+| Income effects | Possible | Possible | Zero for non-numeraire goods at interior solutions |
+| Constant marginal utility of income | Not required | Not required | Available under the normalized representation |
+| $CV=EV=\Delta CS$ at fixed income | Not guaranteed | Not guaranteed | Yes, subject to interiority |
+| Compatible with endogenous entry and investment | Yes | Yes | Yes |
+
+### 7. How I would characterize your avocado model
+
+Formally, your model is a **dynamic, multi-market partial-equilibrium model with irreversible investment, heterogeneous producers, and environmental externalities**.
+
+To provide a complete microfoundation for its welfare analysis, I would explicitly maintain the following assumptions:
+
+1. **Partial equilibrium.** Prices and returns outside the modeled avocado markets are taken as given, and relevant opportunity costs are incorporated into production and investment costs.
+2. **Quasilinear consumer preferences.** Consumers in each destination market have preferences quasilinear in a composite numeraire, with interior numeraire consumption.
+3. **Risk-neutral producers.** Orchard owners maximize expected discounted monetary payoffs.
+4. **Equal welfare weights.** The aggregate planner assigns equal social value to a dollar accruing to any modeled market participant.
+5. **Common discounting.** The planner discounts monetary benefits and costs using the same discount factor across participants.
+6. **Monetized externalities.** Carbon damages are valued using the social cost of carbon.
+
+These assumptions justify the following discounted surplus criterion:
+
+$$
+\boxed{
+W=
+\mathbb E_0
+\sum_{t=0}^{\infty}\beta^t
+\left[
+\sum_x CS_{xt}
++
+\sum_j\pi_{jt}
++
+GR_t
+-
+D(E_t)
+\right].
+}
+$$
+
+The three main theoretical connections to remember are:
+
+$$
+\begin{aligned}
+\text{Partial equilibrium}
+&\implies \text{Which markets we account for}\\[5pt]
+\text{Quasilinearity}
+&\implies CV=EV=\Delta CS
+\quad\text{(fixed income)}\\[5pt]
+\text{Equal dollar weights and consistent accounting}
+&\implies \text{Aggregate surplus welfare}.
+\end{aligned}
+$$
+
+Each assumption does a separate piece of theoretical work.
+
+<a id="exchange-11"></a>
+
+## 11. Opportunity costs at given prices
+
+**User**
+
+    Opportunity costs of resources can be evaluated at given prices. What this mean
+
+**Assistant**
+
+**Opportunity cost is the value of the best alternative use of a resource that must be forgone when using that resource for a particular activity.**
+
+When we say that opportunity costs can be evaluated at given prices in partial equilibrium, we mean that we can value the resources used in production using exogenous prices, without explicitly modeling how the demand for those resources changes their equilibrium prices and alternative uses.
+
+Let's use your avocado paper as an example.
+
+### 1. Opportunity cost of labor
+
+Suppose an avocado orchard produces output according to
+
+$$
+q_A=F_A(L_A),
+$$
+
+where $L_A$ is agricultural labor.
+
+The orchard solves
+
+$$
+\max_{L_A}p_AF_A(L_A)-wL_A.
+$$
+
+Suppose the prevailing agricultural wage is
+
+$$
+w=\$20/\text{day}.
+$$
+
+If the orchard hires 100 worker-days, its labor expenditure is
+
+$$
+wL_A=\$2,000.
+$$
+
+But why should this be considered a social resource cost?
+
+After all, the \$2,000 paid by the orchard is income received by workers. Isn't this just a transfer?
+
+The answer is that these workers could have produced something else.
+
+Suppose their alternative employment is maize production:
+
+$$
+q_M=F_M(L_M).
+$$
+
+Under competitive labor markets, an interior profit-maximizing maize producer satisfies
+
+$$
+p_MF_M'(L_M)=w.
+$$
+
+Therefore,
+
+$$
+\boxed{
+w=p_MF_M'(L_M).
+}
+$$
+
+The wage represents the value of the marginal product of labor in its alternative use.
+
+Transferring one worker-day from maize production to avocado production causes society to forgo approximately \$20 worth of maize production.
+
+That is the economic opportunity cost.
+
+### 2. How partial equilibrium simplifies this
+
+Suppose trade liberalization increases avocado labor demand from $L_A^0$ to $L_A^1$.
+
+Under partial equilibrium, we assume
+
+$$
+w=\bar w
+$$
+
+and calculate the additional opportunity cost as
+
+$$
+\boxed{
+\Delta OC=\bar w(L_A^1-L_A^0).
+}
+$$
+
+We implicitly assume that the agricultural sector can supply additional labor at this opportunity cost.
+
+This might be reasonable if:
+
+- The avocado industry is small relative to the regional labor market.
+- Workers can move readily between sectors.
+- The supply of labor to avocado production is approximately perfectly elastic.
+
+We can therefore incorporate labor opportunity costs without explicitly solving a model of maize production and regional labor markets.
+
+---
+
+### 3. What would happen in general equilibrium?
+
+Suppose instead that the regional economy has a fixed labor endowment:
+
+$$
+L_A+L_M=\bar L.
+$$
+
+There are two production sectors:
+
+$$
+q_A=F_A(L_A),
+$$
+
+$$
+q_M=F_M(L_M).
+$$
+
+Both sectors compete for the same labor.
+
+Competitive equilibrium requires
+
+$$
+p_AF_A'(L_A)=w
+$$
+
+and
+
+$$
+p_MF_M'(L_M)=w.
+$$
+
+Combining them,
+
+$$
+\boxed{
+p_AF_A'(L_A)
+=
+p_MF_M'(\bar L-L_A).
+}
+$$
+
+Suppose avocado liberalization raises $p_A$.
+
+This generates the following responses, holding maize prices fixed and assuming diminishing marginal products:
+
+$$
+p_A\uparrow
+\Rightarrow L_A\uparrow
+\Rightarrow L_M\downarrow
+\Rightarrow F_M'(L_M)\uparrow
+\Rightarrow w\uparrow.
+$$
+
+As increasingly more labor moves into avocado production, the opportunity cost of withdrawing another worker from maize production rises.
+
+The exact opportunity cost is now
+
+$$
+\begin{aligned}
+\Delta OC
+&=
+p_M\left[F_M(L_M^0)-F_M(L_M^1)\right]\\
+&=
+\int_{L_A^0}^{L_A^1}
+p_MF_M'(\bar L-\ell)\,d\ell.
+\end{aligned}
+$$
+
+Define the inverse labor supply curve facing the avocado sector:
+
+$$
+w(\ell)=p_MF_M'(\bar L-\ell).
+$$
+
+Then
+
+$$
+\boxed{
+\Delta OC^{GE}
+=
+\int_{L_A^0}^{L_A^1}w(\ell)\,d\ell.
+}
+$$
+
+Compare the two approaches:
+
+$$
+\boxed{
+\begin{aligned}
+\Delta OC^{PE}
+&=\bar w\Delta L_A,\\[6pt]
+\Delta OC^{GE}
+&=\int_{L_A^0}^{L_A^1}w(\ell)\,d\ell.
+\end{aligned}
+}
+$$
+
+With an upward-sloping labor supply curve, using the original wage throughout will underestimate the opportunity cost of expansion.
+
+#### Numerical example
+
+Suppose the avocado industry hires 100 additional worker-days, and the equilibrium wage increases linearly from \$20 to \$30.
+
+| Calculation | Amount |
+|---|---:|
+| Opportunity cost evaluated at initial wage | \$2,000 |
+| Actual opportunity cost under linear marginal costs | \$2,500 |
+| Additional workers' expenditure at final wage | \$3,000 |
+
+The actual resource cost is the integral of marginal opportunity costs.
+
+This also illustrates why payments to factors of production and social resource costs need not coincide.
+
+---
+
+### 4. Applying this to land conversion in your avocado paper
+
+I think land is an even more important example for your research.
+
+Suppose one hectare can be used for either maize or avocado production.
+
+Maize generates annual net returns of
+
+$$
+\pi_M=\$1,000/\text{ha}.
+$$
+
+Avocado production generates annual operating returns of
+
+$$
+\pi_A=\$5,000/\text{ha}.
+$$
+
+Establishing the orchard requires a sunk investment of
+
+$$
+f=\$20,000/\text{ha}.
+$$
+
+Suppose $\beta=0.95$, and for simplicity assume production begins immediately and returns remain constant forever.
+
+#### Ignoring land opportunity costs
+
+The value of planting avocados is
+
+$$
+V_A=\frac{\pi_A}{1-\beta}-f.
+$$
+
+Therefore,
+
+$$
+V_A=\frac{5,000}{0.05}-20,000
+=\$80,000.
+$$
+
+#### Accounting for land opportunity costs
+
+The value of continuing maize production is
+
+$$
+V_M=\frac{\pi_M}{1-\beta}
+=\$20,000.
+$$
+
+The incremental value of conversion is
+
+$$
+\begin{aligned}
+\Delta V
+&=V_A-V_M\\
+&=\frac{\pi_A-\pi_M}{1-\beta}-f\\
+&=\$60,000.
+\end{aligned}
+$$
+
+The \$20,000 difference represents the discounted opportunity cost of land.
+
+Even if the farmer already owns the land and never makes any rental payment, **the land still has an economic cost**.
+
+---
+
+### 5. How this relates to your current model specification
+
+Your draft currently specifies flow profits as
+
+$$
+\bar\pi_{it}=
+\begin{cases}
+(p_t(x_{mt})-\tau_{it})\eta_{it}
+&\text{if orchard},\\
+0&\text{otherwise}.
+\end{cases}
+$$
+
+You normalize the outside option to zero.
+
+This raises an important question about the interpretation of your estimated planting cost $f_{it}$.
+
+Suppose the underlying economic problem is
+
+$$
+V_A=
+-F_i+
+\sum_{t=0}^{\infty}\beta^t\pi_{A,it}
+$$
+
+and
+
+$$
+V_M=
+\sum_{t=0}^{\infty}\beta^t\pi_{M,it}.
+$$
+
+Then
+
+$$
+V_A-V_M=
+-F_i+
+\sum_{t=0}^{\infty}
+\beta^t(\pi_{A,it}-\pi_{M,it}).
+$$
+
+If maize returns are constant, we can define an effective planting cost:
+
+$$
+\boxed{
+f_i=F_i+\frac{\pi_{M,i}}{1-\beta}.
+}
+$$
+
+The incremental value becomes
+
+$$
+V_A-V_M
+=
+-f_i+
+\sum_{t=0}^{\infty}\beta^t\pi_{A,it}.
+$$
+
+This is consistent with normalizing the outside option to zero.
+
+Your estimated planting cost could therefore incorporate:
+
+- Physical orchard establishment costs.
+- Forgone agricultural returns.
+- Opportunity costs of land.
+- Other unobserved conversion costs.
+
+However, this interpretation requires that these costs are appropriately captured by the estimated parameters and remain valid under counterfactual policies. Normalizing the outside option to zero alone does not guarantee this.
+
+For example, if widespread avocado expansion raises maize prices and consequently increases the profitability of remaining maize farmland, then
+
+$$
+\pi_{M,i}^{counterfactual}
+\neq
+\pi_{M,i}^{baseline}.
+$$
+
+Holding $f_i$ fixed would omit this equilibrium feedback.
+
+---
+
+### 6. The deeper theoretical justification
+
+Suppose the economy has two sectors and a fixed resource endowment $R$.
+
+A social planner solves
+
+$$
+\max_{R_A,R_B}
+B_A(F_A(R_A))+B_B(F_B(R_B))
+$$
+
+subject to
+
+$$
+R_A+R_B=\bar R.
+$$
+
+The Lagrangian is
+
+$$
+\mathcal L=
+B_A(F_A(R_A))
++B_B(F_B(R_B))
++\lambda(\bar R-R_A-R_B).
+$$
+
+The first-order conditions are
+
+$$
+B_A'(F_A(R_A))F_A'(R_A)=\lambda,
+$$
+
+$$
+B_B'(F_B(R_B))F_B'(R_B)=\lambda.
+$$
+
+Here,
+
+$$
+\boxed{
+\lambda=\frac{\partial W^*}{\partial\bar R}
+}
+$$
+
+is the **shadow price of the resource**, representing its marginal social value.
+
+Under competitive, undistorted market conditions, the equilibrium resource price coincides with this shadow price:
+
+$$
+w=\lambda.
+$$
+
+This is the fundamental justification for using market prices to evaluate resource opportunity costs in welfare analysis.
+
+If markets are distorted by externalities, subsidies, market power, or other frictions, market prices may differ from social shadow prices.
+
+---
+
+**In the context of your paper**, saying that opportunity costs can be evaluated at given prices means that you assume the additional land, labor, capital, and other resources required for avocado expansion can be valued using their prevailing alternative-use values, without solving for how liberalization changes those values.
+
+That is a substantive partial-equilibrium assumption, especially in municipalities where avocado production accounts for a large share of local economic activity.
+
+<a id="exchange-12"></a>
+
+## 12. Upper and lower bounds on welfare gains
+
+**User**
+
+In this case can we say whether our welfare estimate will be upper bound, lower vound rtc
+
+**Assistant**
+
+**Potentially, yes.** In your avocado paper, if earlier trade liberalization induces greater orchard expansion and thereby increases the opportunity costs of land and labor, holding those opportunity costs fixed can generate an **upper bound on the welfare gains from earlier liberalization**.
+
+However, establishing a formal upper bound requires additional assumptions. Partial equilibrium alone does not guarantee the direction of bias.
+
+Let's derive this carefully.
+
+### 1. Formal framework
+
+Suppose there are two sectors:
+
+- $A$: avocado production.
+- $M$: maize production (the alternative land use).
+
+The economy has a fixed land endowment
+
+$$
+L_A+L_M=\bar L.
+$$
+
+Production technologies satisfy
+
+$$
+Q_A=F_A(L_A),\qquad Q_M=F_M(L_M),
+$$
+
+where
+
+$$
+F_j'>0,\qquad F_j''<0.
+$$
+
+Let the gross consumption benefits in each sector be
+
+$$
+B_j(Q_j)=\int_0^{Q_j}P_j(q)\,dq.
+$$
+
+Let $C_A(L_A)$ denote the direct resource costs of establishing avocado orchards, excluding the opportunity cost of land.
+
+Aggregate welfare is
+
+$$
+W(L_A)
+=
+B_A(F_A(L_A))
++
+B_M(F_M(\bar L-L_A))
+-
+C_A(L_A).
+$$
+
+Define two allocations:
+
+$$
+L_A^0=\text{baseline avocado acreage},
+$$
+
+$$
+L_A^1=\text{counterfactual avocado acreage}.
+$$
+
+Suppose earlier liberalization increases avocado planting:
+
+$$
+L_A^1>L_A^0.
+$$
+
+### 2. True welfare gains accounting for opportunity costs
+
+The change in aggregate welfare is
+
+$$
+\begin{aligned}
+\Delta W^{GE}
+={}&
+\underbrace{
+B_A(F_A(L_A^1))-B_A(F_A(L_A^0))
+}_{\text{Additional avocado consumption benefits}}\\[4pt]
+&-
+\underbrace{
+[C_A(L_A^1)-C_A(L_A^0)]
+}_{\text{Additional direct resource costs}}\\[4pt]
+&-
+\underbrace{
+[B_M(F_M(L_M^0))-B_M(F_M(L_M^1))]
+}_{\text{Forgone maize consumption benefits}}.
+\end{aligned}
+$$
+
+Define the marginal opportunity cost of converting land into avocados as
+
+$$
+\boxed{
+r(L_A)
+=
+P_M(F_M(\bar L-L_A))
+F_M'(\bar L-L_A).
+}
+$$
+
+This is the value of the marginal product of land in maize production.
+
+The total opportunity cost of expansion is therefore
+
+$$
+OC^{GE}
+=
+\int_{L_A^0}^{L_A^1}r(\ell)\,d\ell.
+$$
+
+Consequently,
+
+$$
+\boxed{
+\Delta W^{GE}
+=
+\Delta B_A-\Delta C_A
+-
+\int_{L_A^0}^{L_A^1}r(\ell)\,d\ell.
+}
+$$
+
+### 3. Partial-equilibrium welfare gains
+
+Suppose your model evaluates land opportunity costs at their baseline value:
+
+$$
+r^0=r(L_A^0).
+$$
+
+The estimated opportunity cost is
+
+$$
+OC^{PE}=r^0(L_A^1-L_A^0).
+$$
+
+Therefore,
+
+$$
+\boxed{
+\Delta W^{PE}
+=
+\Delta B_A-\Delta C_A
+-r^0(L_A^1-L_A^0).
+}
+$$
+
+Subtracting the two welfare expressions,
+
+$$
+\boxed{
+\Delta W^{PE}-\Delta W^{GE}
+=
+\int_{L_A^0}^{L_A^1}
+[r(\ell)-r^0]\,d\ell.
+}
+$$
+
+This equation determines the direction of the bias, holding the counterfactual allocation fixed.
+
+### 4. Establishing the upper bound
+
+Differentiate the marginal opportunity cost function:
+
+$$
+r(L_A)=P_M(F_M(L_M))F_M'(L_M),
+$$
+
+where $L_M=\bar L-L_A$.
+
+We obtain
+
+$$
+\frac{dr}{dL_A}
+=
+-P_M'(Q_M)[F_M'(L_M)]^2
+-P_M(Q_M)F_M''(L_M).
+$$
+
+Under downward-sloping maize demand,
+
+$$
+P_M'(Q_M)<0,
+$$
+
+and diminishing marginal productivity of land,
+
+$$
+F_M''(L_M)<0,
+$$
+
+we have
+
+$$
+\boxed{
+\frac{dr}{dL_A}>0.
+}
+$$
+
+There are two economic mechanisms:
+
+- **Price effect.** Converting maize land to avocados reduces maize supply, increasing maize prices.
+- **Marginal productivity effect.** As less land is devoted to maize, the marginal product of remaining maize land increases, given diminishing returns.
+
+Consequently,
+
+$$
+r(\ell)\geq r^0
+\qquad
+\forall \ell\in[L_A^0,L_A^1].
+$$
+
+Therefore,
+
+$$
+\int_{L_A^0}^{L_A^1}
+[r(\ell)-r^0]\,d\ell\geq0.
+$$
+
+This establishes
+
+$$
+\boxed{
+\Delta W^{PE}\geq\Delta W^{GE}.
+}
+$$
+
+##### Proposition
+
+Suppose that:
+
+1. The baseline opportunity cost equals the marginal social value of land in its alternative use.
+2. The marginal opportunity cost of land conversion is weakly increasing.
+3. Both welfare calculations evaluate the same counterfactual allocation.
+4. All other welfare components are correctly measured.
+
+Then evaluating land opportunity costs at baseline prices provides an upper bound on the welfare gains from avocado expansion.
+
+---
+
+### 5. How large is the bias?
+
+Suppose marginal opportunity costs are linear:
+
+$$
+r(L_A)=r^0+\kappa(L_A-L_A^0),
+$$
+
+where $\kappa>0$.
+
+Then
+
+$$
+\begin{aligned}
+OC^{GE}
+&=
+\int_{L_A^0}^{L_A^1}
+[r^0+\kappa(\ell-L_A^0)]d\ell\\
+&=
+r^0\Delta L_A+
+\frac{\kappa}{2}(\Delta L_A)^2.
+\end{aligned}
+$$
+
+The PE estimate is
+
+$$
+OC^{PE}=r^0\Delta L_A.
+$$
+
+Therefore,
+
+$$
+\boxed{
+\Delta W^{PE}-\Delta W^{GE}
+=
+\frac{\kappa}{2}(\Delta L_A)^2.
+}
+$$
+
+More generally, using a Taylor expansion,
+
+$$
+\boxed{
+\Delta W^{PE}-\Delta W^{GE}
+=
+\frac12r'(L_A^0)(\Delta L_A)^2
++
+o((\Delta L_A)^2).
+}
+$$
+
+This has an interesting implication for your paper.
+
+**The omitted opportunity-cost adjustment is second-order in the magnitude of land expansion**, provided baseline marginal opportunity costs are correctly measured.
+
+This is an application of the envelope-type logic underlying many partial-equilibrium welfare approximations.
+
+However, your counterfactual involves potentially substantial land conversion over several decades. A second-order term could still be quantitatively important.
+
+##### Numerical example
+
+Suppose a counterfactual converts an additional 10,000 hectares to avocado production.
+
+The annual opportunity cost of land increases linearly from \$1,000 to \$1,500 per hectare.
+
+| Component | Partial equilibrium | Endogenous opportunity costs |
+|---|---:|---:|
+| Additional gross benefits | \$30 million | \$30 million |
+| Direct production costs | \$5 million | \$5 million |
+| Land opportunity costs | \$10 million | \$12.5 million |
+| **Annual welfare gains** | **\$15 million** | **\$12.5 million** |
+
+The PE estimate overstates welfare gains by \$2.5 million, or 20% of the welfare gain accounting for endogenous opportunity costs.
+
+---
+
+### 6. What if equilibrium planting decisions also change?
+
+This is where the argument becomes more subtle and particularly relevant to your structural model.
+
+So far, we have evaluated identical counterfactual allocations. But if land prices increase, orchard owners may also change their planting decisions.
+
+Let
+
+$$
+\mathcal A
+$$
+
+denote the set of feasible counterfactual allocations.
+
+Define
+
+$$
+W^{PE}(a)=B(a)-C(a)-r^0a
+$$
+
+and
+
+$$
+W^{GE}(a)=B(a)-C(a)-OC(a),
+$$
+
+with the opportunity-cost levels normalized to agree at the baseline.
+
+Suppose
+
+$$
+OC(a)\geq r^0a
+\qquad\forall a\in\mathcal A.
+$$
+
+Then
+
+$$
+W^{PE}(a)\geq W^{GE}(a)
+\qquad\forall a\in\mathcal A.
+$$
+
+If both allocations are chosen by welfare-maximizing planners,
+
+$$
+a^{PE}\in\arg\max_a W^{PE}(a),
+$$
+
+$$
+a^{GE}\in\arg\max_a W^{GE}(a),
+$$
+
+then
+
+$$
+\begin{aligned}
+W^{PE}(a^{PE})
+&\geq W^{PE}(a^{GE})\\
+&\geq W^{GE}(a^{GE}).
+\end{aligned}
+$$
+
+Thus, with a common baseline,
+
+$$
+\boxed{
+\Delta W^{PE}\geq\Delta W^{GE}.
+}
+$$
+
+So the bound can survive endogenous allocation changes under suitable optimization conditions.
+
+**However, your empirical model does not automatically satisfy these conditions.**
+
+Your model features:
+
+- Irreversible investments.
+- Unanticipated market access.
+- Potentially distorted packer margins.
+- Administrative rationing.
+- Environmental externalities.
+
+The decentralized equilibrium need not maximize social welfare.
+
+Consequently, endogenous changes in planting could mitigate other distortions, and a general upper-bound result would require further argument.
+
+---
+
+### 7. What about other omitted GE channels in your avocado paper?
+
+This is where I would distinguish different sources of potential bias.
+
+Assume the relevant counterfactual is upfront liberalization relative to historical staggered liberalization.
+
+| Omitted channel | Economic mechanism | Potential bias in estimated welfare gains |
+|---|---|---|
+| Endogenous agricultural wages | Expansion raises marginal opportunity cost of labor | Upward, under increasing opportunity costs |
+| Endogenous agricultural land rents | Alternative land becomes scarcer | Upward, under increasing opportunity costs |
+| Higher maize prices | Forgone agricultural production becomes more valuable | Upward, conditional on net displacement |
+| Water scarcity | Additional irrigation imposes costs on other users | Upward if net damages increase |
+| Biodiversity losses | Additional deforestation creates unpriced damages | Upward if net damages increase |
+| Packer resource costs | Additional exports require real processing and logistical resources | Upward if omitted costs increase |
+| Local agglomeration economies | Expansion improves infrastructure or productivity | Downward if positive spillovers increase |
+| Knowledge spillovers | Exporting improves productivity of neighboring farms | Downward if positive spillovers increase |
+| Endogenous migration | Labor inflows and local housing-market adjustments | Ambiguous |
+| Changes in planting composition | Higher input prices alter which orchards enter | Ambiguous |
+
+Several of these channels are related and should not be added independently without checking for double counting.
+
+The general principle is that omitted negative externalities and increasing opportunity costs tend to overstate gains, while omitted positive externalities tend to understate them.
+
+---
+
+### 8. An important issue specific to your paper — timing versus expansion
+
+Your paper is primarily about **the timing of liberalization**, which differs from comparing trade liberalization with no liberalization.
+
+This matters for the direction of the bias.
+
+Let
+
+$$
+L_t^U=\text{avocado acreage under upfront access},
+$$
+
+$$
+L_t^D=\text{avocado acreage under staggered access}.
+$$
+
+Suppose the true opportunity cost function each period is $C_t(L)$, while your model uses $\widehat C_t(L)$.
+
+Define the omitted cost as
+
+$$
+R_t(L)=C_t(L)-\widehat C_t(L).
+$$
+
+Holding other welfare components and allocations fixed, the bias in estimated counterfactual gains is
+
+$$
+\boxed{
+\widehat{\Delta W}-\Delta W
+=
+\sum_{t=0}^{\infty}\beta^t
+\left[
+R_t(L_t^U)-R_t(L_t^D)
+\right].
+}
+$$
+
+Even if opportunity costs are underestimated in both regimes,
+
+$$
+R_t(L_t^U)>0,\qquad R_t(L_t^D)>0,
+$$
+
+this alone does not establish an upper bound on their difference.
+
+You need
+
+$$
+\sum_t\beta^tR_t(L_t^U)
+\geq
+\sum_t\beta^tR_t(L_t^D).
+$$
+
+For example, upfront access might induce earlier planting by more productive orchards, which subsequently crowd out a large number of relatively unproductive orchards.
+
+Then upfront liberalization could generate:
+
+- More avocado production.
+- Less total land conversion in the long run.
+- Lower aggregate land opportunity costs.
+
+Indeed, your stylized model explicitly allows the composition of entrants to change through compliers and defiers.
+
+This makes an unconditional upper-bound claim particularly difficult in your setting.
+
+A sufficient alternative for the land-cost channel would be to approximate the true convex opportunity-cost function using its tangent at the historical allocation in each period:
+
+$$
+\widehat C_t(L)
+=
+C_t(L_t^D)+C_t'(L_t^D)(L-L_t^D).
+$$
+
+By convexity,
+
+$$
+C_t(L)\geq\widehat C_t(L)
+\qquad\forall L.
+$$
+
+Since the approximation is exact at $L_t^D$, the estimated welfare gain is an upper bound for this channel at the given allocations, even when counterfactual acreage falls in some periods.
+
+Whether your estimated planting costs implement such an approximation is a separate empirical question.
+
+---
+
+### 9. What I would write in your paper
+
+Given your current model, I would be comfortable making a **conditional upper-bound argument** for the opportunity-cost channel, while avoiding an unconditional upper-bound claim for overall welfare.
+
+For example:
+
+> Our partial-equilibrium framework abstracts from endogenous adjustments in agricultural factor markets. To the extent that accelerated liberalization increases demand for agricultural land and labor, raising their marginal opportunity costs, evaluating these resources at prevailing prices may overstate the welfare gains from earlier market access. Under convex resource opportunity costs and holding counterfactual allocations fixed, a first-order approximation around the historical allocation provides an upper bound on welfare gains through this channel.
+
+You could also add:
+
+> The sign of the overall general-equilibrium adjustment remains theoretically ambiguous, as endogenous factor prices may alter orchard entry, investment, and the composition of production across locations.
+
+I think this distinction is particularly valuable for your paper because **the same first-mover misallocation mechanism that motivates the paper also complicates the welfare bound**. Earlier liberalization may allow more productive orchards to meet demand using fewer resources, potentially reducing some of the omitted opportunity costs.
+
+<a id="exchange-13"></a>
+
+## 13. Identifying the marginal utility of income
+
+**User**
+
+btw, in discrete choice, how do we get marginal utility of income if income gets canceled
+
+**Assistant**
+
+This is an important **identification question** in discrete-choice demand estimation.
+
+The short answer is that **we identify the marginal utility of income through the price coefficient**, under the assumption that price enters utility through remaining disposable income.
+
+Let's derive this formally.
+
+### 1. Start from the microfoundation
+
+Suppose consumer $i$ chooses one product $j$ and consumes a continuous numeraire good $m$.
+
+Preferences are quasilinear:
+
+$$
+u_{ij}(m)=x_j'\beta+\xi_j+\alpha m+\epsilon_{ij}.
+$$
+
+The budget constraint is
+
+$$
+p_j+m=y_i.
+$$
+
+Substituting,
+
+$$
+\begin{aligned}
+u_{ij}
+&=x_j'\beta+\xi_j+\alpha(y_i-p_j)+\epsilon_{ij}\\
+&=\underbrace{\alpha y_i}_{\text{Common across alternatives}}
++x_j'\beta+\xi_j
+-\underbrace{\alpha p_j}_{\text{Varies across alternatives}}
++\epsilon_{ij}.
+\end{aligned}
+$$
+
+Notice that the same parameter $\alpha$ governs both income and price:
+
+$$
+\boxed{
+\frac{\partial u_{ij}}{\partial y_i}
+=
+-\frac{\partial u_{ij}}{\partial p_j}
+=\alpha.
+}
+$$
+
+This equality comes from the budget constraint and the assumption that price affects utility exclusively through remaining income.
+
+### 2. Why income cancels but $\alpha$ survives
+
+The consumer chooses product $j$ over product $k$ if
+
+$$
+u_{ij}>u_{ik}.
+$$
+
+Substituting,
+
+$$
+\begin{aligned}
+x_j'\beta+\xi_j+\alpha(y_i-p_j)+\epsilon_{ij}
+>
+x_k'\beta+\xi_k+\alpha(y_i-p_k)+\epsilon_{ik}.
+\end{aligned}
+$$
+
+Taking differences,
+
+$$
+\boxed{
+u_{ij}-u_{ik}
+=
+(x_j-x_k)'\beta
++(\xi_j-\xi_k)
+-\alpha(p_j-p_k)
++(\epsilon_{ij}-\epsilon_{ik}).
+}
+$$
+
+The income level cancels because it is common across alternatives.
+
+However, **the price difference remains**, allowing us to identify how consumers trade off money against product characteristics.
+
+Intuitively, we learn the value consumers place on an additional dollar by observing how their choices respond to differences in prices.
+
+### 3. How we estimate it in logit demand
+
+Suppose
+
+$$
+\epsilon_{ij}\overset{iid}{\sim}T1EV(0,1).
+$$
+
+The choice probability is
+
+$$
+s_{ij}
+=
+\frac{\exp(x_j'\beta-\alpha p_j+\xi_j)}
+{\sum_k\exp(x_k'\beta-\alpha p_k+\xi_k)}.
+$$
+
+Normalizing outside-option mean utility to zero gives
+
+$$
+s_j=
+\frac{\exp(x_j'\beta-\alpha p_j+\xi_j)}
+{1+\sum_k\exp(x_k'\beta-\alpha p_k+\xi_k)}.
+$$
+
+Taking log share differences, as in standard Berry inversion,
+
+$$
+\boxed{
+\ln s_j-\ln s_0
+=
+x_j'\beta-\alpha p_j+\xi_j.
+}
+$$
+
+We can estimate this equation using price variation, typically with instruments to address price endogeneity.
+
+The estimated price coefficient is
+
+$$
+\hat\beta_p=-\hat\alpha.
+$$
+
+Under the maintained utility specification, we interpret
+
+$$
+\boxed{
+\widehat{MU}_{income}=-\hat\beta_p.
+}
+$$
+
+We do not need to observe income to estimate this coefficient in the homogeneous quasilinear logit model.
+
+### 4. But there is a deeper identification issue — utility scale
+
+Strictly speaking, discrete-choice models do not identify the absolute marginal utility of income.
+
+Suppose the actual utility specification is
+
+$$
+u_{ij}
+=
+x_j'\beta+\alpha(y_i-p_j)+\sigma\epsilon_{ij},
+$$
+
+where $\epsilon_{ij}$ follows a standard Type I extreme value distribution.
+
+Dividing by $\sigma$,
+
+$$
+\frac{u_{ij}}{\sigma}
+=
+x_j'\frac{\beta}{\sigma}
++
+\frac{\alpha}{\sigma}(y_i-p_j)
++\epsilon_{ij}.
+$$
+
+Because multiplying utility by a positive constant preserves choices, the data identify only
+
+$$
+\boxed{
+\frac{\beta}{\sigma},
+\qquad
+\frac{\alpha}{\sigma}.
+}
+$$
+
+We conventionally normalize $\sigma=1$.
+
+Thus, the estimated price coefficient identifies the marginal utility of income **relative to the scale of unobserved utility shocks**.
+
+Fortunately, this is sufficient for monetary welfare analysis.
+
+### 5. Why scale normalization does not matter for CV
+
+Recall that
+
+$$
+CV=\frac{\Delta \mathbb E[V]}{\alpha}.
+$$
+
+Suppose we normalize utility by $\sigma$.
+
+Then
+
+$$
+\widetilde V=\frac{V}{\sigma},
+\qquad
+\widetilde\alpha=\frac{\alpha}{\sigma}.
+$$
+
+Consequently,
+
+$$
+\begin{aligned}
+CV
+&=\frac{\Delta\mathbb E[\widetilde V]}
+{\widetilde\alpha}\\[4pt]
+&=\frac{\Delta\mathbb E[V]/\sigma}{\alpha/\sigma}\\[4pt]
+&=\boxed{\frac{\Delta\mathbb E[V]}{\alpha}}.
+\end{aligned}
+$$
+
+The arbitrary utility scale cancels.
+
+This is also why willingness to pay for a product characteristic is identified:
+
+$$
+WTP_k=
+\frac{\beta_k/\sigma}{\alpha/\sigma}
+=
+\frac{\beta_k}{\alpha}.
+$$
+
+Both welfare and willingness to pay are expressed in dollars and are invariant to the utility scale normalization.
+
+### 6. What exactly is assumed versus identified?
+
+Consider a more general specification:
+
+$$
+u_{ij}
+=
+x_j'\beta
++\underbrace{\lambda y_i}_{\text{Income effect}}
+-\underbrace{\alpha p_j}_{\text{Price effect}}
++\epsilon_{ij}.
+$$
+
+Taking utility differences,
+
+$$
+u_{ij}-u_{ik}
+=
+(x_j-x_k)'\beta
+-\alpha(p_j-p_k)
++\epsilon_{ij}-\epsilon_{ik}.
+$$
+
+Here, $\lambda$ disappears completely.
+
+No amount of product choice data can separately identify $\lambda$ from this specification alone, even if household income is observed.
+
+To interpret the price coefficient as the marginal utility of income, we impose the structural restriction
+
+$$
+\boxed{\lambda=\alpha.}
+$$
+
+This restriction follows from specifying utility over disposable income $y_i-p_j$.
+
+| Object | Identification |
+|---|---|
+| Price sensitivity $\alpha/\sigma$ | Identified from suitable price variation |
+| Absolute utility scale $\sigma$ | Normalized |
+| Common additive income coefficient $\lambda/\sigma$ | Not separately identified |
+| Equality $\lambda=\alpha$ | Implied by the disposable-income specification |
+| Monetary welfare changes | Identified under these maintained assumptions |
+
+### 7. What happens in BLP with heterogeneous price sensitivity?
+
+Suppose instead that
+
+$$
+u_{ij}
+=
+x_j'\beta_i+\alpha_i(y_i-p_j)+\xi_j+\epsilon_{ij},
+$$
+
+where
+
+$$
+\alpha_i=\bar\alpha+\pi\ln y_i+\sigma_\alpha\nu_i.
+$$
+
+Although $\alpha_i y_i$ still cancels across alternatives for a given consumer, the interaction between income and price remains:
+
+$$
+-\alpha_i p_j
+=
+-\bar\alpha p_j
+-\pi p_j\ln y_i
+-\sigma_\alpha\nu_i p_j.
+$$
+
+Consequently, observed income variation and substitution patterns can help identify heterogeneity in price sensitivity.
+
+For the welfare calculation, if $\alpha_i$ is treated as a fixed consumer type during compensation, then
+
+$$
+\mathbb E[CV_i]
+=
+\frac{1}{\alpha_i}
+\left[
+\ln\sum_j e^{\delta_{ij}^1}
+-
+\ln\sum_j e^{\delta_{ij}^0}
+\right].
+$$
+
+Aggregate consumer welfare is obtained by integrating over consumer types.
+
+If instead $\alpha_i$ changes with disposable income as compensation is paid, the simple division formula generally ceases to be exact.
+
+---
+
+The fundamental distinction is between **identifying price sensitivity** and **interpreting price sensitivity as the marginal utility of income**.
+
+The former comes from observed choices and credible price variation. The latter comes from the structural utility specification and budget constraint.
+
+That is why we can conduct monetary welfare analysis even though the common income term disappears from the estimated choice probabilities.

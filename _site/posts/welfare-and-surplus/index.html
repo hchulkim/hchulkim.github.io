@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Hyoungchul Kim">
+<meta name="dcterms.date" content="2026-12-30">
+<meta name="description" content="From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy.">
+
+<title>A Discussion of Welfare in Economics – Hyoungchul Kim</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../favicon.ico" rel="icon">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-52fb789dc8fea3b14085ac186cf47895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-59946101f1aeab61fe8a4838b87a5ba1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-52fb789dc8fea3b14085ac186cf47895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="A Discussion of Welfare in Economics – Hyoungchul Kim">
+<meta property="og:description" content="From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy.">
+<meta property="og:image" content="https://www.hchulkim.com/social-card.jpg">
+<meta property="og:site_name" content="Hyoungchul Kim">
+<meta property="og:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
+<meta name="twitter:title" content="A Discussion of Welfare in Economics – Hyoungchul Kim">
+<meta name="twitter:description" content="From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy.">
+<meta name="twitter:image" content="https://www.hchulkim.com/social-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Hyoungchul Kim</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../vita/cv-kim.pdf"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../research/index.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../teaching/index.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../resources/index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posts/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../misc/index.html"> 
+<span class="menu-text">Misc.</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/hchulkim"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/hckim_econ"> <i class="bi bi-twitter" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">A Discussion of Welfare in Economics</h1>
+                  <div>
+        <div class="description">
+          From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">study</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Hyoungchul Kim </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 30, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#key-terms-before-we-begin" id="toc-key-terms-before-we-begin" class="nav-link active" data-scroll-target="#key-terms-before-we-begin">Key terms before we begin</a>
+  <ul class="collapse">
+  <li><a href="#what-are-we-evaluating" id="toc-what-are-we-evaluating" class="nav-link" data-scroll-target="#what-are-we-evaluating">What are we evaluating?</a></li>
+  <li><a href="#what-does-a-dollar-of-surplus-mean" id="toc-what-does-a-dollar-of-surplus-mean" class="nav-link" data-scroll-target="#what-does-a-dollar-of-surplus-mean">What does a dollar of surplus mean?</a></li>
+  <li><a href="#how-do-we-measure-a-change-in-well-being" id="toc-how-do-we-measure-a-change-in-well-being" class="nav-link" data-scroll-target="#how-do-we-measure-a-change-in-well-being">How do we measure a change in well-being?</a></li>
+  <li><a href="#which-markets-adjust" id="toc-which-markets-adjust" class="nav-link" data-scroll-target="#which-markets-adjust">Which markets adjust?</a></li>
+  </ul></li>
+  <li><a href="#a-policy-puzzle" id="toc-a-policy-puzzle" class="nav-link" data-scroll-target="#a-policy-puzzle">A policy puzzle</a></li>
+  <li><a href="#welfare-starts-with-a-ranking" id="toc-welfare-starts-with-a-ranking" class="nav-link" data-scroll-target="#welfare-starts-with-a-ranking">1. Welfare starts with a ranking</a></li>
+  <li><a href="#measuring-a-change-in-well-being-in-dollars" id="toc-measuring-a-change-in-well-being-in-dollars" class="nav-link" data-scroll-target="#measuring-a-change-in-well-being-in-dollars">2. Measuring a change in well-being in dollars</a>
+  <ul class="collapse">
+  <li><a href="#two-choices-of-reference-prices" id="toc-two-choices-of-reference-prices" class="nav-link" data-scroll-target="#two-choices-of-reference-prices">Two choices of reference prices</a></li>
+  </ul></li>
+  <li><a href="#why-three-different-demand-curves-appear" id="toc-why-three-different-demand-curves-appear" class="nav-link" data-scroll-target="#why-three-different-demand-curves-appear">3. Why three different demand curves appear</a>
+  <ul class="collapse">
+  <li><a href="#why-hicksian-demand-isolates-substitution" id="toc-why-hicksian-demand-isolates-substitution" class="nav-link" data-scroll-target="#why-hicksian-demand-isolates-substitution">Why Hicksian demand isolates substitution</a></li>
+  <li><a href="#a-numerical-example-with-income-effects" id="toc-a-numerical-example-with-income-effects" class="nav-link" data-scroll-target="#a-numerical-example-with-income-effects">A numerical example with income effects</a></li>
+  </ul></li>
+  <li><a href="#when-consumer-surplus-is-exact" id="toc-when-consumer-surplus-is-exact" class="nav-link" data-scroll-target="#when-consumer-surplus-is-exact">4. When consumer surplus is exact</a>
+  <ul class="collapse">
+  <li><a href="#why-dividing-by-marginal-utility-of-income-works" id="toc-why-dividing-by-marginal-utility-of-income-works" class="nav-link" data-scroll-target="#why-dividing-by-marginal-utility-of-income-works">Why dividing by marginal utility of income works</a></li>
+  <li><a href="#how-close-is-ordinary-surplus-without-quasilinearity" id="toc-how-close-is-ordinary-surplus-without-quasilinearity" class="nav-link" data-scroll-target="#how-close-is-ordinary-surplus-without-quasilinearity">How close is ordinary surplus without quasilinearity?</a></li>
+  </ul></li>
+  <li><a href="#two-formulas-that-show-up-in-empirical-work" id="toc-two-formulas-that-show-up-in-empirical-work" class="nav-link" data-scroll-target="#two-formulas-that-show-up-in-empirical-work">5. Two formulas that show up in empirical work</a>
+  <ul class="collapse">
+  <li><a href="#constant-elasticity-demand" id="toc-constant-elasticity-demand" class="nav-link" data-scroll-target="#constant-elasticity-demand">Constant-elasticity demand</a></li>
+  <li><a href="#discrete-choice-and-the-log-sum-formula" id="toc-discrete-choice-and-the-log-sum-formula" class="nav-link" data-scroll-target="#discrete-choice-and-the-log-sum-formula">Discrete choice and the log-sum formula</a></li>
+  </ul></li>
+  <li><a href="#how-household-welfare-becomes-market-surplus" id="toc-how-household-welfare-becomes-market-surplus" class="nav-link" data-scroll-target="#how-household-welfare-becomes-market-surplus">6. How household welfare becomes market surplus</a>
+  <ul class="collapse">
+  <li><a href="#the-same-calculation-from-the-resource-side" id="toc-the-same-calculation-from-the-resource-side" class="nav-link" data-scroll-target="#the-same-calculation-from-the-resource-side">The same calculation from the resource side</a></li>
+  </ul></li>
+  <li><a href="#the-bicycle-repair-subsidy-worked-through" id="toc-the-bicycle-repair-subsidy-worked-through" class="nav-link" data-scroll-target="#the-bicycle-repair-subsidy-worked-through">7. The bicycle repair subsidy, worked through</a></li>
+  <li><a href="#distribution-and-the-value-of-a-dollar" id="toc-distribution-and-the-value-of-a-dollar" class="nav-link" data-scroll-target="#distribution-and-the-value-of-a-dollar">8. Distribution and the value of a dollar</a></li>
+  <li><a href="#partial-versus-general-equilibrium" id="toc-partial-versus-general-equilibrium" class="nav-link" data-scroll-target="#partial-versus-general-equilibrium">9. Partial versus general equilibrium</a>
+  <ul class="collapse">
+  <li><a href="#the-feedback-that-partial-equilibrium-leaves-out" id="toc-the-feedback-that-partial-equilibrium-leaves-out" class="nav-link" data-scroll-target="#the-feedback-that-partial-equilibrium-leaves-out">The feedback that partial equilibrium leaves out</a></li>
+  <li><a href="#why-a-trade-model-might-report-real-income" id="toc-why-a-trade-model-might-report-real-income" class="nav-link" data-scroll-target="#why-a-trade-model-might-report-real-income">Why a trade model might report real income</a></li>
+  </ul></li>
+  <li><a href="#why-count-wages-as-costs-if-workers-receive-them" id="toc-why-count-wages-as-costs-if-workers-receive-them" class="nav-link" data-scroll-target="#why-count-wages-as-costs-if-workers-receive-them">10. Why count wages as costs if workers receive them?</a></li>
+  <li><a href="#when-is-the-partial-equilibrium-estimate-an-upper-bound" id="toc-when-is-the-partial-equilibrium-estimate-an-upper-bound" class="nav-link" data-scroll-target="#when-is-the-partial-equilibrium-estimate-an-upper-bound">11. When is the partial-equilibrium estimate an upper bound?</a>
+  <ul class="collapse">
+  <li><a href="#what-if-shops-change-their-decisions" id="toc-what-if-shops-change-their-decisions" class="nav-link" data-scroll-target="#what-if-shops-change-their-decisions">What if shops change their decisions?</a></li>
+  </ul></li>
+  <li><a href="#extending-the-calculation-over-time" id="toc-extending-the-calculation-over-time" class="nav-link" data-scroll-target="#extending-the-calculation-over-time">12. Extending the calculation over time</a></li>
+  <li><a href="#how-to-read-a-reported-welfare-gain" id="toc-how-to-read-a-reported-welfare-gain" class="nav-link" data-scroll-target="#how-to-read-a-reported-welfare-gain">13. How to read a reported welfare gain</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content">
+
+
+
+
+
+
+<p><em>This post was generated with Claude after a back-and-forth discussion with it.</em></p>
+<p><strong>Welfare</strong> measures how well off people are under an economic allocation. <strong>Surplus</strong> measures the net economic benefit in dollars, after subtracting relevant costs. This post explains how the two connect.</p>
+<section id="key-terms-before-we-begin" class="level2">
+<h2 class="anchored" data-anchor-id="key-terms-before-we-begin">Key terms before we begin</h2>
+<section id="what-are-we-evaluating" class="level3">
+<h3 class="anchored" data-anchor-id="what-are-we-evaluating">What are we evaluating?</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Allocation</strong></td>
+<td>Who consumes what, who produces what, and how scarce resources like labor and equipment are used.</td>
+</tr>
+<tr class="even">
+<td><strong>Individual welfare</strong></td>
+<td>How well off a person is under an allocation, judged by their own preferences.</td>
+</tr>
+<tr class="odd">
+<td><strong>Utility</strong></td>
+<td>A numerical ranking of preferences. Higher numbers mean more preferred outcomes, though the size of the gap depends on the chosen scale.</td>
+</tr>
+<tr class="even">
+<td><strong>Social welfare</strong></td>
+<td>A collective ranking of allocations. A social welfare function <span class="math inline">\(W=\mathcal W(u_1,\ldots,u_I)\)</span> specifies how individual outcomes aggregate into that ranking.</td>
+</tr>
+<tr class="odd">
+<td><strong>Baseline and counterfactual</strong></td>
+<td>The baseline is the reference scenario; the counterfactual is what the model predicts under an alternative policy. Throughout, <span class="math inline">\(\Delta X=X^1-X^0\)</span> means counterfactual minus baseline.</td>
+</tr>
+<tr class="even">
+<td><strong>Pareto improvement</strong></td>
+<td>A change that makes at least one person better off without making anyone else worse off.</td>
+</tr>
+<tr class="odd">
+<td><strong>Welfare weight</strong></td>
+<td>The social value placed on an extra unit of someone’s well-being. A <em>marginal social welfare weight on income</em> is the social value of giving that person one more dollar.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-does-a-dollar-of-surplus-mean" class="level3">
+<h3 class="anchored" data-anchor-id="what-does-a-dollar-of-surplus-mean">What does a dollar of surplus mean?</h3>
+<p>Suppose a rider would pay up to $70 for a repair, pays $50, and the shop spends $35 in resources to do the job. With no other effects, the rider gains $20 and the shop gains $15, for a combined gain of $35. The price simply determines how they split it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Willingness to pay</strong></td>
+<td>The maximum amount a person would pay for a benefit without being worse off than going without it.</td>
+</tr>
+<tr class="even">
+<td><strong>Consumer surplus (CS)</strong></td>
+<td>The area under inverse demand up to the quantity bought, minus expenditure. For a single unit, it is willingness to pay minus price.</td>
+</tr>
+<tr class="odd">
+<td><strong>Producer surplus (PS)</strong></td>
+<td>Revenue minus variable economic costs—what producers keep to cover fixed costs and earn profit.</td>
+</tr>
+<tr class="even">
+<td><strong>Economic profit</strong></td>
+<td>Revenue minus all economic costs, including fixed costs and forgone alternatives.</td>
+</tr>
+<tr class="odd">
+<td><strong>Opportunity cost</strong></td>
+<td>The value of the best alternative use of a resource. A mechanic who owns their shop still gives up the rent that space could earn.</td>
+</tr>
+<tr class="even">
+<td><strong>Shadow price</strong></td>
+<td>The gain in the optimized objective from relaxing a resource constraint by one unit at the margin.</td>
+</tr>
+<tr class="odd">
+<td><strong>Transfer</strong></td>
+<td>A payment from one party to another. In an equally weighted dollar sum, it cancels out when both sides are counted, though it can still change welfare by altering behavior.</td>
+</tr>
+<tr class="even">
+<td><strong>Government revenue (GR)</strong></td>
+<td>The government’s net receipts from a policy. Taxes add to it; subsidies subtract from it.</td>
+</tr>
+<tr class="odd">
+<td><strong>Externality</strong></td>
+<td>A cost or benefit an action imposes on others that the decision maker does not fully account for. <span class="math inline">\(D\)</span> denotes monetized external damage.</td>
+</tr>
+<tr class="even">
+<td><strong>Total surplus</strong></td>
+<td>Net value created across everyone included in the calculation. Here we sum private gains and the public budget, subtract changing fixed costs, and report external damages separately.</td>
+</tr>
+<tr class="odd">
+<td><strong>Deadweight loss</strong></td>
+<td>Net surplus lost relative to an efficient benchmark. What counts depends on which costs and externalities are included.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-do-we-measure-a-change-in-well-being" class="level3">
+<h3 class="anchored" data-anchor-id="how-do-we-measure-a-change-in-well-being">How do we measure a change in well-being?</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Numeraire</strong></td>
+<td>The reference good used to express other prices. Here, one unit of the composite good <span class="math inline">\(m\)</span> costs $1.</td>
+</tr>
+<tr class="even">
+<td><strong>Indirect utility</strong></td>
+<td><span class="math inline">\(v(p,y)\)</span>, the highest utility attainable at prices <span class="math inline">\(p\)</span> and income <span class="math inline">\(y\)</span>.</td>
+</tr>
+<tr class="odd">
+<td><strong>Expenditure function</strong></td>
+<td><span class="math inline">\(e(p,u)\)</span>, the minimum income needed at prices <span class="math inline">\(p\)</span> to reach utility <span class="math inline">\(u\)</span>.</td>
+</tr>
+<tr class="even">
+<td><strong>Money-metric utility</strong></td>
+<td>The income needed at a fixed set of reference prices to reach a person’s actual utility.</td>
+</tr>
+<tr class="odd">
+<td><strong>Compensating variation (CV)</strong></td>
+<td>The dollar value of a welfare change at <strong>new prices</strong>. For a gain, it is how much money you could take away afterward and leave the person as well off as before.</td>
+</tr>
+<tr class="even">
+<td><strong>Equivalent variation (EV)</strong></td>
+<td>The dollar value of the same change at <strong>old prices</strong>. For a gain, it is how much extra income beforehand would make the person as well off as the change does.</td>
+</tr>
+<tr class="odd">
+<td><strong>Marshallian demand</strong></td>
+<td>The utility-maximizing quantity at given prices and income. Price comparisons hold nominal income fixed.</td>
+</tr>
+<tr class="even">
+<td><strong>Hicksian demand</strong></td>
+<td>The cost-minimizing quantity that hits a target utility. Price comparisons hold utility fixed by adjusting income.</td>
+</tr>
+<tr class="odd">
+<td><strong>Substitution effect</strong></td>
+<td>The change in demand from a relative price shift, holding utility fixed.</td>
+</tr>
+<tr class="even">
+<td><strong>Income effect</strong></td>
+<td>The change in demand from a shift in purchasing power, holding relative prices fixed.</td>
+</tr>
+<tr class="odd">
+<td><strong>Quasilinear preferences</strong></td>
+<td>Preferences of the form <span class="math inline">\(u(q,m)=B(q)+m\)</span>. At an interior solution, an extra dollar goes entirely to <span class="math inline">\(m\)</span>, leaving demand for <span class="math inline">\(q\)</span> unchanged.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="which-markets-adjust" class="level3">
+<h3 class="anchored" data-anchor-id="which-markets-adjust">Which markets adjust?</h3>
+<p>An <strong>equilibrium</strong> is a set of mutually consistent choices and prices. In a competitive market, buyers and sellers optimize at prevailing prices and markets clear.</p>
+<p><strong>Partial equilibrium (PE)</strong> solves for outcomes in selected markets while holding outside conditions fixed. <strong>General equilibrium (GE)</strong> solves for outcomes jointly across the modeled economy, capturing how resource constraints, prices, and incomes link markets. For a repair shop, the difference might be whether mechanics’ wages are fixed or bid up as shops compete for labor.</p>
+</section>
+</section>
+<section id="a-policy-puzzle" class="level2">
+<h2 class="anchored" data-anchor-id="a-policy-puzzle">A policy puzzle</h2>
+<p>A city offers a $20 subsidy for every bicycle repair. Customers pay less, mechanics get more work, and the city hopes people will drive less. An economist estimates that customers gain $1,350 a month. Does the policy improve welfare?</p>
+<p>We will work through a case where the answer is a <strong>$100 loss before counting environmental benefits</strong>, even though both riders and shops come out ahead. We will also see how rising mechanic wages change the math—and why simply subtracting higher payroll would be a mistake.</p>
+<p>This puzzle highlights a common gap between graduate microeconomics and applied work. Consumer theory measures welfare using compensating variation (CV) and equivalent variation (EV). Empirical papers usually write:</p>
+<p><span class="math display">\[
+\Delta W=\Delta CS+\Delta PS+\Delta GR-\Delta D,
+\]</span></p>
+<p>summing consumer surplus, producer surplus, net government revenue, and external damages. Getting from one to the other requires answering three questions: How do we turn preferences into dollars? How do we add dollars across people? And which market responses do we need to model to get the numbers right?</p>
+</section>
+<section id="welfare-starts-with-a-ranking" class="level2">
+<h2 class="anchored" data-anchor-id="welfare-starts-with-a-ranking">1. Welfare starts with a ranking</h2>
+<p>Let <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> be two feasible allocations. Individual <span class="math inline">\(i\)</span> has preferences represented by <span class="math inline">\(u_i\)</span>, so an individual welfare gain means:</p>
+<p><span class="math display">\[
+x_i^b\succ_i x_i^a
+\quad\Longleftrightarrow\quad
+u_i(x_i^b)&gt;u_i(x_i^a).
+\]</span></p>
+<p>Any strictly increasing transformation of <span class="math inline">\(u_i\)</span> preserves this ranking while arbitrarily stretching or shrinking the numerical gap. If one person’s utility rises by 10 and another’s falls by 5, those numbers alone say nothing about whether society is better off.</p>
+<p>The <strong>Pareto criterion</strong> avoids interpersonal comparisons: an allocation is unambiguously better if at least one person strictly prefers it and no one is worse off. Most real policies—like a taxpayer-funded subsidy—fail this test even when they create substantial value.</p>
+<p>A social welfare function provides a complete ranking:</p>
+<p><span class="math display">\[
+W(a)=\mathcal W\big(u_1(a),\ldots,u_I(a)\big).
+\]</span></p>
+<p>Adding up utilities requires a judgment about how to compare people. Measuring individual gains in dollars removes arbitrary utility units for each person, but <strong>weighting every dollar equally across people is still a separate value judgment.</strong></p>
+</section>
+<section id="measuring-a-change-in-well-being-in-dollars" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-a-change-in-well-being-in-dollars">2. Measuring a change in well-being in dollars</h2>
+<p>Let <span class="math inline">\(\mathbf p\)</span> be prices and <span class="math inline">\(y\)</span> be income. Consumer theory describes the same choice in two ways:</p>
+<p>The indirect utility function gives the maximum utility attainable for a budget:</p>
+<p><span class="math display">\[
+v(\mathbf p,y)=
+\max_{\mathbf x\geq 0}
+\{u(\mathbf x):\mathbf p\cdot\mathbf x\leq y\}.
+\]</span></p>
+<p>The expenditure function gives the minimum budget needed to reach a target utility:</p>
+<p><span class="math display">\[
+e(\mathbf p,\bar u)=
+\min_{\mathbf x\geq 0}
+\{\mathbf p\cdot\mathbf x:u(\mathbf x)\geq\bar u\}.
+\]</span></p>
+<p>Let <span class="math inline">\(\mathbf x(\mathbf p,y)\)</span> be Marshallian demand and <span class="math inline">\(\mathbf h(\mathbf p,\bar u)\)</span> be Hicksian demand. Under standard regularity conditions (including local nonsatiation), duality gives:</p>
+<p><span class="math display">\[
+e(\mathbf p,v(\mathbf p,y))=y,\qquad
+v(\mathbf p,e(\mathbf p,\bar u))=\bar u.
+\]</span></p>
+<p>Pick reference prices <span class="math inline">\(\mathbf p^r\)</span>. The money-metric utility of a household facing <span class="math inline">\((\mathbf p,y)\)</span> is:</p>
+<p><span class="math display">\[
+\mu(\mathbf p^r;\mathbf p,y)=e(\mathbf p^r,v(\mathbf p,y)).
+\]</span></p>
+<p>In plain terms: how much income would the household need at reference prices to be just as well off as it is now? Because any strictly increasing transformation of utility leaves the set of attaining bundles unchanged, this minimum expenditure is invariant to utility scaling.</p>
+<section id="two-choices-of-reference-prices" class="level3">
+<h3 class="anchored" data-anchor-id="two-choices-of-reference-prices">Two choices of reference prices</h3>
+<p>Let <span class="math inline">\(k=0\)</span> be the baseline and <span class="math inline">\(k=1\)</span> the counterfactual, with <span class="math inline">\(u^k=v(\mathbf p^k,y^k)\)</span>. Throughout this post, <strong>a positive number means a welfare gain</strong> (some texts flip the sign).</p>
+<p>Evaluating the change at <strong>new prices</strong> gives compensating variation:</p>
+<p><span class="math display">\[
+\begin{aligned}
+CV
+&amp;=e(\mathbf p^1,u^1)-e(\mathbf p^1,u^0)\\
+&amp;=y^1-e(\mathbf p^1,u^0).
+\end{aligned}
+\]</span></p>
+<p>Equivalently, <span class="math inline">\(v(\mathbf p^1,y^1-CV)=u^0\)</span>. After a beneficial policy, how much income could we take away and leave the household back at its original utility?</p>
+<p>Evaluating the change at <strong>old prices</strong> gives equivalent variation:</p>
+<p><span class="math display">\[
+\begin{aligned}
+EV
+&amp;=e(\mathbf p^0,u^1)-e(\mathbf p^0,u^0)\\
+&amp;=e(\mathbf p^0,u^1)-y^0.
+\end{aligned}
+\]</span></p>
+<p>Equivalently, <span class="math inline">\(v(\mathbf p^0,y^0+EV)=u^1\)</span>. How much extra income under the old policy would deliver the same utility as the new policy?</p>
+<p>Both measures always agree on the sign of the welfare change. Their dollar values can differ because a dollar buys different bundles at <span class="math inline">\(\mathbf p^0\)</span> and <span class="math inline">\(\mathbf p^1\)</span>.</p>
+</section>
+</section>
+<section id="why-three-different-demand-curves-appear" class="level2">
+<h2 class="anchored" data-anchor-id="why-three-different-demand-curves-appear">3. Why three different demand curves appear</h2>
+<p>Suppose the price of repair services falls from <span class="math inline">\(p^0\)</span> to <span class="math inline">\(p^1\)</span>, holding other prices and nominal income fixed. Let <span class="math inline">\(q\)</span> be a divisible quantity of service, such as maintenance hours, and suppress other prices.</p>
+<p>By Shephard’s lemma, <span class="math inline">\(e_p(p,u)=h(p,u)\)</span>. Integrating over the price drop gives:</p>
+<p><span class="math display">\[
+\begin{aligned}
+CV &amp;= \int_{p^1}^{p^0} h(p,u^0)\,dp,\\
+\Delta CS &amp;= \int_{p^1}^{p^0} q(p,y)\,dp,\\
+EV &amp;= \int_{p^1}^{p^0} h(p,u^1)\,dp.
+\end{aligned}
+\]</span></p>
+<p>The middle integral is the change in ordinary consumer surplus. All three integrate over the same price range; they differ only in the budget available at each intermediate price.</p>
+<section id="why-hicksian-demand-isolates-substitution" class="level3">
+<h3 class="anchored" data-anchor-id="why-hicksian-demand-isolates-substitution">Why Hicksian demand isolates substitution</h3>
+<p>At the original bundle <span class="math inline">\((q^0,m^0)\)</span>, where <span class="math inline">\(m\)</span> is the numeraire, the household spends <span class="math inline">\(p^0q^0+m^0=y\)</span>. When the price falls, buying that same bundle leaves <span class="math inline">\((p^0-p^1)q^0\)</span> left over.</p>
+<p>The household faces both a lower relative price and higher purchasing power. To isolate substitution, set its budget to <span class="math inline">\(e(p^1,u^0)\)</span> at the new price: it can reallocate purchases but must stay on the original indifference curve. Restoring income to <span class="math inline">\(y\)</span> then isolates the income effect at the new price:</p>
+<p><span class="math display">\[
+\begin{aligned}
+q(p^1,y)-q(p^0,y)
+={}&amp;\underbrace{h(p^1,u^0)-q(p^0,y)}_{\text{substitution effect}}\\
+&amp;+\underbrace{q(p^1,y)-h(p^1,u^0)}_{\text{income effect}}.
+\end{aligned}
+\]</span></p>
+<p>Note the distinction: keeping the old bundle affordable usually makes the consumer strictly better off because they can substitute toward the cheaper good. Hicksian compensation holds <strong>utility</strong> fixed instead. The two rules agree to first order.</p>
+<p>Differentiating <span class="math inline">\(h(p,u)=q(p,e(p,u))\)</span> at fixed <span class="math inline">\(u\)</span>, applying Shephard’s lemma, and evaluating at <span class="math inline">\(u=v(p,y)\)</span> yields the Slutsky equation:</p>
+<p><span class="math display">\[
+\boxed{q_p=h_p-q\,q_y.}
+\]</span></p>
+<p>Because <span class="math inline">\(e\)</span> is the pointwise minimum of linear functions, it is concave in prices, so <span class="math inline">\(h_p=e_{pp}\leq0\)</span>. For a normal good (<span class="math inline">\(q_y&gt;0\)</span>), the income effect reinforces the substitution effect when the price drops.</p>
+<p>If the good is normal across the entire price range, then at every intermediate price:</p>
+<p><span class="math display">\[
+h(p,u^0)\leq q(p,y)\leq h(p,u^1).
+\]</span></p>
+<p>Integrating gives <span class="math inline">\(CV\leq\Delta CS\leq EV\)</span> for a price decrease.</p>
+</section>
+<section id="a-numerical-example-with-income-effects" class="level3">
+<h3 class="anchored" data-anchor-id="a-numerical-example-with-income-effects">A numerical example with income effects</h3>
+<p>Take <span class="math inline">\(u(q,m)=\sqrt{qm}\)</span> subject to <span class="math inline">\(pq+m=y\)</span>. Solving the primal and dual problems gives:</p>
+<p><span class="math display">\[
+q(p,y)=\frac{y}{2p},\quad
+v(p,y)=\frac{y}{2\sqrt p},\quad
+e(p,u)=2u\sqrt p,\quad
+h(p,u)=\frac{u}{\sqrt p}.
+\]</span></p>
+<p>Set income to $100 and drop the price from $4 to $1.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Choice</th>
+<th style="text-align: right;">Price</th>
+<th style="text-align: right;">Income</th>
+<th style="text-align: right;">Service <span class="math inline">\(q\)</span></th>
+<th style="text-align: right;">Numeraire <span class="math inline">\(m\)</span></th>
+<th style="text-align: right;">Utility</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">12.5</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>Compensated</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>Final</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+</tr>
+</tbody>
+</table>
+<p>Of the 37.5 extra units bought, 12.5 come from substitution and 25 from the income effect. The welfare measures are:</p>
+<p><span class="math display">\[
+CV=100-2(25)\sqrt 1=50,
+\]</span></p>
+<p><span class="math display">\[
+\Delta CS=\int_1^4\frac{50}{p}\,dp=50\ln4\approx69.31,
+\]</span></p>
+<p><span class="math display">\[
+EV=2(50)\sqrt4-100=100.
+\]</span></p>
+<p>Only one price moved and nominal income stayed fixed, yet <span class="math inline">\(CV\)</span> and <span class="math inline">\(EV\)</span> differ by a factor of two. Partial equilibrium alone does not make consumer surplus an exact welfare measure.</p>
+</section>
+</section>
+<section id="when-consumer-surplus-is-exact" class="level2">
+<h2 class="anchored" data-anchor-id="when-consumer-surplus-is-exact">4. When consumer surplus is exact</h2>
+<p>Preferences are <strong>quasilinear in the numeraire</strong> if they can be written as:</p>
+<p><span class="math display">\[
+u(q,m)=B(q)+m.
+\]</span></p>
+<p>Adding the same amount of numeraire to two bundles leaves their ranking unchanged. Normalize the price of <span class="math inline">\(m\)</span> to <span class="math inline">\(1\)</span> and set <span class="math inline">\(B(0)=0\)</span>. Assume <span class="math inline">\(B\)</span> is increasing and strictly concave, and that income is high enough for positive numeraire consumption (including at compensated budgets).</p>
+<p>Substituting the budget constraint into the consumer’s problem gives:</p>
+<p><span class="math display">\[
+v(p,y)=y+\max_q\{B(q)-pq\}.
+\]</span></p>
+<p>At an interior optimum, <span class="math inline">\(B'(q)=p\)</span>. Income drops out, so every extra dollar goes straight to the numeraire. Inverse demand <span class="math inline">\(P(q)=B'(q)\)</span> measures marginal willingness to pay in dollars. Integrating gives:</p>
+<p><span class="math display">\[
+B(Q)=\int_0^Q P(q)\,dq,\qquad
+CS(p)=B(Q)-pQ.
+\]</span></p>
+<p>Gross benefit is the total area under inverse demand up to <span class="math inline">\(Q\)</span>; consumer surplus is what remains after paying for it. This gives two key identities:</p>
+<p><span class="math display">\[
+\boxed{v(p,y)=y+CS(p),\qquad e(p,u)=u-CS(p).}
+\]</span></p>
+<p>Plugging these into the definitions of CV and EV yields:</p>
+<p><span class="math display">\[
+\boxed{CV=EV=\Delta y+\Delta CS.}
+\]</span></p>
+<p>With fixed income, all three measures coincide. When a household’s income changes—say, because it owns a repair shop—the <span class="math inline">\(\Delta y\)</span> term is essential.</p>
+<section id="why-dividing-by-marginal-utility-of-income-works" class="level3">
+<h3 class="anchored" data-anchor-id="why-dividing-by-marginal-utility-of-income-works">Why dividing by marginal utility of income works</h3>
+<p>Suppose we instead normalize utility so that <span class="math inline">\(v^k(y)=\alpha y+g^k\)</span>, with <span class="math inline">\(\alpha&gt;0\)</span> constant across policies. At fixed income, the definition of CV implies:</p>
+<p><span class="math display">\[
+\begin{aligned}
+v^1(y)-v^0(y)
+&amp;=v^1(y)-v^1(y-CV)\\
+&amp;=\int_{y-CV}^{y}v_y^1(s)\,ds\\
+&amp;=\alpha CV.
+\end{aligned}
+\]</span></p>
+<p>Every dollar removed costs exactly <span class="math inline">\(\alpha\)</span> utility units, making <span class="math inline">\(\Delta v/\alpha\)</span> exact even for large changes. If marginal utility of income varies over the compensation interval, dividing by its value at a single point is only a local approximation.</p>
+</section>
+<section id="how-close-is-ordinary-surplus-without-quasilinearity" class="level3">
+<h3 class="anchored" data-anchor-id="how-close-is-ordinary-surplus-without-quasilinearity">How close is ordinary surplus without quasilinearity?</h3>
+<p>For a small price change at fixed income, Roy’s identity gives <span class="math inline">\(dv/v_y=-q\,dp\)</span>, so CV, EV, and <span class="math inline">\(\Delta CS\)</span> agree to first order. For smooth demand and <span class="math inline">\(\Delta p=p^1-p^0\)</span>, expanding the integrals and applying Slutsky gives:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\Delta CS-CV&amp;=\tfrac12 q q_y(\Delta p)^2+o((\Delta p)^2),\\
+EV-\Delta CS&amp;=\tfrac12 q q_y(\Delta p)^2+o((\Delta p)^2),
+\end{aligned}
+\]</span></p>
+<p>with derivatives evaluated at the baseline. In elasticity form, Slutsky is:</p>
+<p><span class="math display">\[
+\varepsilon^M=\varepsilon^H-s\eta,\qquad
+s=\frac{pq}{y},\qquad \eta=\frac{y}{q}q_y.
+\]</span></p>
+<p>When the budget share <span class="math inline">\(s\)</span> is small and income elasticity <span class="math inline">\(\eta\)</span> is moderate, the Marshallian and Hicksian elasticities are close locally. For large reforms, check whether that holds along the entire price path—and remember that a small average budget share can hide large shares for specific households.</p>
+<p>When multiple prices change at once, integrating ordinary demand can depend on the order of integration. The compensated integral is always path independent because Hicksian demand is the gradient of the expenditure function at fixed utility. Under quasilinearity, ordinary demand shares that property.</p>
+</section>
+</section>
+<section id="two-formulas-that-show-up-in-empirical-work" class="level2">
+<h2 class="anchored" data-anchor-id="two-formulas-that-show-up-in-empirical-work">5. Two formulas that show up in empirical work</h2>
+<section id="constant-elasticity-demand" class="level3">
+<h3 class="anchored" data-anchor-id="constant-elasticity-demand">Constant-elasticity demand</h3>
+<p>Suppose market demand is <span class="math inline">\(Q(P)=AP^{-\varepsilon}\)</span>, with <span class="math inline">\(A&gt;0\)</span> and <span class="math inline">\(\varepsilon&gt;0\)</span>. Holding <span class="math inline">\(A\)</span> fixed, total surplus relative to an infinite price is finite only when <span class="math inline">\(\varepsilon&gt;1\)</span>:</p>
+<p><span class="math display">\[
+CS(P)=\int_P^\infty As^{-\varepsilon}\,ds
+=\frac{PQ(P)}{\varepsilon-1}.
+\]</span></p>
+<p>If <span class="math inline">\(\varepsilon\leq 1\)</span>, the integral to infinity diverges, though the change between two finite positive prices is still well defined:</p>
+<p><span class="math display">\[
+\Delta CS=
+\begin{cases}
+\displaystyle\frac{A}{1-\varepsilon}
+\big[(P^0)^{1-\varepsilon}-(P^1)^{1-\varepsilon}\big],
+&amp;\varepsilon\neq1,\\[6pt]
+\displaystyle A\ln(P^0/P^1),&amp;\varepsilon=1.
+\end{cases}
+\]</span></p>
+<p>This matters when reporting percentage welfare gains: a well-defined change does not guarantee a meaningful baseline level. Also, estimating a price elasticity alone reveals nothing about income effects; the demand curve must reflect the actual buyers at the prices they face.</p>
+</section>
+<section id="discrete-choice-and-the-log-sum-formula" class="level3">
+<h3 class="anchored" data-anchor-id="discrete-choice-and-the-log-sum-formula">Discrete choice and the log-sum formula</h3>
+<p>Suppose rider <span class="math inline">\(i\)</span> chooses a repair shop <span class="math inline">\(j\)</span> or an outside option. Under policy <span class="math inline">\(k\)</span>:</p>
+<p><span class="math display">\[
+u_{ij}^k=b_j^k+\alpha(y_i-p_j^k)+\epsilon_{ij}
+=\alpha y_i+\delta_j^k+\epsilon_{ij},
+\]</span></p>
+<p>where <span class="math inline">\(\delta_j^k=b_j^k-\alpha p_j^k\)</span>, and <span class="math inline">\(\alpha&gt;0\)</span> is constant across all alternatives (including the outside option) and policies. Income drops out of the choice ranking, but reappears when we calculate compensation.</p>
+<p>Let <span class="math inline">\(M_i^k=\max_j\{\delta_j^k+\epsilon_{ij}\}\)</span>. Holding the preference shocks fixed:</p>
+<p><span class="math display">\[
+\alpha(y_i-CV_i)+M_i^1=\alpha y_i+M_i^0
+\quad\Longrightarrow\quad
+CV_i=\frac{M_i^1-M_i^0}{\alpha}.
+\]</span></p>
+<p>This holds for any shock distribution with finite expected maxima. Taking expectations gives:</p>
+<p><span class="math display">\[
+\mathbb E[CV_i]=
+\frac{\mathbb E[M_i^1]-\mathbb E[M_i^0]}{\alpha}.
+\]</span></p>
+<p>Asking for a single certain payment before shocks are realized gives the exact same number, because linearity lets compensation and expectation commute.</p>
+<p>For independent, unit-scale Type I extreme value shocks, <span class="math inline">\(\mathbb E[M_i^k]=\gamma_E+\ln\sum_j\exp(\delta_j^k)\)</span>, where <span class="math inline">\(\gamma_E\)</span> is Euler’s constant. It cancels across policies, leaving:</p>
+<p><span class="math display">\[
+\boxed{
+\mathbb E[CV_i]=\frac1\alpha
+\ln\left(\frac{\sum_j e^{\delta_j^1}}{\sum_j e^{\delta_j^0}}\right).
+}
+\]</span></p>
+<p>Differentiating this log-sum with respect to shop <span class="math inline">\(j\)</span>’s price shows why it represents consumer surplus:</p>
+<p><span class="math display">\[
+\frac{\partial}{\partial p_j}
+\left[\frac1\alpha\ln\sum_k e^{\delta_k}\right]
+=-\frac{e^{\delta_j}}{\sum_k e^{\delta_k}}=-s_j.
+\]</span></p>
+<p>The derivative is minus the choice probability—expected demand per person. Integrating recovers the standard demand area for a price change, while also handling shifts in quality or the choice set.</p>
+<p>If <span class="math inline">\(\alpha_i\)</span> varies across people, convert each person’s utility change to dollars using their own <span class="math inline">\(\alpha_i\)</span> <strong>before</strong> averaging. Dividing average utility gains by the average price coefficient generally gives the wrong answer.</p>
+</section>
+</section>
+<section id="how-household-welfare-becomes-market-surplus" class="level2">
+<h2 class="anchored" data-anchor-id="how-household-welfare-becomes-market-surplus">6. How household welfare becomes market surplus</h2>
+<p>Why count repair shop profits if we only care about people? Because people own the shops.</p>
+<p>Suppose household <span class="math inline">\(i\)</span> has outside income <span class="math inline">\(\bar y_i\)</span>, owns shares <span class="math inline">\(\theta_{ij}\)</span> in firms earning economic profit <span class="math inline">\(\pi_j\)</span>, receives a net lump-sum transfer <span class="math inline">\(T_i\)</span>, and suffers external damage <span class="math inline">\(D_i(E)\)</span> in dollars. Under quasilinearity:</p>
+<p><span class="math display">\[
+v_i=CS_i+\bar y_i+\sum_j\theta_{ij}\pi_j+T_i-D_i(E).
+\]</span></p>
+<p>Suppose a planner weights every dollar equally, all firm owners are included (<span class="math inline">\(\sum_i\theta_{ij}=1\)</span>), and net government revenue is rebated lump-sum (<span class="math inline">\(\sum_i T_i=GR\)</span>, where negative <span class="math inline">\(GR\)</span> means households cover a deficit). Holding outside incomes fixed, summing across households and taking differences gives:</p>
+<p><span class="math display">\[
+\boxed{
+\Delta W=\Delta CS+\Delta\Pi+\Delta GR-\Delta D.
+}
+\]</span></p>
+<p>Under these assumptions, this equals both the sum of households’ full CVs and their full EVs (defined over all policy changes, including environmental quality). Be careful not to double-count: if household CV already includes dividends and transfers, do not add profits and government revenue again.</p>
+<p>Three accounting details matter here:</p>
+<ul>
+<li><strong>Producer surplus vs.&nbsp;profit.</strong> Short-run producer surplus is revenue minus variable costs. Since <span class="math inline">\(\pi=PS-F\)</span>, we have <span class="math inline">\(\Delta\pi=\Delta PS-\Delta F\)</span>. New equipment induced by the policy is a real cost; historical sunk costs common to both scenarios cancel out.</li>
+<li><strong>The public budget.</strong> Valuing <span class="math inline">\(\Delta GR\)</span> dollar-for-dollar assumes funds are raised or returned lump-sum. If financing requires distortionary taxes or crowds out valuable public spending, the marginal dollar of public funds may carry a different weight.</li>
+<li><strong>Standing (whose welfare counts).</strong> Transfers cancel only when both payer and recipient are included with equal weights. A city evaluating local residents may treat profits flowing to out-of-town owners differently than a national planner would.</li>
+</ul>
+<section id="the-same-calculation-from-the-resource-side" class="level3">
+<h3 class="anchored" data-anchor-id="the-same-calculation-from-the-resource-side">The same calculation from the resource side</h3>
+<p>Let riders pay <span class="math inline">\(p_c\)</span>, shops receive <span class="math inline">\(p_s\)</span>, and the government collect the wedge <span class="math inline">\(p_c-p_s\)</span> per repair. With real resource costs <span class="math inline">\(C(Q)\)</span> and gross benefits <span class="math inline">\(B(Q)\)</span>:</p>
+<p><span class="math display">\[
+\begin{aligned}
+W&amp;=\underbrace{B(Q)-p_cQ}_{CS}
++\underbrace{p_sQ-C(Q)}_{\Pi}
++\underbrace{(p_c-p_s)Q}_{GR}-D(Q)\\
+&amp;=B(Q)-C(Q)-D(Q).
+\end{aligned}
+\]</span></p>
+<p>The first line tracks who gains; the second shows where value actually comes from. Purely redistributing a fixed payment leaves the second line unchanged. Prices still matter, however, because they determine how many repairs happen, who does them, and what resources get used.</p>
+</section>
+</section>
+<section id="the-bicycle-repair-subsidy-worked-through" class="level2">
+<h2 class="anchored" data-anchor-id="the-bicycle-repair-subsidy-worked-through">7. The bicycle repair subsidy, worked through</h2>
+<p>Back to the city’s $20 repair subsidy. Using illustrative numbers, let monthly inverse demand and marginal resource cost be:</p>
+<p><span class="math display">\[
+P_D(Q)=177.5-1.5Q,\qquad MC(Q)=7.5+0.5Q.
+\]</span></p>
+<p>Assume competitive shops, no changes in fixed costs, and lump-sum financing. Without the subsidy, <span class="math inline">\(P_D(Q)=MC(Q)\)</span> gives 85 repairs at $50 each. With the subsidy, <span class="math inline">\(MC(Q)=P_D(Q)+20\)</span> gives 95 repairs: riders pay $35 and shops receive $55.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Monthly outcome</th>
+<th style="text-align: right;">Baseline</th>
+<th style="text-align: right;">Subsidy</th>
+<th style="text-align: right;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Repairs</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>Customer price</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">-15</td>
+</tr>
+<tr class="odd">
+<td>Shop receipts per repair</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>Consumer surplus</td>
+<td style="text-align: right;">5,418.75</td>
+<td style="text-align: right;">6,768.75</td>
+<td style="text-align: right;">1,350</td>
+</tr>
+<tr class="odd">
+<td>Producer surplus</td>
+<td style="text-align: right;">1,806.25</td>
+<td style="text-align: right;">2,256.25</td>
+<td style="text-align: right;">450</td>
+</tr>
+<tr class="even">
+<td>Net government revenue</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">-1,900</td>
+<td style="text-align: right;">-1,900</td>
+</tr>
+<tr class="odd">
+<td><strong>Surplus before external effects</strong></td>
+<td style="text-align: right;"><strong>7,225</strong></td>
+<td style="text-align: right;"><strong>7,125</strong></td>
+<td style="text-align: right;"><strong>-100</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Riders save $15 on each of the original 85 repairs, plus a $75 triangle on the 10 new repairs ($1,350 total). Shops gain <span class="math inline">\(5(85)+5(10)/2=450\)</span>. The city pays $20 on all 95 repairs ($1,900).</p>
+<p>From the resource side, the market loss takes one line:</p>
+<p><span class="math display">\[
+\Delta W_{\text{market}}
+=\int_{85}^{95}[P_D(q)-MC(q)]\,dq
+=-\tfrac12(95-85)(20)=-100.
+\]</span></p>
+<p>On the first 85 repairs, the subsidy is just a transfer. On the extra 10, marginal cost exceeds willingness to pay by an average of $10.</p>
+<p>Now suppose each <strong>additional</strong> repair avoids $14 in external damage by shifting trips from cars to bikes, while the original 85 repairs change no behavior. Then:</p>
+<p><span class="math display">\[
+\Delta D=-14(10)=-140,\qquad
+\Delta W=-100-(-140)=40.
+\]</span></p>
+<p>The break-even external benefit is $10 per additional repair. That gives the city a clear empirical target: it needs to know how many car trips the subsidy actually replaces. Multiplying an average environmental benefit across all 95 repairs would wrongly credit the policy for trips that would have happened anyway.</p>
+<p>A $40 net gain means winners could, in principle, compensate losers and still come out ahead under transferable utility. Whether taxpayers are actually compensated is a separate question.</p>
+</section>
+<section id="distribution-and-the-value-of-a-dollar" class="level2">
+<h2 class="anchored" data-anchor-id="distribution-and-the-value-of-a-dollar">8. Distribution and the value of a dollar</h2>
+<p>For a general differentiable social objective <span class="math inline">\(\mathcal W(v_1,\ldots,v_I)\)</span>, Roy’s identity gives the local welfare change for price and income shifts:</p>
+<p><span class="math display">\[
+dW=\sum_i
+\underbrace{\mathcal W_{v_i}v_{i,y}}_{g_i}
+\left(dy_i-\mathbf x_i\cdot d\mathbf p\right).
+\]</span></p>
+<p>The weight <span class="math inline">\(g_i\)</span> combines the social value of raising person <span class="math inline">\(i\)</span>’s utility with their marginal utility of income. Equal dollar weights normalize all <span class="math inline">\(g_i\)</span> to be equal, so a pure transfer has zero net value when behavior does not change.</p>
+<p>If riders carry a higher social welfare weight than the taxpayers funding the subsidy, the transfer itself can raise social welfare. For a finite policy change, varying weights must be integrated along the path, or <span class="math inline">\(\mathcal W\)</span> evaluated directly at both allocations. Even with perfect data on demand and costs, choosing distributional weights remains a normative judgment.</p>
+</section>
+<section id="partial-versus-general-equilibrium" class="level2">
+<h2 class="anchored" data-anchor-id="partial-versus-general-equilibrium">9. Partial versus general equilibrium</h2>
+<p>The difference between PE and GE is simply which variables the model solves for.</p>
+<p><strong>Partial equilibrium</strong> determines choices, prices, and quantities in a subset of markets while taking outside variables as given. <strong>General equilibrium</strong> determines choices, prices, incomes, and resource allocations jointly across the modeled economy.</p>
+<p>In a simple competitive GE without government, household <span class="math inline">\(i\)</span> owns endowment <span class="math inline">\(\boldsymbol\omega_i\)</span> and share <span class="math inline">\(\theta_{ij}\)</span> of firm <span class="math inline">\(j\)</span>. Firm <span class="math inline">\(j\)</span> picks a net output vector <span class="math inline">\(\mathbf z_j\)</span> from its production set <span class="math inline">\(Y_j(\tau)\)</span> (with inputs as negative entries). A competitive equilibrium is a normalized price vector <span class="math inline">\(\mathbf p^*\)</span> and allocations satisfying:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\mathbf z_j^*&amp;\in\arg\max_{\mathbf z\in Y_j(\tau)}
+\mathbf p^*\cdot\mathbf z,\\
+\mathbf x_i^*&amp;\in\arg\max_{\mathbf x\geq0}
+\{u_i(\mathbf x):\mathbf p^*\cdot\mathbf x
+\leq\mathbf p^*\cdot\boldsymbol\omega_i+
+\sum_j\theta_{ij}\mathbf p^*\cdot\mathbf z_j^*\},\\
+\sum_i\mathbf x_i^*&amp;=\sum_i\boldsymbol\omega_i+\sum_j\mathbf z_j^*.
+\end{aligned}
+\]</span></p>
+<p>A subsidy introduces a price wedge and a government budget. Choosing a numeraire fixes the unit of account; holding mechanics’ relative wages fixed is an additional economic restriction.</p>
+<section id="the-feedback-that-partial-equilibrium-leaves-out" class="level3">
+<h3 class="anchored" data-anchor-id="the-feedback-that-partial-equilibrium-leaves-out">The feedback that partial equilibrium leaves out</h3>
+<p>Let <span class="math inline">\(A\)</span> be the repair market and <span class="math inline">\(B\)</span> a linked market, such as skilled labor. After picking a numeraire, write their excess demands as <span class="math inline">\(Z_A(p_A,p_B,\tau)\)</span> and <span class="math inline">\(Z_B(p_A,p_B,\tau)\)</span>. GE solves both equations simultaneously, whereas PE might solve only:</p>
+<p><span class="math display">\[
+Z_A(p_A,\bar p_B,\tau)=0.
+\]</span></p>
+<p>Differentiating around a common baseline gives:</p>
+<p><span class="math display">\[
+\frac{dp_A^{GE}}{d\tau}
+=
+\underbrace{-\frac{Z_{A,\tau}}{Z_{A,p_A}}}_{dp_A^{PE}/d\tau}
+-\frac{Z_{A,p_B}}{Z_{A,p_A}}\frac{dp_B^{GE}}{d\tau}.
+\]</span></p>
+<p>The two price responses stay close if the outside price barely moves or barely affects repair-market excess demand. Even then, small feedback on the repair price does not guarantee small welfare effects in other markets.</p>
+<p>Note that equilibrium scope and income effects are independent modeling choices: a PE model can include multiple markets, entry, investment, and endogenous wages, while a GE model can use quasilinear preferences.</p>
+</section>
+<section id="why-a-trade-model-might-report-real-income" class="level3">
+<h3 class="anchored" data-anchor-id="why-a-trade-model-might-report-real-income">Why a trade model might report real income</h3>
+<p>If homothetic preferences yield <span class="math inline">\(e(\mathbf p,u)=P(\mathbf p)u\)</span>, where <span class="math inline">\(P\)</span> is the unit expenditure index, then <span class="math inline">\(v=Y/P\)</span>. Writing hats for counterfactual-to-baseline ratios:</p>
+<p><span class="math display">\[
+\frac{EV}{Y^0}
+=\frac{P^0(Y^1/P^1)-Y^0}{Y^0}
+=\frac{\widehat Y}{\widehat P}-1.
+\]</span></p>
+<p>Here, a 5% real-income gain means equivalent variation equals 5% of baseline income. The same expenditure function behind the demand-area formula also underpins this standard trade-model metric.</p>
+</section>
+</section>
+<section id="why-count-wages-as-costs-if-workers-receive-them" class="level2">
+<h2 class="anchored" data-anchor-id="why-count-wages-as-costs-if-workers-receive-them">10. Why count wages as costs if workers receive them?</h2>
+<p>Suppose a mechanic can spend an hour fixing bikes or servicing other equipment. Switching tasks gives the economy a bike repair at the cost of whatever that hour would have produced elsewhere.</p>
+<p>Let <span class="math inline">\(L\)</span> be hours in bike repair out of a fixed pool <span class="math inline">\(\bar L\)</span>, while the other sector produces <span class="math inline">\(F(\bar L-L)\)</span> units worth <span class="math inline">\(p_B\)</span> each. The marginal value forgone is:</p>
+<p><span class="math display">\[
+r(L)=p_BF'(\bar L-L).
+\]</span></p>
+<p>In a competitive, undistorted labor market with interior employment in both sectors, the wage equals this marginal value. The wage acts as a <strong>shadow price</strong>—the value of relaxing the labor constraint by one unit.</p>
+<p>The paycheck itself is a transfer from shop to mechanic; the displaced output is the real resource cost. If higher wages draw in workers who would otherwise take leisure, that forgone leisure is also part of the opportunity cost.</p>
+<p>Suppose 100 extra hours are supplied as marginal opportunity cost rises linearly from $20 to $30 per hour:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Valuation of the extra 100 hours</th>
+<th style="text-align: right;">Dollars</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Initial wage times extra hours</td>
+<td style="text-align: right;">2,000</td>
+</tr>
+<tr class="even">
+<td>Integral of marginal opportunity cost</td>
+<td style="text-align: right;">2,500</td>
+</tr>
+<tr class="odd">
+<td>Final wage times extra hours</td>
+<td style="text-align: right;">3,000</td>
+</tr>
+</tbody>
+</table>
+<p>If all 100 extra hours are paid $30, the $500 gap between payroll and resource cost is surplus to the workers supplying those hours. Raises on existing hours are likewise a transfer. An analyst using shop profits net of payroll must add back worker surplus when it changes; an analyst measuring real opportunity costs directly already captures this.</p>
+</section>
+<section id="when-is-the-partial-equilibrium-estimate-an-upper-bound" class="level2">
+<h2 class="anchored" data-anchor-id="when-is-the-partial-equilibrium-estimate-an-upper-bound">11. When is the partial-equilibrium estimate an upper bound?</h2>
+<p>Holding wages fixed understates rising resource costs, but turning that intuition into a formal upper bound requires specifying both the benchmark and the approximation.</p>
+<p>Let <span class="math inline">\(C(L)\)</span> be the total social opportunity cost of repair labor, assumed convex with <span class="math inline">\(C'(L)=r(L)\)</span>. Let <span class="math inline">\(L^0\)</span> be baseline hours and <span class="math inline">\(L^1\)</span> counterfactual hours. Suppose the PE model values all extra hours at the true baseline marginal cost <span class="math inline">\(r^0=C'(L^0)\)</span>.</p>
+<p>Holding the allocation and all other welfare terms fixed, the gap between estimated and true welfare gains is:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\widehat{\Delta W}-\Delta W
+&amp;=C(L^1)-C(L^0)-C'(L^0)(L^1-L^0)\\
+&amp;=\int_{L^0}^{L^1}[r(\ell)-r^0]\,d\ell\\
+&amp;\geq0.
+\end{aligned}
+\]</span></p>
+<p>This follows from the supporting-tangent property of a convex function and holds for both expansions and contractions. For a smooth cost function, the local error is:</p>
+<p><span class="math display">\[
+\widehat{\Delta W}-\Delta W
+=\tfrac12 C''(L^0)(\Delta L)^2+o((\Delta L)^2).
+\]</span></p>
+<p>Baseline prices get the first-order cost change right, though large reforms can still create big errors. If the baseline wage does not equal marginal social cost to begin with, even the first-order approximation can fail.</p>
+<section id="what-if-shops-change-their-decisions" class="level3">
+<h3 class="anchored" data-anchor-id="what-if-shops-change-their-decisions">What if shops change their decisions?</h3>
+<p>Let <span class="math inline">\(\widehat W(a)\)</span> and <span class="math inline">\(W(a)\)</span> be approximate and true welfare at allocation <span class="math inline">\(a\)</span>. Suppose they agree at the baseline and <span class="math inline">\(\widehat W(a)\geq W(a)\)</span> for every feasible allocation. If the approximate model picks <span class="math inline">\(\hat a\)</span> to maximize <span class="math inline">\(\widehat W\)</span> over the same feasible set, then for the true allocation <span class="math inline">\(a^*\)</span>:</p>
+<p><span class="math display">\[
+\widehat W(\hat a)\geq\widehat W(a^*)\geq W(a^*).
+\]</span></p>
+<p>Subtracting the common baseline preserves the bound. However, the first inequality relies on optimizing the welfare objective itself. Shops maximizing private profits under a subsidy do not necessarily maximize social surplus, so if equilibrium responses diverge, the bound is not guaranteed.</p>
+<p>Watch out for a second trap: if a model overstates welfare under both policies by <span class="math inline">\(R^0\)</span> and <span class="math inline">\(R^1\)</span>, then:</p>
+<p><span class="math display">\[
+\widehat{\Delta W}-\Delta W=R^1-R^0.
+\]</span></p>
+<p>Even when both errors are positive, their difference can have either sign. Overstating baseline welfare by $200 and reform welfare by $100 <strong>understates the gain by $100</strong>. Matching the baseline allocation is what makes the tangent argument work.</p>
+</section>
+</section>
+<section id="extending-the-calculation-over-time" class="level2">
+<h2 class="anchored" data-anchor-id="extending-the-calculation-over-time">12. Extending the calculation over time</h2>
+<p>Suppose shops must buy new equipment before serving more customers. Let <span class="math inline">\(I_t\)</span> be real investment, <span class="math inline">\(C_t^{op}\)</span> operating resource costs, and <span class="math inline">\(D_t\)</span> external damages. With a common discount factor <span class="math inline">\(\beta\)</span> and risk-neutral valuation in numeraire units, one resource-based criterion is:</p>
+<p><span class="math display">\[
+W^k=\mathbb E_0\sum_{t=0}^\infty\beta^t
+\left[B_t(Q_t^k)-C_t^{op,k}-I_t^k-D_t^k\right].
+\]</span></p>
+<p>Pulling an investment forward by one year advances both its benefits and its costs. If a machine costs <span class="math inline">\(F\)</span> today or next year, buying it today adds <span class="math inline">\((1-\beta)F\)</span> to present-value costs. If it would never have been bought otherwise, the entire cost <span class="math inline">\(F\)</span> is incremental.</p>
+<p>Be careful with firm valuations: a dynamic firm value already embeds future operating profits and investment costs, so adding those cash flows again double-counts them. Similarly, if firms act on mistaken beliefs, separate the payoffs they expected when deciding from the actual payoffs along the policy path. When averaging over simulations, use the probability distribution that matches the welfare question.</p>
+</section>
+<section id="how-to-read-a-reported-welfare-gain" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-read-a-reported-welfare-gain">13. How to read a reported welfare gain</h2>
+<p>Whenever I see a claim that a policy raises welfare, I check four things:</p>
+<ol type="1">
+<li><strong>The baseline.</strong> Which prices, quantities, investments, and outside options would have occurred without the policy?</li>
+<li><strong>The money measure.</strong> Is the number exact CV or EV, an ordinary demand area justified by quasilinearity, or a local approximation?</li>
+<li><strong>Who counts.</strong> Who owns the firms, earns higher wages, pays for the subsidy, and bears the externalities? How are their dollars weighted?</li>
+<li><strong>The equilibrium response.</strong> Which prices and decisions adjust? If someone claims an upper bound, what inequality proves it, and does it compare the actual counterfactual allocations?</li>
+</ol>
+<p>In the bicycle subsidy example, the $1,350 consumer gain, the $100 market loss, and the $40 social gain are all simultaneously true—they just answer different questions. The first tracks riders; the second adds shops and taxpayers; the third adds the value of replaced car trips.</p>
+<p>For the city, the most useful number may be the <strong>$10 of avoided damage needed per additional repair</strong>. It turns an abstract welfare formula into a concrete empirical question about what riders would have done otherwise.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/www\.hchulkim\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Hyoungchul Kim · Built with Quarto · Hosted on GitHub Pages</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

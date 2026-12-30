@@ -1,0 +1,645 @@
+---
+title: "A Discussion of Welfare in Economics"
+description: "From consumer duality to policy counterfactuals, with a worked example of a bicycle repair subsidy."
+date: "2026-12-30"
+toc: true
+categories:
+  - study
+---
+
+*This post was generated with Claude after a back-and-forth discussion with it.*
+
+**Welfare** measures how well off people are under an economic allocation. **Surplus** measures the net economic benefit in dollars, after subtracting relevant costs. This post explains how the two connect.
+
+## Key terms before we begin
+
+### What are we evaluating?
+
+| Term | Definition |
+|-------|------------------|
+| **Allocation** | Who consumes what, who produces what, and how scarce resources like labor and equipment are used. |
+| **Individual welfare** | How well off a person is under an allocation, judged by their own preferences. |
+| **Utility** | A numerical ranking of preferences. Higher numbers mean more preferred outcomes, though the size of the gap depends on the chosen scale. |
+| **Social welfare** | A collective ranking of allocations. A social welfare function $W=\mathcal W(u_1,\ldots,u_I)$ specifies how individual outcomes aggregate into that ranking. |
+| **Baseline and counterfactual** | The baseline is the reference scenario; the counterfactual is what the model predicts under an alternative policy. Throughout, $\Delta X=X^1-X^0$ means counterfactual minus baseline. |
+| **Pareto improvement** | A change that makes at least one person better off without making anyone else worse off. |
+| **Welfare weight** | The social value placed on an extra unit of someone's well-being. A *marginal social welfare weight on income* is the social value of giving that person one more dollar. |
+
+### What does a dollar of surplus mean?
+
+Suppose a rider would pay up to \$70 for a repair, pays \$50, and the shop spends \$35 in resources to do the job. With no other effects, the rider gains \$20 and the shop gains \$15, for a combined gain of \$35. The price simply determines how they split it.
+
+| Term | Definition |
+|-------|------------------|
+| **Willingness to pay** | The maximum amount a person would pay for a benefit without being worse off than going without it. |
+| **Consumer surplus (CS)** | The area under inverse demand up to the quantity bought, minus expenditure. For a single unit, it is willingness to pay minus price. |
+| **Producer surplus (PS)** | Revenue minus variable economic costs—what producers keep to cover fixed costs and earn profit. |
+| **Economic profit** | Revenue minus all economic costs, including fixed costs and forgone alternatives. |
+| **Opportunity cost** | The value of the best alternative use of a resource. A mechanic who owns their shop still gives up the rent that space could earn. |
+| **Shadow price** | The gain in the optimized objective from relaxing a resource constraint by one unit at the margin. |
+| **Transfer** | A payment from one party to another. In an equally weighted dollar sum, it cancels out when both sides are counted, though it can still change welfare by altering behavior. |
+| **Government revenue (GR)** | The government's net receipts from a policy. Taxes add to it; subsidies subtract from it. |
+| **Externality** | A cost or benefit an action imposes on others that the decision maker does not fully account for. $D$ denotes monetized external damage. |
+| **Total surplus** | Net value created across everyone included in the calculation. Here we sum private gains and the public budget, subtract changing fixed costs, and report external damages separately. |
+| **Deadweight loss** | Net surplus lost relative to an efficient benchmark. What counts depends on which costs and externalities are included. |
+
+### How do we measure a change in well-being?
+
+| Term | Definition |
+|-------|------------------|
+| **Numeraire** | The reference good used to express other prices. Here, one unit of the composite good $m$ costs \$1. |
+| **Indirect utility** | $v(p,y)$, the highest utility attainable at prices $p$ and income $y$. |
+| **Expenditure function** | $e(p,u)$, the minimum income needed at prices $p$ to reach utility $u$. |
+| **Money-metric utility** | The income needed at a fixed set of reference prices to reach a person's actual utility. |
+| **Compensating variation (CV)** | The dollar value of a welfare change at **new prices**. For a gain, it is how much money you could take away afterward and leave the person as well off as before. |
+| **Equivalent variation (EV)** | The dollar value of the same change at **old prices**. For a gain, it is how much extra income beforehand would make the person as well off as the change does. |
+| **Marshallian demand** | The utility-maximizing quantity at given prices and income. Price comparisons hold nominal income fixed. |
+| **Hicksian demand** | The cost-minimizing quantity that hits a target utility. Price comparisons hold utility fixed by adjusting income. |
+| **Substitution effect** | The change in demand from a relative price shift, holding utility fixed. |
+| **Income effect** | The change in demand from a shift in purchasing power, holding relative prices fixed. |
+| **Quasilinear preferences** | Preferences of the form $u(q,m)=B(q)+m$. At an interior solution, an extra dollar goes entirely to $m$, leaving demand for $q$ unchanged. |
+
+### Which markets adjust?
+
+An **equilibrium** is a set of mutually consistent choices and prices. In a competitive market, buyers and sellers optimize at prevailing prices and markets clear.
+
+**Partial equilibrium (PE)** solves for outcomes in selected markets while holding outside conditions fixed. **General equilibrium (GE)** solves for outcomes jointly across the modeled economy, capturing how resource constraints, prices, and incomes link markets. For a repair shop, the difference might be whether mechanics' wages are fixed or bid up as shops compete for labor.
+
+## A policy puzzle
+
+A city offers a \$20 subsidy for every bicycle repair. Customers pay less, mechanics get more work, and the city hopes people will drive less. An economist estimates that customers gain \$1,350 a month. Does the policy improve welfare?
+
+We will work through a case where the answer is a **\$100 loss before counting environmental benefits**, even though both riders and shops come out ahead. We will also see how rising mechanic wages change the math—and why simply subtracting higher payroll would be a mistake.
+
+This puzzle highlights a common gap between graduate microeconomics and applied work. Consumer theory measures welfare using compensating variation (CV) and equivalent variation (EV). Empirical papers usually write:
+
+$$
+\Delta W=\Delta CS+\Delta PS+\Delta GR-\Delta D,
+$$
+
+summing consumer surplus, producer surplus, net government revenue, and external damages. Getting from one to the other requires answering three questions: How do we turn preferences into dollars? How do we add dollars across people? And which market responses do we need to model to get the numbers right?
+
+## 1. Welfare starts with a ranking
+
+Let $a$ and $b$ be two feasible allocations. Individual $i$ has preferences represented by $u_i$, so an individual welfare gain means:
+
+$$
+x_i^b\succ_i x_i^a
+\quad\Longleftrightarrow\quad
+u_i(x_i^b)>u_i(x_i^a).
+$$
+
+Any strictly increasing transformation of $u_i$ preserves this ranking while arbitrarily stretching or shrinking the numerical gap. If one person's utility rises by 10 and another's falls by 5, those numbers alone say nothing about whether society is better off.
+
+The **Pareto criterion** avoids interpersonal comparisons: an allocation is unambiguously better if at least one person strictly prefers it and no one is worse off. Most real policies—like a taxpayer-funded subsidy—fail this test even when they create substantial value.
+
+A social welfare function provides a complete ranking:
+
+$$
+W(a)=\mathcal W\big(u_1(a),\ldots,u_I(a)\big).
+$$
+
+Adding up utilities requires a judgment about how to compare people. Measuring individual gains in dollars removes arbitrary utility units for each person, but **weighting every dollar equally across people is still a separate value judgment.**
+
+## 2. Measuring a change in well-being in dollars
+
+Let $\mathbf p$ be prices and $y$ be income. Consumer theory describes the same choice in two ways:
+
+The indirect utility function gives the maximum utility attainable for a budget:
+
+$$
+v(\mathbf p,y)=
+\max_{\mathbf x\geq 0}
+\{u(\mathbf x):\mathbf p\cdot\mathbf x\leq y\}.
+$$
+
+The expenditure function gives the minimum budget needed to reach a target utility:
+
+$$
+e(\mathbf p,\bar u)=
+\min_{\mathbf x\geq 0}
+\{\mathbf p\cdot\mathbf x:u(\mathbf x)\geq\bar u\}.
+$$
+
+Let $\mathbf x(\mathbf p,y)$ be Marshallian demand and $\mathbf h(\mathbf p,\bar u)$ be Hicksian demand. Under standard regularity conditions (including local nonsatiation), duality gives:
+
+$$
+e(\mathbf p,v(\mathbf p,y))=y,\qquad
+v(\mathbf p,e(\mathbf p,\bar u))=\bar u.
+$$
+
+Pick reference prices $\mathbf p^r$. The money-metric utility of a household facing $(\mathbf p,y)$ is:
+
+$$
+\mu(\mathbf p^r;\mathbf p,y)=e(\mathbf p^r,v(\mathbf p,y)).
+$$
+
+In plain terms: how much income would the household need at reference prices to be just as well off as it is now? Because any strictly increasing transformation of utility leaves the set of attaining bundles unchanged, this minimum expenditure is invariant to utility scaling.
+
+### Two choices of reference prices
+
+Let $k=0$ be the baseline and $k=1$ the counterfactual, with $u^k=v(\mathbf p^k,y^k)$. Throughout this post, **a positive number means a welfare gain** (some texts flip the sign).
+
+Evaluating the change at **new prices** gives compensating variation:
+
+$$
+\begin{aligned}
+CV
+&=e(\mathbf p^1,u^1)-e(\mathbf p^1,u^0)\\
+&=y^1-e(\mathbf p^1,u^0).
+\end{aligned}
+$$
+
+Equivalently, $v(\mathbf p^1,y^1-CV)=u^0$. After a beneficial policy, how much income could we take away and leave the household back at its original utility?
+
+Evaluating the change at **old prices** gives equivalent variation:
+
+$$
+\begin{aligned}
+EV
+&=e(\mathbf p^0,u^1)-e(\mathbf p^0,u^0)\\
+&=e(\mathbf p^0,u^1)-y^0.
+\end{aligned}
+$$
+
+Equivalently, $v(\mathbf p^0,y^0+EV)=u^1$. How much extra income under the old policy would deliver the same utility as the new policy?
+
+Both measures always agree on the sign of the welfare change. Their dollar values can differ because a dollar buys different bundles at $\mathbf p^0$ and $\mathbf p^1$.
+
+## 3. Why three different demand curves appear
+
+Suppose the price of repair services falls from $p^0$ to $p^1$, holding other prices and nominal income fixed. Let $q$ be a divisible quantity of service, such as maintenance hours, and suppress other prices.
+
+By Shephard's lemma, $e_p(p,u)=h(p,u)$. Integrating over the price drop gives:
+
+$$
+\begin{aligned}
+CV &= \int_{p^1}^{p^0} h(p,u^0)\,dp,\\
+\Delta CS &= \int_{p^1}^{p^0} q(p,y)\,dp,\\
+EV &= \int_{p^1}^{p^0} h(p,u^1)\,dp.
+\end{aligned}
+$$
+
+The middle integral is the change in ordinary consumer surplus. All three integrate over the same price range; they differ only in the budget available at each intermediate price.
+
+### Why Hicksian demand isolates substitution
+
+At the original bundle $(q^0,m^0)$, where $m$ is the numeraire, the household spends $p^0q^0+m^0=y$. When the price falls, buying that same bundle leaves $(p^0-p^1)q^0$ left over.
+
+The household faces both a lower relative price and higher purchasing power. To isolate substitution, set its budget to $e(p^1,u^0)$ at the new price: it can reallocate purchases but must stay on the original indifference curve. Restoring income to $y$ then isolates the income effect at the new price:
+
+$$
+\begin{aligned}
+q(p^1,y)-q(p^0,y)
+={}&\underbrace{h(p^1,u^0)-q(p^0,y)}_{\text{substitution effect}}\\
+&+\underbrace{q(p^1,y)-h(p^1,u^0)}_{\text{income effect}}.
+\end{aligned}
+$$
+
+Note the distinction: keeping the old bundle affordable usually makes the consumer strictly better off because they can substitute toward the cheaper good. Hicksian compensation holds **utility** fixed instead. The two rules agree to first order.
+
+Differentiating $h(p,u)=q(p,e(p,u))$ at fixed $u$, applying Shephard's lemma, and evaluating at $u=v(p,y)$ yields the Slutsky equation:
+
+$$
+\boxed{q_p=h_p-q\,q_y.}
+$$
+
+Because $e$ is the pointwise minimum of linear functions, it is concave in prices, so $h_p=e_{pp}\leq0$. For a normal good ($q_y>0$), the income effect reinforces the substitution effect when the price drops.
+
+If the good is normal across the entire price range, then at every intermediate price:
+
+$$
+h(p,u^0)\leq q(p,y)\leq h(p,u^1).
+$$
+
+Integrating gives $CV\leq\Delta CS\leq EV$ for a price decrease.
+
+### A numerical example with income effects
+
+Take $u(q,m)=\sqrt{qm}$ subject to $pq+m=y$. Solving the primal and dual problems gives:
+
+$$
+q(p,y)=\frac{y}{2p},\quad
+v(p,y)=\frac{y}{2\sqrt p},\quad
+e(p,u)=2u\sqrt p,\quad
+h(p,u)=\frac{u}{\sqrt p}.
+$$
+
+Set income to \$100 and drop the price from \$4 to \$1.
+
+| Choice | Price | Income | Service $q$ | Numeraire $m$ | Utility |
+|---|---:|---:|---:|---:|---:|
+| Original | 4 | 100 | 12.5 | 50 | 25 |
+| Compensated | 1 | 50 | 25 | 25 | 25 |
+| Final | 1 | 100 | 50 | 50 | 50 |
+
+Of the 37.5 extra units bought, 12.5 come from substitution and 25 from the income effect. The welfare measures are:
+
+$$
+CV=100-2(25)\sqrt 1=50,
+$$
+
+$$
+\Delta CS=\int_1^4\frac{50}{p}\,dp=50\ln4\approx69.31,
+$$
+
+$$
+EV=2(50)\sqrt4-100=100.
+$$
+
+Only one price moved and nominal income stayed fixed, yet $CV$ and $EV$ differ by a factor of two. Partial equilibrium alone does not make consumer surplus an exact welfare measure.
+
+## 4. When consumer surplus is exact
+
+Preferences are **quasilinear in the numeraire** if they can be written as:
+
+$$
+u(q,m)=B(q)+m.
+$$
+
+Adding the same amount of numeraire to two bundles leaves their ranking unchanged. Normalize the price of $m$ to $1$ and set $B(0)=0$. Assume $B$ is increasing and strictly concave, and that income is high enough for positive numeraire consumption (including at compensated budgets).
+
+Substituting the budget constraint into the consumer's problem gives:
+
+$$
+v(p,y)=y+\max_q\{B(q)-pq\}.
+$$
+
+At an interior optimum, $B'(q)=p$. Income drops out, so every extra dollar goes straight to the numeraire. Inverse demand $P(q)=B'(q)$ measures marginal willingness to pay in dollars. Integrating gives:
+
+$$
+B(Q)=\int_0^Q P(q)\,dq,\qquad
+CS(p)=B(Q)-pQ.
+$$
+
+Gross benefit is the total area under inverse demand up to $Q$; consumer surplus is what remains after paying for it. This gives two key identities:
+
+$$
+\boxed{v(p,y)=y+CS(p),\qquad e(p,u)=u-CS(p).}
+$$
+
+Plugging these into the definitions of CV and EV yields:
+
+$$
+\boxed{CV=EV=\Delta y+\Delta CS.}
+$$
+
+With fixed income, all three measures coincide. When a household's income changes—say, because it owns a repair shop—the $\Delta y$ term is essential.
+
+### Why dividing by marginal utility of income works
+
+Suppose we instead normalize utility so that $v^k(y)=\alpha y+g^k$, with $\alpha>0$ constant across policies. At fixed income, the definition of CV implies:
+
+$$
+\begin{aligned}
+v^1(y)-v^0(y)
+&=v^1(y)-v^1(y-CV)\\
+&=\int_{y-CV}^{y}v_y^1(s)\,ds\\
+&=\alpha CV.
+\end{aligned}
+$$
+
+Every dollar removed costs exactly $\alpha$ utility units, making $\Delta v/\alpha$ exact even for large changes. If marginal utility of income varies over the compensation interval, dividing by its value at a single point is only a local approximation.
+
+### How close is ordinary surplus without quasilinearity?
+
+For a small price change at fixed income, Roy's identity gives $dv/v_y=-q\,dp$, so CV, EV, and $\Delta CS$ agree to first order. For smooth demand and $\Delta p=p^1-p^0$, expanding the integrals and applying Slutsky gives:
+
+$$
+\begin{aligned}
+\Delta CS-CV&=\tfrac12 q q_y(\Delta p)^2+o((\Delta p)^2),\\
+EV-\Delta CS&=\tfrac12 q q_y(\Delta p)^2+o((\Delta p)^2),
+\end{aligned}
+$$
+
+with derivatives evaluated at the baseline. In elasticity form, Slutsky is:
+
+$$
+\varepsilon^M=\varepsilon^H-s\eta,\qquad
+s=\frac{pq}{y},\qquad \eta=\frac{y}{q}q_y.
+$$
+
+When the budget share $s$ is small and income elasticity $\eta$ is moderate, the Marshallian and Hicksian elasticities are close locally. For large reforms, check whether that holds along the entire price path—and remember that a small average budget share can hide large shares for specific households.
+
+When multiple prices change at once, integrating ordinary demand can depend on the order of integration. The compensated integral is always path independent because Hicksian demand is the gradient of the expenditure function at fixed utility. Under quasilinearity, ordinary demand shares that property.
+
+## 5. Two formulas that show up in empirical work
+
+### Constant-elasticity demand
+
+Suppose market demand is $Q(P)=AP^{-\varepsilon}$, with $A>0$ and $\varepsilon>0$. Holding $A$ fixed, total surplus relative to an infinite price is finite only when $\varepsilon>1$:
+
+$$
+CS(P)=\int_P^\infty As^{-\varepsilon}\,ds
+=\frac{PQ(P)}{\varepsilon-1}.
+$$
+
+If $\varepsilon\leq 1$, the integral to infinity diverges, though the change between two finite positive prices is still well defined:
+
+$$
+\Delta CS=
+\begin{cases}
+\displaystyle\frac{A}{1-\varepsilon}
+\big[(P^0)^{1-\varepsilon}-(P^1)^{1-\varepsilon}\big],
+&\varepsilon\neq1,\\[6pt]
+\displaystyle A\ln(P^0/P^1),&\varepsilon=1.
+\end{cases}
+$$
+
+This matters when reporting percentage welfare gains: a well-defined change does not guarantee a meaningful baseline level. Also, estimating a price elasticity alone reveals nothing about income effects; the demand curve must reflect the actual buyers at the prices they face.
+
+### Discrete choice and the log-sum formula
+
+Suppose rider $i$ chooses a repair shop $j$ or an outside option. Under policy $k$:
+
+$$
+u_{ij}^k=b_j^k+\alpha(y_i-p_j^k)+\epsilon_{ij}
+=\alpha y_i+\delta_j^k+\epsilon_{ij},
+$$
+
+where $\delta_j^k=b_j^k-\alpha p_j^k$, and $\alpha>0$ is constant across all alternatives (including the outside option) and policies. Income drops out of the choice ranking, but reappears when we calculate compensation.
+
+Let $M_i^k=\max_j\{\delta_j^k+\epsilon_{ij}\}$. Holding the preference shocks fixed:
+
+$$
+\alpha(y_i-CV_i)+M_i^1=\alpha y_i+M_i^0
+\quad\Longrightarrow\quad
+CV_i=\frac{M_i^1-M_i^0}{\alpha}.
+$$
+
+This holds for any shock distribution with finite expected maxima. Taking expectations gives:
+
+$$
+\mathbb E[CV_i]=
+\frac{\mathbb E[M_i^1]-\mathbb E[M_i^0]}{\alpha}.
+$$
+
+Asking for a single certain payment before shocks are realized gives the exact same number, because linearity lets compensation and expectation commute.
+
+For independent, unit-scale Type I extreme value shocks, $\mathbb E[M_i^k]=\gamma_E+\ln\sum_j\exp(\delta_j^k)$, where $\gamma_E$ is Euler's constant. It cancels across policies, leaving:
+
+$$
+\boxed{
+\mathbb E[CV_i]=\frac1\alpha
+\ln\left(\frac{\sum_j e^{\delta_j^1}}{\sum_j e^{\delta_j^0}}\right).
+}
+$$
+
+Differentiating this log-sum with respect to shop $j$'s price shows why it represents consumer surplus:
+
+$$
+\frac{\partial}{\partial p_j}
+\left[\frac1\alpha\ln\sum_k e^{\delta_k}\right]
+=-\frac{e^{\delta_j}}{\sum_k e^{\delta_k}}=-s_j.
+$$
+
+The derivative is minus the choice probability—expected demand per person. Integrating recovers the standard demand area for a price change, while also handling shifts in quality or the choice set.
+
+If $\alpha_i$ varies across people, convert each person's utility change to dollars using their own $\alpha_i$ **before** averaging. Dividing average utility gains by the average price coefficient generally gives the wrong answer.
+
+## 6. How household welfare becomes market surplus
+
+Why count repair shop profits if we only care about people? Because people own the shops.
+
+Suppose household $i$ has outside income $\bar y_i$, owns shares $\theta_{ij}$ in firms earning economic profit $\pi_j$, receives a net lump-sum transfer $T_i$, and suffers external damage $D_i(E)$ in dollars. Under quasilinearity:
+
+$$
+v_i=CS_i+\bar y_i+\sum_j\theta_{ij}\pi_j+T_i-D_i(E).
+$$
+
+Suppose a planner weights every dollar equally, all firm owners are included ($\sum_i\theta_{ij}=1$), and net government revenue is rebated lump-sum ($\sum_i T_i=GR$, where negative $GR$ means households cover a deficit). Holding outside incomes fixed, summing across households and taking differences gives:
+
+$$
+\boxed{
+\Delta W=\Delta CS+\Delta\Pi+\Delta GR-\Delta D.
+}
+$$
+
+Under these assumptions, this equals both the sum of households' full CVs and their full EVs (defined over all policy changes, including environmental quality). Be careful not to double-count: if household CV already includes dividends and transfers, do not add profits and government revenue again.
+
+Three accounting details matter here:
+
+- **Producer surplus vs. profit.** Short-run producer surplus is revenue minus variable costs. Since $\pi=PS-F$, we have $\Delta\pi=\Delta PS-\Delta F$. New equipment induced by the policy is a real cost; historical sunk costs common to both scenarios cancel out.
+- **The public budget.** Valuing $\Delta GR$ dollar-for-dollar assumes funds are raised or returned lump-sum. If financing requires distortionary taxes or crowds out valuable public spending, the marginal dollar of public funds may carry a different weight.
+- **Standing (whose welfare counts).** Transfers cancel only when both payer and recipient are included with equal weights. A city evaluating local residents may treat profits flowing to out-of-town owners differently than a national planner would.
+
+### The same calculation from the resource side
+
+Let riders pay $p_c$, shops receive $p_s$, and the government collect the wedge $p_c-p_s$ per repair. With real resource costs $C(Q)$ and gross benefits $B(Q)$:
+
+$$
+\begin{aligned}
+W&=\underbrace{B(Q)-p_cQ}_{CS}
++\underbrace{p_sQ-C(Q)}_{\Pi}
++\underbrace{(p_c-p_s)Q}_{GR}-D(Q)\\
+&=B(Q)-C(Q)-D(Q).
+\end{aligned}
+$$
+
+The first line tracks who gains; the second shows where value actually comes from. Purely redistributing a fixed payment leaves the second line unchanged. Prices still matter, however, because they determine how many repairs happen, who does them, and what resources get used.
+
+## 7. The bicycle repair subsidy, worked through
+
+Back to the city's \$20 repair subsidy. Using illustrative numbers, let monthly inverse demand and marginal resource cost be:
+
+$$
+P_D(Q)=177.5-1.5Q,\qquad MC(Q)=7.5+0.5Q.
+$$
+
+Assume competitive shops, no changes in fixed costs, and lump-sum financing. Without the subsidy, $P_D(Q)=MC(Q)$ gives 85 repairs at \$50 each. With the subsidy, $MC(Q)=P_D(Q)+20$ gives 95 repairs: riders pay \$35 and shops receive \$55.
+
+| Monthly outcome | Baseline | Subsidy | Change |
+|---|---:|---:|---:|
+| Repairs | 85 | 95 | 10 |
+| Customer price | 50 | 35 | -15 |
+| Shop receipts per repair | 50 | 55 | 5 |
+| Consumer surplus | 5,418.75 | 6,768.75 | 1,350 |
+| Producer surplus | 1,806.25 | 2,256.25 | 450 |
+| Net government revenue | 0 | -1,900 | -1,900 |
+| **Surplus before external effects** | **7,225** | **7,125** | **-100** |
+
+Riders save \$15 on each of the original 85 repairs, plus a \$75 triangle on the 10 new repairs (\$1,350 total). Shops gain $5(85)+5(10)/2=450$. The city pays \$20 on all 95 repairs (\$1,900).
+
+From the resource side, the market loss takes one line:
+
+$$
+\Delta W_{\text{market}}
+=\int_{85}^{95}[P_D(q)-MC(q)]\,dq
+=-\tfrac12(95-85)(20)=-100.
+$$
+
+On the first 85 repairs, the subsidy is just a transfer. On the extra 10, marginal cost exceeds willingness to pay by an average of \$10.
+
+Now suppose each **additional** repair avoids \$14 in external damage by shifting trips from cars to bikes, while the original 85 repairs change no behavior. Then:
+
+$$
+\Delta D=-14(10)=-140,\qquad
+\Delta W=-100-(-140)=40.
+$$
+
+The break-even external benefit is \$10 per additional repair. That gives the city a clear empirical target: it needs to know how many car trips the subsidy actually replaces. Multiplying an average environmental benefit across all 95 repairs would wrongly credit the policy for trips that would have happened anyway.
+
+A \$40 net gain means winners could, in principle, compensate losers and still come out ahead under transferable utility. Whether taxpayers are actually compensated is a separate question.
+
+## 8. Distribution and the value of a dollar
+
+For a general differentiable social objective $\mathcal W(v_1,\ldots,v_I)$, Roy's identity gives the local welfare change for price and income shifts:
+
+$$
+dW=\sum_i
+\underbrace{\mathcal W_{v_i}v_{i,y}}_{g_i}
+\left(dy_i-\mathbf x_i\cdot d\mathbf p\right).
+$$
+
+The weight $g_i$ combines the social value of raising person $i$'s utility with their marginal utility of income. Equal dollar weights normalize all $g_i$ to be equal, so a pure transfer has zero net value when behavior does not change.
+
+If riders carry a higher social welfare weight than the taxpayers funding the subsidy, the transfer itself can raise social welfare. For a finite policy change, varying weights must be integrated along the path, or $\mathcal W$ evaluated directly at both allocations. Even with perfect data on demand and costs, choosing distributional weights remains a normative judgment.
+
+## 9. Partial versus general equilibrium
+
+The difference between PE and GE is simply which variables the model solves for.
+
+**Partial equilibrium** determines choices, prices, and quantities in a subset of markets while taking outside variables as given. **General equilibrium** determines choices, prices, incomes, and resource allocations jointly across the modeled economy.
+
+In a simple competitive GE without government, household $i$ owns endowment $\boldsymbol\omega_i$ and share $\theta_{ij}$ of firm $j$. Firm $j$ picks a net output vector $\mathbf z_j$ from its production set $Y_j(\tau)$ (with inputs as negative entries). A competitive equilibrium is a normalized price vector $\mathbf p^*$ and allocations satisfying:
+
+$$
+\begin{aligned}
+\mathbf z_j^*&\in\arg\max_{\mathbf z\in Y_j(\tau)}
+\mathbf p^*\cdot\mathbf z,\\
+\mathbf x_i^*&\in\arg\max_{\mathbf x\geq0}
+\{u_i(\mathbf x):\mathbf p^*\cdot\mathbf x
+\leq\mathbf p^*\cdot\boldsymbol\omega_i+
+\sum_j\theta_{ij}\mathbf p^*\cdot\mathbf z_j^*\},\\
+\sum_i\mathbf x_i^*&=\sum_i\boldsymbol\omega_i+\sum_j\mathbf z_j^*.
+\end{aligned}
+$$
+
+A subsidy introduces a price wedge and a government budget. Choosing a numeraire fixes the unit of account; holding mechanics' relative wages fixed is an additional economic restriction.
+
+### The feedback that partial equilibrium leaves out
+
+Let $A$ be the repair market and $B$ a linked market, such as skilled labor. After picking a numeraire, write their excess demands as $Z_A(p_A,p_B,\tau)$ and $Z_B(p_A,p_B,\tau)$. GE solves both equations simultaneously, whereas PE might solve only:
+
+$$
+Z_A(p_A,\bar p_B,\tau)=0.
+$$
+
+Differentiating around a common baseline gives:
+
+$$
+\frac{dp_A^{GE}}{d\tau}
+=
+\underbrace{-\frac{Z_{A,\tau}}{Z_{A,p_A}}}_{dp_A^{PE}/d\tau}
+-\frac{Z_{A,p_B}}{Z_{A,p_A}}\frac{dp_B^{GE}}{d\tau}.
+$$
+
+The two price responses stay close if the outside price barely moves or barely affects repair-market excess demand. Even then, small feedback on the repair price does not guarantee small welfare effects in other markets.
+
+Note that equilibrium scope and income effects are independent modeling choices: a PE model can include multiple markets, entry, investment, and endogenous wages, while a GE model can use quasilinear preferences.
+
+### Why a trade model might report real income
+
+If homothetic preferences yield $e(\mathbf p,u)=P(\mathbf p)u$, where $P$ is the unit expenditure index, then $v=Y/P$. Writing hats for counterfactual-to-baseline ratios:
+
+$$
+\frac{EV}{Y^0}
+=\frac{P^0(Y^1/P^1)-Y^0}{Y^0}
+=\frac{\widehat Y}{\widehat P}-1.
+$$
+
+Here, a 5% real-income gain means equivalent variation equals 5% of baseline income. The same expenditure function behind the demand-area formula also underpins this standard trade-model metric.
+
+## 10. Why count wages as costs if workers receive them?
+
+Suppose a mechanic can spend an hour fixing bikes or servicing other equipment. Switching tasks gives the economy a bike repair at the cost of whatever that hour would have produced elsewhere.
+
+Let $L$ be hours in bike repair out of a fixed pool $\bar L$, while the other sector produces $F(\bar L-L)$ units worth $p_B$ each. The marginal value forgone is:
+
+$$
+r(L)=p_BF'(\bar L-L).
+$$
+
+In a competitive, undistorted labor market with interior employment in both sectors, the wage equals this marginal value. The wage acts as a **shadow price**—the value of relaxing the labor constraint by one unit.
+
+The paycheck itself is a transfer from shop to mechanic; the displaced output is the real resource cost. If higher wages draw in workers who would otherwise take leisure, that forgone leisure is also part of the opportunity cost.
+
+Suppose 100 extra hours are supplied as marginal opportunity cost rises linearly from \$20 to \$30 per hour:
+
+| Valuation of the extra 100 hours | Dollars |
+|---|---:|
+| Initial wage times extra hours | 2,000 |
+| Integral of marginal opportunity cost | 2,500 |
+| Final wage times extra hours | 3,000 |
+
+If all 100 extra hours are paid \$30, the \$500 gap between payroll and resource cost is surplus to the workers supplying those hours. Raises on existing hours are likewise a transfer. An analyst using shop profits net of payroll must add back worker surplus when it changes; an analyst measuring real opportunity costs directly already captures this.
+
+## 11. When is the partial-equilibrium estimate an upper bound?
+
+Holding wages fixed understates rising resource costs, but turning that intuition into a formal upper bound requires specifying both the benchmark and the approximation.
+
+Let $C(L)$ be the total social opportunity cost of repair labor, assumed convex with $C'(L)=r(L)$. Let $L^0$ be baseline hours and $L^1$ counterfactual hours. Suppose the PE model values all extra hours at the true baseline marginal cost $r^0=C'(L^0)$.
+
+Holding the allocation and all other welfare terms fixed, the gap between estimated and true welfare gains is:
+
+$$
+\begin{aligned}
+\widehat{\Delta W}-\Delta W
+&=C(L^1)-C(L^0)-C'(L^0)(L^1-L^0)\\
+&=\int_{L^0}^{L^1}[r(\ell)-r^0]\,d\ell\\
+&\geq0.
+\end{aligned}
+$$
+
+This follows from the supporting-tangent property of a convex function and holds for both expansions and contractions. For a smooth cost function, the local error is:
+
+$$
+\widehat{\Delta W}-\Delta W
+=\tfrac12 C''(L^0)(\Delta L)^2+o((\Delta L)^2).
+$$
+
+Baseline prices get the first-order cost change right, though large reforms can still create big errors. If the baseline wage does not equal marginal social cost to begin with, even the first-order approximation can fail.
+
+### What if shops change their decisions?
+
+Let $\widehat W(a)$ and $W(a)$ be approximate and true welfare at allocation $a$. Suppose they agree at the baseline and $\widehat W(a)\geq W(a)$ for every feasible allocation. If the approximate model picks $\hat a$ to maximize $\widehat W$ over the same feasible set, then for the true allocation $a^*$:
+
+$$
+\widehat W(\hat a)\geq\widehat W(a^*)\geq W(a^*).
+$$
+
+Subtracting the common baseline preserves the bound. However, the first inequality relies on optimizing the welfare objective itself. Shops maximizing private profits under a subsidy do not necessarily maximize social surplus, so if equilibrium responses diverge, the bound is not guaranteed.
+
+Watch out for a second trap: if a model overstates welfare under both policies by $R^0$ and $R^1$, then:
+
+$$
+\widehat{\Delta W}-\Delta W=R^1-R^0.
+$$
+
+Even when both errors are positive, their difference can have either sign. Overstating baseline welfare by \$200 and reform welfare by \$100 **understates the gain by \$100**. Matching the baseline allocation is what makes the tangent argument work.
+
+## 12. Extending the calculation over time
+
+Suppose shops must buy new equipment before serving more customers. Let $I_t$ be real investment, $C_t^{op}$ operating resource costs, and $D_t$ external damages. With a common discount factor $\beta$ and risk-neutral valuation in numeraire units, one resource-based criterion is:
+
+$$
+W^k=\mathbb E_0\sum_{t=0}^\infty\beta^t
+\left[B_t(Q_t^k)-C_t^{op,k}-I_t^k-D_t^k\right].
+$$
+
+Pulling an investment forward by one year advances both its benefits and its costs. If a machine costs $F$ today or next year, buying it today adds $(1-\beta)F$ to present-value costs. If it would never have been bought otherwise, the entire cost $F$ is incremental.
+
+Be careful with firm valuations: a dynamic firm value already embeds future operating profits and investment costs, so adding those cash flows again double-counts them. Similarly, if firms act on mistaken beliefs, separate the payoffs they expected when deciding from the actual payoffs along the policy path. When averaging over simulations, use the probability distribution that matches the welfare question.
+
+## 13. How to read a reported welfare gain
+
+Whenever I see a claim that a policy raises welfare, I check four things:
+
+1. **The baseline.** Which prices, quantities, investments, and outside options would have occurred without the policy?
+2. **The money measure.** Is the number exact CV or EV, an ordinary demand area justified by quasilinearity, or a local approximation?
+3. **Who counts.** Who owns the firms, earns higher wages, pays for the subsidy, and bears the externalities? How are their dollars weighted?
+4. **The equilibrium response.** Which prices and decisions adjust? If someone claims an upper bound, what inequality proves it, and does it compare the actual counterfactual allocations?
+
+In the bicycle subsidy example, the \$1,350 consumer gain, the \$100 market loss, and the \$40 social gain are all simultaneously true—they just answer different questions. The first tracks riders; the second adds shops and taxpayers; the third adds the value of replaced car trips.
+
+For the city, the most useful number may be the **\$10 of avoided damage needed per additional repair**. It turns an abstract welfare formula into a concrete empirical question about what riders would have done otherwise.

@@ -1,0 +1,209 @@
+---
+title: "Welfare, Surplus, and the Envelope Theorem"
+date: "2026-12-30"
+toc: true
+categories:
+  - study
+---
+
+*This post was generated with Claude after a back-and-forth discussion with it.*
+
+## 1. Why economists study welfare
+
+Economics is not just about predicting what people and firms choose—it is also about evaluating those choices and measuring how policy changes affect them.
+
+A new tax, subsidy, price change, or product ban can shift:
+
+- consumer well-being,
+- firm profits,
+- government revenue or spending, and
+- total surplus across the market.
+
+Welfare analysis tracks these effects, and surplus measures put them into dollars so they can be compared directly.
+
+## 2. Consumer surplus
+
+A buyer’s **willingness to pay** is the maximum amount they would pay for a unit. Whenever the market price is lower than that amount, the buyer gains surplus.
+
+For a single unit:
+
+$$
+\text{Consumer surplus} = \text{Willingness to pay} - \text{Price paid}.
+$$
+
+If you are willing to pay \$12 for a book and buy it for \$8, your consumer surplus is:
+
+$$
+12 - 8 = \$4.
+$$
+
+Across all buyers and units, total consumer surplus is the sum of these individual gains. On a standard price-quantity graph, it is the area **below the demand curve and above the market price**, up to the quantity purchased. Because the demand curve traces buyers’ willingness to pay at the margin, the vertical gap between demand and price is the surplus on each unit.
+
+## 3. Producer surplus
+
+A firm’s **marginal cost** is the cost of producing one more unit. Selling that unit above marginal cost generates surplus.
+
+For a single unit:
+
+$$
+\text{Producer surplus} = \text{Price received} - \text{Marginal cost}.
+$$
+
+If a service costs \$5 at the margin and sells for \$8, producer surplus on that unit is:
+
+$$
+8 - 5 = \$3.
+$$
+
+Across all units sold, producer surplus is the area **above the supply curve and below the market price**, up to the quantity sold.
+
+Because this measure only subtracts variable (marginal) costs, it differs from profit whenever a firm has fixed costs:
+
+$$
+\text{Profit} = \text{Producer surplus} - \text{Fixed costs}.
+$$
+
+## 4. Total surplus and the gains from trade
+
+Total market surplus combines both sides of the market:
+
+$$
+\text{Total surplus} = \text{Consumer surplus} + \text{Producer surplus}.
+$$
+
+For any unit traded, the buyer’s willingness to pay measures the value created, and the seller’s marginal cost measures the resources used. The net gain from trade is the difference:
+
+$$
+\text{Willingness to pay} - \text{Marginal cost}.
+$$
+
+A trade creates surplus whenever willingness to pay exceeds marginal cost. In a standard competitive market, equilibrium assigns units to the highest-value buyers and production to the lowest-cost sellers, maximizing total surplus.
+
+That result breaks down when markets have frictions—such as market power, taxes, externalities, or asymmetric information.
+
+## 5. How a policy changes surplus
+
+Consider a per-unit tax on a service. The tax drives a wedge between what buyers pay and what sellers keep. Higher buyer prices reduce quantity demanded, lower seller prices reduce quantity supplied, and the government collects revenue on the remaining trades.
+
+Accounting for all three groups gives:
+
+$$
+\Delta \text{Total surplus}
+=
+\Delta \text{Consumer surplus}
++
+\Delta \text{Producer surplus}
++
+\Delta \text{Government revenue}.
+$$
+
+Tax revenue is simply a transfer from buyers and sellers to the government, so it stays inside total surplus when all three groups are counted. What disappears is the surplus from mutually beneficial trades that no longer happen—the **deadweight loss**.
+
+This is why any welfare calculation has to specify whose gains count. Measuring consumer surplus alone, firm profits alone, or market surplus plus tax revenue answers three different questions.
+
+## 6. From surplus to optimization
+
+Most economic decisions can be framed as optimization problems: a consumer maximizes utility, or a firm maximizes profit. Let $x$ be the choice variable and $\theta$ be an external parameter.
+
+The optimized value function is:
+
+$$
+V(\theta) = \max_{x \in X} f(x, \theta),
+$$
+
+where $f(x, \theta)$ is the objective, $X$ is the feasible set, and $V(\theta)$ is the highest attainable value given $\theta$. Writing the optimal choice as $x^*(\theta)$, we have:
+
+$$
+V(\theta) = f(x^*(\theta), \theta).
+$$
+
+Differentiating with respect to $\theta$ by the chain rule gives:
+
+$$
+\frac{dV(\theta)}{d\theta}
+=
+\frac{\partial f(x^*(\theta), \theta)}{\partial x}
+\frac{dx^*(\theta)}{d\theta}
++
+\frac{\partial f(x^*(\theta), \theta)}{\partial \theta}.
+$$
+
+At an interior optimum, the first-order condition requires:
+
+$$
+\frac{\partial f(x^*(\theta), \theta)}{\partial x} = 0.
+$$
+
+The indirect effect through $x^*(\theta)$ drops out.
+
+## 7. The envelope theorem
+
+Under standard differentiability and regularity conditions, the **envelope theorem** states:
+
+> For $V(\theta) = \max_{x \in X} f(x, \theta)$ with an interior maximizer $x^*(\theta)$, the derivative of the value function with respect to $\theta$ equals the partial derivative of the objective with respect to $\theta$, evaluated at the optimum:
+
+$$
+\boxed{
+\frac{dV(\theta)}{d\theta}
+=
+\frac{\partial f(x^*(\theta), \theta)}{\partial \theta}
+}.
+$$
+
+To see how a small parameter change affects the optimized value, hold the choice variable fixed at $x^*(\theta)$ and differentiate only with respect to $\theta$. Because the agent is already optimizing, a small adjustment in $x$ has zero first-order effect on the objective; only the parameter’s **direct effect** matters.
+
+This version relies on an interior optimum and differentiability. Corner solutions, binding constraints, or multiple optima require more general versions of the theorem.
+
+## 8. Constrained problems and the Lagrangian
+
+Now suppose the problem has a constraint:
+
+$$
+V(\theta) = \max_x f(x, \theta)
+\quad \text{subject to} \quad
+g(x, \theta) \geq 0.
+$$
+
+Form the Lagrangian:
+
+$$
+\mathcal{L}(x, \lambda, \theta) = f(x, \theta) + \lambda g(x, \theta),
+$$
+
+where $\lambda$ is the Lagrange multiplier. Under standard regularity conditions, the envelope theorem becomes:
+
+$$
+\boxed{
+\frac{dV(\theta)}{d\theta}
+=
+\frac{\partial \mathcal{L}(x^*(\theta), \lambda^*(\theta), \theta)}{\partial \theta}
+}.
+$$
+
+Here, the derivative captures the parameter’s direct effect on both the objective and the constraint, weighted by $\lambda^*(\theta)$—the marginal value of relaxing the constraint.
+
+## 9. Application: profit and output prices
+
+Consider a price-taking firm maximizing profit:
+
+$$
+\pi(p) = \max_q \{pq - C(q)\},
+$$
+
+where $p$ is the output price and $C(q)$ is total cost. Letting $q^*(p)$ be the profit-maximizing output, the envelope theorem immediately gives Hotelling’s lemma:
+
+$$
+\boxed{
+\frac{d\pi(p)}{dp} = q^*(p)
+}.
+$$
+
+A small price increase raises maximum profit at a rate equal to current optimal output—no need to calculate how output adjusts. The same logic appears throughout comparative statics; for example, a consumer’s maximized utility changes with income at a rate equal to the marginal utility of income.
+
+## 10. What the theorem does—and does not—give you
+
+The envelope theorem is a shortcut for finding how an **optimized value** responds to a parameter, without solving for how the underlying choice adjusts.
+
+It does not tell you how the choice itself changes. In the firm example, it gives $d\pi/dp = q^*(p)$, not $dq^*(p)/dp$. Finding the output response still requires differentiating the first-order condition or solving for $q^*(p)$ directly.
+
+At an interior optimum, small adjustments in the choice variable have no first-order effect on the objective—and the envelope theorem exploits that fact to isolate the direct effect of the parameter.
