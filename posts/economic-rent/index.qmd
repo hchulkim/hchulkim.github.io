@@ -1,0 +1,603 @@
+---
+title: "Economic Rent, Land Rent, and Housing Rent"
+description: "What economic rent means, why land is the classic example, and how it differs from the rent paid for housing."
+date: "2026-12-30"
+toc: true
+body-classes: no-subtitle
+categories:
+  - study
+---
+
+## 1. Formal Definition of Economic Rent
+
+**Economic rent** is the payment received by a factor of production in excess of the minimum payment necessary to keep that factor in its current use.
+
+Formally,
+
+$$
+\boxed{ER_i=w_i-w_i^R}
+$$
+
+where:
+
+- $ER_i$: Economic rent earned by factor $i$.
+- $w_i$: Actual payment received by factor $i$.
+- $w_i^R$: Reservation payment, or the minimum compensation necessary to keep factor $i$ in its current use.
+
+Equivalently,
+
+$$
+\boxed{
+\text{Economic Rent}
+=
+\text{Actual Payment}
+-
+\text{Opportunity Cost}
+}
+$$
+
+The **opportunity cost** is the value of the factor's best alternative use, measured on a comparable basis.
+
+### Example: Labor
+
+Suppose a worker earns \$100,000 annually but would be willing to work in the current job for \$70,000.
+
+Then:
+
+$$
+ER=100,000-70,000=\$30,000
+$$
+
+The worker receives \$30,000 in economic rent.
+
+Importantly, economic rent does not necessarily imply monopoly power or market imperfections. Economic rent can exist in perfectly competitive markets.
+
+---
+
+## 2. Economic Rent in a Competitive Factor Market
+
+Consider a competitive factor market with:
+
+- $w^*$: Equilibrium factor price.
+- $q^*$: Equilibrium quantity.
+- $w^S(q)$: Inverse supply function, representing the marginal opportunity cost of supplying the factor.
+
+Aggregate economic rent is:
+
+$$
+\boxed{
+ER=\int_0^{q^*}[w^*-w^S(q)]\,dq
+}
+$$
+
+This is the area between the equilibrium factor price and the inverse supply curve.
+
+### Connection to Producer Surplus
+
+Under the standard competitive-market interpretation, where the supply curve reflects marginal opportunity costs,
+
+$$
+\boxed{ER=PS}
+$$
+
+Economic rent coincides with producer surplus when all relevant opportunity costs are captured by the supply curve.
+
+However, producer surplus and economic profit are not generally identical. Producer surplus may still need to cover fixed or other costs excluded from the supply curve.
+
+### Special Case A: Perfectly Inelastic Supply
+
+Suppose the supply of a factor is fixed:
+
+$$
+Q^S(w)=\bar Q
+$$
+
+If the factor has no opportunity cost of being supplied to the market, its reservation payment is zero.
+
+Then:
+
+$$
+\boxed{ER=w^*\bar Q}
+$$
+
+All payments to the factor constitute economic rent.
+
+**Important:** Perfectly inelastic supply alone does not imply that opportunity cost is zero.
+
+For example, a fixed quantity of resources could have a positive reservation value associated with alternative uses.
+
+### Special Case B: Perfectly Elastic Supply
+
+Suppose the factor can be supplied in unlimited quantities at a constant reservation price $\bar w$.
+
+In competitive equilibrium,
+
+$$
+w^*=\bar w
+$$
+
+Therefore,
+
+$$
+\boxed{ER=0}
+$$
+
+Every supplier receives exactly the payment necessary to induce supply.
+
+---
+
+## 3. Why Is Land Traditionally Associated with Economic Rent?
+
+Land is the canonical example of a factor that generates economic rent because its **aggregate physical supply is essentially fixed**.
+
+Historically, this idea is associated with classical economists, particularly David Ricardo.
+
+### The Classical Ricardian Model
+
+Suppose the aggregate quantity of land is fixed at $\bar L$:
+
+$$
+L^S(r)=\bar L
+$$
+
+where $r$ denotes the payment per unit of land services.
+
+If land has no alternative use outside the modeled market and no cost of being made available, its reservation payment can be normalized to zero:
+
+$$
+r^R=0
+$$
+
+Consequently,
+
+$$
+\boxed{ER=r\bar L}
+$$
+
+All payments for land services are economic rent under these assumptions.
+
+### Economic Intuition
+
+Unlike buildings, machinery, or other reproducible capital goods, the physical supply of land cannot be expanded through ordinary production.
+
+Therefore:
+
+1. Increased demand for land cannot increase its aggregate physical quantity.
+2. Instead, increased demand raises the equilibrium price of land services.
+3. Under the zero-reservation-cost assumption, the resulting payments represent economic rent.
+
+This is why land is frequently used to illustrate economic rent.
+
+### Important Qualification
+
+The following two statements are not equivalent:
+
+- **Land has a perfectly inelastic aggregate supply.**
+- **Land has zero opportunity cost.**
+
+The first is a statement about supply elasticity.
+
+The second is a statement about reservation values and alternative uses.
+
+Perfectly inelastic supply does not, by itself, imply zero opportunity cost.
+
+---
+
+## 4. Is the Opportunity Cost of Land Actually Zero?
+
+The answer depends on the economic margin being considered.
+
+### Case A: Aggregate Land Supply
+
+Suppose we consider the aggregate endowment of land in an economy.
+
+The total quantity of physical land is fixed:
+
+$$
+L=\bar L
+$$
+
+In a simplified model where all land is always supplied, there are no alternative uses outside the modeled market, and supplying land entails no additional cost, the marginal reservation payment can be modeled as zero.
+
+Thus:
+
+$$
+ER=r\bar L
+$$
+
+This is the setting in which economists sometimes say that the opportunity cost of land is zero.
+
+However, the zero-opportunity-cost conclusion follows from the assumptions about alternative uses and reservation costs, not merely from fixed physical supply.
+
+### Case B: A Particular Parcel of Land
+
+Now consider a parcel of land that can be allocated to different uses.
+
+Suppose the parcel generates:
+
+| Alternative use | Annual net payment |
+|---|---:|
+| Residential development | \$30,000 |
+| Commercial development | \$50,000 |
+
+If the parcel is allocated to commercial use, its best alternative use generates \$30,000.
+
+Therefore, its opportunity cost is:
+
+$$
+OC=\$30,000
+$$
+
+The incremental economic rent from its commercial allocation, relative to the residential alternative, is:
+
+$$
+\boxed{
+ER=50,000-30,000=\$20,000
+}
+$$
+
+This assumes the payments are measured net of other relevant costs.
+
+**Interpretation:** The landowner receives \$20,000 more than the minimum payment needed to retain the parcel in commercial use, given the stated alternative.
+
+However, the \$30,000 reservation payment may itself contain economic rent relative to a more fundamental outside option, such as removing the land from productive use. Economic rent is therefore sensitive to the counterfactual and economic margin being considered.
+
+### Key Distinction
+
+Even though aggregate land supply is fixed, individual parcels can be reallocated among uses such as:
+
+- Residential housing.
+- Commercial development.
+- Agriculture.
+- Industrial production.
+- Conservation.
+
+Consequently, the opportunity cost of devoting land to a particular use is often strictly positive.
+
+$$
+\boxed{
+\text{Fixed Aggregate Land Supply}
+\not\Rightarrow
+\text{Zero Opportunity Cost in Every Use}
+}
+$$
+
+---
+
+## 5. Why Do We Call Payments for Housing "Rent"?
+
+The word *rent* has two related but distinct meanings.
+
+### A. Contractual Rent (Housing Rent)
+
+In everyday language and housing markets, rent is the payment made for the temporary right to use an asset.
+
+For example, a tenant pays a landlord \$2,000 per month to occupy an apartment.
+
+This payment is called **housing rent** or a **rental payment**.
+
+It is the market price of housing services.
+
+It does not necessarily measure economic rent.
+
+### B. Economic Rent
+
+In economic theory, rent refers to payments above a factor's opportunity cost.
+
+$$
+ER=\text{Actual Payment}-\text{Reservation Payment}
+$$
+
+Therefore:
+
+$$
+\boxed{
+\text{Housing Rental Payment}
+\neq
+\text{Economic Rent}
+}
+$$
+
+A landlord collecting \$2,000 per month does not necessarily receive \$2,000 in economic rent.
+
+Part of the payment compensates the landlord for supplying housing services, including the use of capital and land.
+
+### Why the Terminology Overlaps
+
+Historically, payments for the use of land were called rent.
+
+Since land was a central example of a factor earning payments above its reservation cost, the term became closely associated with the theoretical concept of economic rent.
+
+However, the modern concept of economic rent applies to any factor of production, not only land.
+
+---
+
+## 6. Is the Opportunity Cost of Housing Zero?
+
+**No. Housing generally has a strictly positive opportunity cost.**
+
+Unlike raw land, housing structures are produced using scarce resources.
+
+Building and supplying housing requires:
+
+- Construction labor.
+- Building materials.
+- Capital and financing.
+- Maintenance and repairs.
+- Depreciation of structures.
+- Land.
+- Management and other operating inputs.
+
+These resources have alternative productive uses.
+
+Thus, housing services cannot generally be supplied at zero opportunity cost.
+
+### Numerical Example
+
+Suppose a landlord receives \$30,000 in annual housing rental revenue.
+
+Annual economic costs are:
+
+| Component | Annual cost |
+|---|---:|
+| Maintenance | \$3,000 |
+| Structure depreciation | \$5,000 |
+| Opportunity cost of invested capital | \$12,000 |
+| **Total** | **\$20,000** |
+
+The residual is:
+
+$$
+30,000-20,000=\$10,000
+$$
+
+However, this residual is not automatically pure economic rent.
+
+It may need to compensate for the land's opportunity cost or other excluded costs.
+
+It may also reflect scarcity rents, unexpected returns, or market power.
+
+To measure economic rent correctly, one must specify the factor, its relevant alternatives, and all relevant opportunity costs.
+
+---
+
+## 7. Land vs. Structures in Urban Economics
+
+Urban economics often distinguishes between two components of real estate:
+
+1. Land.
+2. Reproducible structures.
+
+A simplified property value decomposition is:
+
+$$
+\boxed{P_H=P_S+P_L}
+$$
+
+where:
+
+- $P_H$: Total property value.
+- $P_S$: Value of the physical structure.
+- $P_L$: Value of the land.
+
+This is an accounting-style decomposition; the values should be measured consistently.
+
+### Structures: Reproducible Capital
+
+Housing structures can be constructed using labor, materials, and capital.
+
+In a long-run competitive equilibrium with free entry, homogeneous construction technology, and no binding supply restrictions, the price of new structures is disciplined by replacement costs.
+
+Abstractly:
+
+$$
+P_S\approx C_S
+$$
+
+where $C_S$ represents the relevant cost of producing the structure.
+
+Under these assumptions, competition eliminates pure economic profits from freely reproducible construction activity.
+
+### Land: Fixed Supply
+
+Land at a particular location is not reproducible.
+
+Its value depends on demand for that location, including:
+
+- Access to employment.
+- Transportation infrastructure.
+- Local amenities.
+- School quality.
+- Neighborhood characteristics.
+- Development regulations.
+- Expected future demand.
+
+Therefore, land values can be substantially higher in attractive or productive locations, even when the physical cost of constructing an otherwise identical building is the same.
+
+### Example: A New Subway Station
+
+Suppose a new subway station improves accessibility in a neighborhood.
+
+This increases households' willingness to pay for housing near the station.
+
+If land supply is fixed, higher demand can increase the residual value of land.
+
+Importantly, higher land values do not necessarily imply that construction costs have increased.
+
+Instead, the accessibility improvement may be capitalized into the value of land.
+
+---
+
+## 8. Land Rent, Housing Rent, and Capitalization
+
+To analyze housing markets, it is useful to distinguish between annual rental payments and asset prices.
+
+### Land Rent as a Flow
+
+Let $r_{L,t}$ denote the annual net return attributable to a parcel of land at time $t$.
+
+The land's asset value is the present discounted value of its expected future net returns:
+
+$$
+\boxed{
+P_{L,0}
+=
+\sum_{t=1}^{\infty}
+\frac{\mathbb E_0[r_{L,t}]}{(1+i)^t}
+}
+$$
+
+where $i$ is the discount rate, assumed constant for simplicity.
+
+This expression abstracts from uncertainty adjustments, taxes, and other complications.
+
+If annual net land rent is constant forever,
+
+$$
+r_{L,t}=r_L
+$$
+
+then:
+
+$$
+\boxed{P_L=\frac{r_L}{i}}
+$$
+
+Thus, higher expected land rents translate into higher land prices.
+
+### Example
+
+Suppose annual net land rent is \$10,000 and the discount rate is 5%.
+
+Then:
+
+$$
+P_L=\frac{10,000}{0.05}=\$200,000
+$$
+
+If an amenity improvement increases annual net land rent to \$15,000, the land value becomes:
+
+$$
+P_L'=\frac{15,000}{0.05}=\$300,000
+$$
+
+The increase in land value is:
+
+$$
+\Delta P_L=\$100,000
+$$
+
+This illustrates **capitalization**: expected future changes in land rents become reflected in current land prices.
+
+Note that buying land for \$300,000 entails an opportunity cost of capital. Paying a high purchase price does not eliminate the underlying scarcity rent generated by the land; instead, the expected future returns are capitalized into the acquisition price.
+
+---
+
+## 9. A Subtle Point: Fixed Supply and Economic Rent
+
+A particularly important theoretical distinction is:
+
+$$
+\boxed{
+\text{Perfectly Inelastic Supply}
+\not\Rightarrow
+\text{Zero Opportunity Cost}
+}
+$$
+
+### Why?
+
+Supply elasticity describes how the quantity supplied responds to changes in price.
+
+Opportunity cost describes the value of the best alternative use.
+
+These are conceptually different objects.
+
+Consider a fixed supply of one unit of land with a reservation value of \$100.
+
+Suppose market demand generates a payment of \$150.
+
+Then:
+
+$$
+ER=150-100=50
+$$
+
+The factor supply may be perfectly inelastic over the relevant price range, but the opportunity cost is still positive.
+
+More precisely, a factor with a positive reservation payment can have a vertical supply curve above that reservation threshold, while no supply is offered below it.
+
+### Implication for Demand Shocks
+
+Suppose demand for a fixed amount of land increases.
+
+If the quantity of land cannot change, the equilibrium rental price can rise.
+
+This higher payment accrues to the owner of the scarce factor, holding relevant costs and alternatives fixed.
+
+But whether the entire payment constitutes economic rent depends on the factor's reservation payment.
+
+Therefore, we should distinguish between:
+
+1. The increase in payments caused by a demand shock.
+2. The total level of economic rent.
+3. The factor's opportunity cost.
+
+These quantities need not be identical.
+
+---
+
+## 10. Summary Table
+
+| Concept | Definition | Opportunity cost | Main implication |
+|---|---|---|---|
+| Economic rent | Payment above reservation payment | Subtracted by definition | Can arise under competition |
+| Aggregate physical land | Fixed natural endowment | Can be modeled as zero under restrictive assumptions | Classic source of scarcity rents |
+| Land in a particular use | Land allocated to residential, commercial, or other uses | Usually positive when alternatives exist | Relevant for land-use decisions |
+| Housing rental payment | Price paid for housing services | Generally positive | Not equivalent to economic rent |
+| Housing structures | Reproducible physical capital | Positive construction and capital costs | Long-run returns disciplined by competition |
+| Land value | Present value of expected future net land returns | Acquisition has a capital opportunity cost | Amenities and accessibility are capitalized into prices |
+
+---
+
+## 11. Main Takeaways
+
+**1. Economic rent is defined relative to opportunity cost.**
+
+$$
+ER=\text{Payment}-\text{Opportunity Cost}
+$$
+
+**2. Land is the classic example of economic rent because its aggregate physical supply is fixed.** Under the classical zero-reservation-cost assumptions, all payments for land services are economic rent.
+
+**3. Fixed supply does not necessarily imply zero opportunity cost.** A particular parcel of land may have valuable alternative uses.
+
+**4. Housing rent and economic rent are different concepts.** Housing rent is the contractual payment for housing services, while economic rent is the payment exceeding the relevant opportunity cost.
+
+**5. Housing structures have positive production and opportunity costs.** They require labor, materials, capital, and maintenance.
+
+**6. Land and structures respond differently to changes in demand.** In competitive, unrestricted construction markets, the value of reproducible structures is tied to construction costs, while location scarcity can generate substantial land rents.
+
+**7. Land prices capitalize expected future net land rents.** Improvements in accessibility, amenities, or productivity can raise land values without changing the physical quantity of land.
+
+### Final Conceptual Distinction
+
+The most important lesson is to distinguish three margins:
+
+$$
+\boxed{
+\begin{aligned}
+&\text{Physical scarcity}\\
+&\text{Opportunity cost}\\
+&\text{Economic rent}
+\end{aligned}
+}
+$$
+
+Physical scarcity describes constraints on the availability of a factor.
+
+Opportunity cost describes the value of the best forgone alternative.
+
+Economic rent measures the payment received in excess of the relevant opportunity cost.
+
+These three ideas are closely related, but they are not interchangeable.

@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Hyoungchul Kim">
+<meta name="dcterms.date" content="2026-12-30">
+<meta name="description" content="What economic rent means, why land is the classic example, and how it differs from the rent paid for housing.">
+
+<title>Economic Rent, Land Rent, and Housing Rent – Hyoungchul Kim</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../favicon.ico" rel="icon">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-52fb789dc8fea3b14085ac186cf47895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-59946101f1aeab61fe8a4838b87a5ba1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-52fb789dc8fea3b14085ac186cf47895.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="Economic Rent, Land Rent, and Housing Rent – Hyoungchul Kim">
+<meta property="og:description" content="What economic rent means, why land is the classic example, and how it differs from the rent paid for housing.">
+<meta property="og:image" content="https://www.hchulkim.com/social-card.jpg">
+<meta property="og:site_name" content="Hyoungchul Kim">
+<meta property="og:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
+<meta name="twitter:title" content="Economic Rent, Land Rent, and Housing Rent – Hyoungchul Kim">
+<meta name="twitter:description" content="What economic rent means, why land is the classic example, and how it differs from the rent paid for housing.">
+<meta name="twitter:image" content="https://www.hchulkim.com/social-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Hyoungchul Kim, Ph.D. student in Applied Economics at The Wharton School">
+</head>
+
+<body class="nav-fixed no-subtitle quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Hyoungchul Kim</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../vita/cv-kim.pdf"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../research/index.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../teaching/index.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../resources/index.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posts/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../misc/index.html"> 
+<span class="menu-text">Misc.</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/hchulkim"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/hckim_econ"> <i class="bi bi-twitter" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Economic Rent, Land Rent, and Housing Rent</h1>
+                  <div>
+        <div class="description">
+          What economic rent means, why land is the classic example, and how it differs from the rent paid for housing.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">study</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Hyoungchul Kim </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 30, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#formal-definition-of-economic-rent" id="toc-formal-definition-of-economic-rent" class="nav-link active" data-scroll-target="#formal-definition-of-economic-rent">1. Formal Definition of Economic Rent</a>
+  <ul class="collapse">
+  <li><a href="#example-labor" id="toc-example-labor" class="nav-link" data-scroll-target="#example-labor">Example: Labor</a></li>
+  </ul></li>
+  <li><a href="#economic-rent-in-a-competitive-factor-market" id="toc-economic-rent-in-a-competitive-factor-market" class="nav-link" data-scroll-target="#economic-rent-in-a-competitive-factor-market">2. Economic Rent in a Competitive Factor Market</a>
+  <ul class="collapse">
+  <li><a href="#connection-to-producer-surplus" id="toc-connection-to-producer-surplus" class="nav-link" data-scroll-target="#connection-to-producer-surplus">Connection to Producer Surplus</a></li>
+  <li><a href="#special-case-a-perfectly-inelastic-supply" id="toc-special-case-a-perfectly-inelastic-supply" class="nav-link" data-scroll-target="#special-case-a-perfectly-inelastic-supply">Special Case A: Perfectly Inelastic Supply</a></li>
+  <li><a href="#special-case-b-perfectly-elastic-supply" id="toc-special-case-b-perfectly-elastic-supply" class="nav-link" data-scroll-target="#special-case-b-perfectly-elastic-supply">Special Case B: Perfectly Elastic Supply</a></li>
+  </ul></li>
+  <li><a href="#why-is-land-traditionally-associated-with-economic-rent" id="toc-why-is-land-traditionally-associated-with-economic-rent" class="nav-link" data-scroll-target="#why-is-land-traditionally-associated-with-economic-rent">3. Why Is Land Traditionally Associated with Economic Rent?</a>
+  <ul class="collapse">
+  <li><a href="#the-classical-ricardian-model" id="toc-the-classical-ricardian-model" class="nav-link" data-scroll-target="#the-classical-ricardian-model">The Classical Ricardian Model</a></li>
+  <li><a href="#economic-intuition" id="toc-economic-intuition" class="nav-link" data-scroll-target="#economic-intuition">Economic Intuition</a></li>
+  <li><a href="#important-qualification" id="toc-important-qualification" class="nav-link" data-scroll-target="#important-qualification">Important Qualification</a></li>
+  </ul></li>
+  <li><a href="#is-the-opportunity-cost-of-land-actually-zero" id="toc-is-the-opportunity-cost-of-land-actually-zero" class="nav-link" data-scroll-target="#is-the-opportunity-cost-of-land-actually-zero">4. Is the Opportunity Cost of Land Actually Zero?</a>
+  <ul class="collapse">
+  <li><a href="#case-a-aggregate-land-supply" id="toc-case-a-aggregate-land-supply" class="nav-link" data-scroll-target="#case-a-aggregate-land-supply">Case A: Aggregate Land Supply</a></li>
+  <li><a href="#case-b-a-particular-parcel-of-land" id="toc-case-b-a-particular-parcel-of-land" class="nav-link" data-scroll-target="#case-b-a-particular-parcel-of-land">Case B: A Particular Parcel of Land</a></li>
+  <li><a href="#key-distinction" id="toc-key-distinction" class="nav-link" data-scroll-target="#key-distinction">Key Distinction</a></li>
+  </ul></li>
+  <li><a href="#why-do-we-call-payments-for-housing-rent" id="toc-why-do-we-call-payments-for-housing-rent" class="nav-link" data-scroll-target="#why-do-we-call-payments-for-housing-rent">5. Why Do We Call Payments for Housing “Rent”?</a>
+  <ul class="collapse">
+  <li><a href="#a.-contractual-rent-housing-rent" id="toc-a.-contractual-rent-housing-rent" class="nav-link" data-scroll-target="#a.-contractual-rent-housing-rent">A. Contractual Rent (Housing Rent)</a></li>
+  <li><a href="#b.-economic-rent" id="toc-b.-economic-rent" class="nav-link" data-scroll-target="#b.-economic-rent">B. Economic Rent</a></li>
+  <li><a href="#why-the-terminology-overlaps" id="toc-why-the-terminology-overlaps" class="nav-link" data-scroll-target="#why-the-terminology-overlaps">Why the Terminology Overlaps</a></li>
+  </ul></li>
+  <li><a href="#is-the-opportunity-cost-of-housing-zero" id="toc-is-the-opportunity-cost-of-housing-zero" class="nav-link" data-scroll-target="#is-the-opportunity-cost-of-housing-zero">6. Is the Opportunity Cost of Housing Zero?</a>
+  <ul class="collapse">
+  <li><a href="#numerical-example" id="toc-numerical-example" class="nav-link" data-scroll-target="#numerical-example">Numerical Example</a></li>
+  </ul></li>
+  <li><a href="#land-vs.-structures-in-urban-economics" id="toc-land-vs.-structures-in-urban-economics" class="nav-link" data-scroll-target="#land-vs.-structures-in-urban-economics">7. Land vs.&nbsp;Structures in Urban Economics</a>
+  <ul class="collapse">
+  <li><a href="#structures-reproducible-capital" id="toc-structures-reproducible-capital" class="nav-link" data-scroll-target="#structures-reproducible-capital">Structures: Reproducible Capital</a></li>
+  <li><a href="#land-fixed-supply" id="toc-land-fixed-supply" class="nav-link" data-scroll-target="#land-fixed-supply">Land: Fixed Supply</a></li>
+  <li><a href="#example-a-new-subway-station" id="toc-example-a-new-subway-station" class="nav-link" data-scroll-target="#example-a-new-subway-station">Example: A New Subway Station</a></li>
+  </ul></li>
+  <li><a href="#land-rent-housing-rent-and-capitalization" id="toc-land-rent-housing-rent-and-capitalization" class="nav-link" data-scroll-target="#land-rent-housing-rent-and-capitalization">8. Land Rent, Housing Rent, and Capitalization</a>
+  <ul class="collapse">
+  <li><a href="#land-rent-as-a-flow" id="toc-land-rent-as-a-flow" class="nav-link" data-scroll-target="#land-rent-as-a-flow">Land Rent as a Flow</a></li>
+  <li><a href="#example" id="toc-example" class="nav-link" data-scroll-target="#example">Example</a></li>
+  </ul></li>
+  <li><a href="#a-subtle-point-fixed-supply-and-economic-rent" id="toc-a-subtle-point-fixed-supply-and-economic-rent" class="nav-link" data-scroll-target="#a-subtle-point-fixed-supply-and-economic-rent">9. A Subtle Point: Fixed Supply and Economic Rent</a>
+  <ul class="collapse">
+  <li><a href="#why" id="toc-why" class="nav-link" data-scroll-target="#why">Why?</a></li>
+  <li><a href="#implication-for-demand-shocks" id="toc-implication-for-demand-shocks" class="nav-link" data-scroll-target="#implication-for-demand-shocks">Implication for Demand Shocks</a></li>
+  </ul></li>
+  <li><a href="#summary-table" id="toc-summary-table" class="nav-link" data-scroll-target="#summary-table">10. Summary Table</a></li>
+  <li><a href="#main-takeaways" id="toc-main-takeaways" class="nav-link" data-scroll-target="#main-takeaways">11. Main Takeaways</a>
+  <ul class="collapse">
+  <li><a href="#final-conceptual-distinction" id="toc-final-conceptual-distinction" class="nav-link" data-scroll-target="#final-conceptual-distinction">Final Conceptual Distinction</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content">
+
+
+
+
+
+
+<section id="formal-definition-of-economic-rent" class="level2">
+<h2 class="anchored" data-anchor-id="formal-definition-of-economic-rent">1. Formal Definition of Economic Rent</h2>
+<p><strong>Economic rent</strong> is the payment received by a factor of production in excess of the minimum payment necessary to keep that factor in its current use.</p>
+<p>Formally,</p>
+<p><span class="math display">\[
+\boxed{ER_i=w_i-w_i^R}
+\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(ER_i\)</span>: Economic rent earned by factor <span class="math inline">\(i\)</span>.</li>
+<li><span class="math inline">\(w_i\)</span>: Actual payment received by factor <span class="math inline">\(i\)</span>.</li>
+<li><span class="math inline">\(w_i^R\)</span>: Reservation payment, or the minimum compensation necessary to keep factor <span class="math inline">\(i\)</span> in its current use.</li>
+</ul>
+<p>Equivalently,</p>
+<p><span class="math display">\[
+\boxed{
+\text{Economic Rent}
+=
+\text{Actual Payment}
+-
+\text{Opportunity Cost}
+}
+\]</span></p>
+<p>The <strong>opportunity cost</strong> is the value of the factor’s best alternative use, measured on a comparable basis.</p>
+<section id="example-labor" class="level3">
+<h3 class="anchored" data-anchor-id="example-labor">Example: Labor</h3>
+<p>Suppose a worker earns $100,000 annually but would be willing to work in the current job for $70,000.</p>
+<p>Then:</p>
+<p><span class="math display">\[
+ER=100,000-70,000=\$30,000
+\]</span></p>
+<p>The worker receives $30,000 in economic rent.</p>
+<p>Importantly, economic rent does not necessarily imply monopoly power or market imperfections. Economic rent can exist in perfectly competitive markets.</p>
+<hr>
+</section>
+</section>
+<section id="economic-rent-in-a-competitive-factor-market" class="level2">
+<h2 class="anchored" data-anchor-id="economic-rent-in-a-competitive-factor-market">2. Economic Rent in a Competitive Factor Market</h2>
+<p>Consider a competitive factor market with:</p>
+<ul>
+<li><span class="math inline">\(w^*\)</span>: Equilibrium factor price.</li>
+<li><span class="math inline">\(q^*\)</span>: Equilibrium quantity.</li>
+<li><span class="math inline">\(w^S(q)\)</span>: Inverse supply function, representing the marginal opportunity cost of supplying the factor.</li>
+</ul>
+<p>Aggregate economic rent is:</p>
+<p><span class="math display">\[
+\boxed{
+ER=\int_0^{q^*}[w^*-w^S(q)]\,dq
+}
+\]</span></p>
+<p>This is the area between the equilibrium factor price and the inverse supply curve.</p>
+<section id="connection-to-producer-surplus" class="level3">
+<h3 class="anchored" data-anchor-id="connection-to-producer-surplus">Connection to Producer Surplus</h3>
+<p>Under the standard competitive-market interpretation, where the supply curve reflects marginal opportunity costs,</p>
+<p><span class="math display">\[
+\boxed{ER=PS}
+\]</span></p>
+<p>Economic rent coincides with producer surplus when all relevant opportunity costs are captured by the supply curve.</p>
+<p>However, producer surplus and economic profit are not generally identical. Producer surplus may still need to cover fixed or other costs excluded from the supply curve.</p>
+</section>
+<section id="special-case-a-perfectly-inelastic-supply" class="level3">
+<h3 class="anchored" data-anchor-id="special-case-a-perfectly-inelastic-supply">Special Case A: Perfectly Inelastic Supply</h3>
+<p>Suppose the supply of a factor is fixed:</p>
+<p><span class="math display">\[
+Q^S(w)=\bar Q
+\]</span></p>
+<p>If the factor has no opportunity cost of being supplied to the market, its reservation payment is zero.</p>
+<p>Then:</p>
+<p><span class="math display">\[
+\boxed{ER=w^*\bar Q}
+\]</span></p>
+<p>All payments to the factor constitute economic rent.</p>
+<p><strong>Important:</strong> Perfectly inelastic supply alone does not imply that opportunity cost is zero.</p>
+<p>For example, a fixed quantity of resources could have a positive reservation value associated with alternative uses.</p>
+</section>
+<section id="special-case-b-perfectly-elastic-supply" class="level3">
+<h3 class="anchored" data-anchor-id="special-case-b-perfectly-elastic-supply">Special Case B: Perfectly Elastic Supply</h3>
+<p>Suppose the factor can be supplied in unlimited quantities at a constant reservation price <span class="math inline">\(\bar w\)</span>.</p>
+<p>In competitive equilibrium,</p>
+<p><span class="math display">\[
+w^*=\bar w
+\]</span></p>
+<p>Therefore,</p>
+<p><span class="math display">\[
+\boxed{ER=0}
+\]</span></p>
+<p>Every supplier receives exactly the payment necessary to induce supply.</p>
+<hr>
+</section>
+</section>
+<section id="why-is-land-traditionally-associated-with-economic-rent" class="level2">
+<h2 class="anchored" data-anchor-id="why-is-land-traditionally-associated-with-economic-rent">3. Why Is Land Traditionally Associated with Economic Rent?</h2>
+<p>Land is the canonical example of a factor that generates economic rent because its <strong>aggregate physical supply is essentially fixed</strong>.</p>
+<p>Historically, this idea is associated with classical economists, particularly David Ricardo.</p>
+<section id="the-classical-ricardian-model" class="level3">
+<h3 class="anchored" data-anchor-id="the-classical-ricardian-model">The Classical Ricardian Model</h3>
+<p>Suppose the aggregate quantity of land is fixed at <span class="math inline">\(\bar L\)</span>:</p>
+<p><span class="math display">\[
+L^S(r)=\bar L
+\]</span></p>
+<p>where <span class="math inline">\(r\)</span> denotes the payment per unit of land services.</p>
+<p>If land has no alternative use outside the modeled market and no cost of being made available, its reservation payment can be normalized to zero:</p>
+<p><span class="math display">\[
+r^R=0
+\]</span></p>
+<p>Consequently,</p>
+<p><span class="math display">\[
+\boxed{ER=r\bar L}
+\]</span></p>
+<p>All payments for land services are economic rent under these assumptions.</p>
+</section>
+<section id="economic-intuition" class="level3">
+<h3 class="anchored" data-anchor-id="economic-intuition">Economic Intuition</h3>
+<p>Unlike buildings, machinery, or other reproducible capital goods, the physical supply of land cannot be expanded through ordinary production.</p>
+<p>Therefore:</p>
+<ol type="1">
+<li>Increased demand for land cannot increase its aggregate physical quantity.</li>
+<li>Instead, increased demand raises the equilibrium price of land services.</li>
+<li>Under the zero-reservation-cost assumption, the resulting payments represent economic rent.</li>
+</ol>
+<p>This is why land is frequently used to illustrate economic rent.</p>
+</section>
+<section id="important-qualification" class="level3">
+<h3 class="anchored" data-anchor-id="important-qualification">Important Qualification</h3>
+<p>The following two statements are not equivalent:</p>
+<ul>
+<li><strong>Land has a perfectly inelastic aggregate supply.</strong></li>
+<li><strong>Land has zero opportunity cost.</strong></li>
+</ul>
+<p>The first is a statement about supply elasticity.</p>
+<p>The second is a statement about reservation values and alternative uses.</p>
+<p>Perfectly inelastic supply does not, by itself, imply zero opportunity cost.</p>
+<hr>
+</section>
+</section>
+<section id="is-the-opportunity-cost-of-land-actually-zero" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-opportunity-cost-of-land-actually-zero">4. Is the Opportunity Cost of Land Actually Zero?</h2>
+<p>The answer depends on the economic margin being considered.</p>
+<section id="case-a-aggregate-land-supply" class="level3">
+<h3 class="anchored" data-anchor-id="case-a-aggregate-land-supply">Case A: Aggregate Land Supply</h3>
+<p>Suppose we consider the aggregate endowment of land in an economy.</p>
+<p>The total quantity of physical land is fixed:</p>
+<p><span class="math display">\[
+L=\bar L
+\]</span></p>
+<p>In a simplified model where all land is always supplied, there are no alternative uses outside the modeled market, and supplying land entails no additional cost, the marginal reservation payment can be modeled as zero.</p>
+<p>Thus:</p>
+<p><span class="math display">\[
+ER=r\bar L
+\]</span></p>
+<p>This is the setting in which economists sometimes say that the opportunity cost of land is zero.</p>
+<p>However, the zero-opportunity-cost conclusion follows from the assumptions about alternative uses and reservation costs, not merely from fixed physical supply.</p>
+</section>
+<section id="case-b-a-particular-parcel-of-land" class="level3">
+<h3 class="anchored" data-anchor-id="case-b-a-particular-parcel-of-land">Case B: A Particular Parcel of Land</h3>
+<p>Now consider a parcel of land that can be allocated to different uses.</p>
+<p>Suppose the parcel generates:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Alternative use</th>
+<th style="text-align: right;">Annual net payment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Residential development</td>
+<td style="text-align: right;">$30,000</td>
+</tr>
+<tr class="even">
+<td>Commercial development</td>
+<td style="text-align: right;">$50,000</td>
+</tr>
+</tbody>
+</table>
+<p>If the parcel is allocated to commercial use, its best alternative use generates $30,000.</p>
+<p>Therefore, its opportunity cost is:</p>
+<p><span class="math display">\[
+OC=\$30,000
+\]</span></p>
+<p>The incremental economic rent from its commercial allocation, relative to the residential alternative, is:</p>
+<p><span class="math display">\[
+\boxed{
+ER=50,000-30,000=\$20,000
+}
+\]</span></p>
+<p>This assumes the payments are measured net of other relevant costs.</p>
+<p><strong>Interpretation:</strong> The landowner receives $20,000 more than the minimum payment needed to retain the parcel in commercial use, given the stated alternative.</p>
+<p>However, the $30,000 reservation payment may itself contain economic rent relative to a more fundamental outside option, such as removing the land from productive use. Economic rent is therefore sensitive to the counterfactual and economic margin being considered.</p>
+</section>
+<section id="key-distinction" class="level3">
+<h3 class="anchored" data-anchor-id="key-distinction">Key Distinction</h3>
+<p>Even though aggregate land supply is fixed, individual parcels can be reallocated among uses such as:</p>
+<ul>
+<li>Residential housing.</li>
+<li>Commercial development.</li>
+<li>Agriculture.</li>
+<li>Industrial production.</li>
+<li>Conservation.</li>
+</ul>
+<p>Consequently, the opportunity cost of devoting land to a particular use is often strictly positive.</p>
+<p><span class="math display">\[
+\boxed{
+\text{Fixed Aggregate Land Supply}
+\not\Rightarrow
+\text{Zero Opportunity Cost in Every Use}
+}
+\]</span></p>
+<hr>
+</section>
+</section>
+<section id="why-do-we-call-payments-for-housing-rent" class="level2">
+<h2 class="anchored" data-anchor-id="why-do-we-call-payments-for-housing-rent">5. Why Do We Call Payments for Housing “Rent”?</h2>
+<p>The word <em>rent</em> has two related but distinct meanings.</p>
+<section id="a.-contractual-rent-housing-rent" class="level3">
+<h3 class="anchored" data-anchor-id="a.-contractual-rent-housing-rent">A. Contractual Rent (Housing Rent)</h3>
+<p>In everyday language and housing markets, rent is the payment made for the temporary right to use an asset.</p>
+<p>For example, a tenant pays a landlord $2,000 per month to occupy an apartment.</p>
+<p>This payment is called <strong>housing rent</strong> or a <strong>rental payment</strong>.</p>
+<p>It is the market price of housing services.</p>
+<p>It does not necessarily measure economic rent.</p>
+</section>
+<section id="b.-economic-rent" class="level3">
+<h3 class="anchored" data-anchor-id="b.-economic-rent">B. Economic Rent</h3>
+<p>In economic theory, rent refers to payments above a factor’s opportunity cost.</p>
+<p><span class="math display">\[
+ER=\text{Actual Payment}-\text{Reservation Payment}
+\]</span></p>
+<p>Therefore:</p>
+<p><span class="math display">\[
+\boxed{
+\text{Housing Rental Payment}
+\neq
+\text{Economic Rent}
+}
+\]</span></p>
+<p>A landlord collecting $2,000 per month does not necessarily receive $2,000 in economic rent.</p>
+<p>Part of the payment compensates the landlord for supplying housing services, including the use of capital and land.</p>
+</section>
+<section id="why-the-terminology-overlaps" class="level3">
+<h3 class="anchored" data-anchor-id="why-the-terminology-overlaps">Why the Terminology Overlaps</h3>
+<p>Historically, payments for the use of land were called rent.</p>
+<p>Since land was a central example of a factor earning payments above its reservation cost, the term became closely associated with the theoretical concept of economic rent.</p>
+<p>However, the modern concept of economic rent applies to any factor of production, not only land.</p>
+<hr>
+</section>
+</section>
+<section id="is-the-opportunity-cost-of-housing-zero" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-opportunity-cost-of-housing-zero">6. Is the Opportunity Cost of Housing Zero?</h2>
+<p><strong>No.&nbsp;Housing generally has a strictly positive opportunity cost.</strong></p>
+<p>Unlike raw land, housing structures are produced using scarce resources.</p>
+<p>Building and supplying housing requires:</p>
+<ul>
+<li>Construction labor.</li>
+<li>Building materials.</li>
+<li>Capital and financing.</li>
+<li>Maintenance and repairs.</li>
+<li>Depreciation of structures.</li>
+<li>Land.</li>
+<li>Management and other operating inputs.</li>
+</ul>
+<p>These resources have alternative productive uses.</p>
+<p>Thus, housing services cannot generally be supplied at zero opportunity cost.</p>
+<section id="numerical-example" class="level3">
+<h3 class="anchored" data-anchor-id="numerical-example">Numerical Example</h3>
+<p>Suppose a landlord receives $30,000 in annual housing rental revenue.</p>
+<p>Annual economic costs are:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Component</th>
+<th style="text-align: right;">Annual cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Maintenance</td>
+<td style="text-align: right;">$3,000</td>
+</tr>
+<tr class="even">
+<td>Structure depreciation</td>
+<td style="text-align: right;">$5,000</td>
+</tr>
+<tr class="odd">
+<td>Opportunity cost of invested capital</td>
+<td style="text-align: right;">$12,000</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>$20,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The residual is:</p>
+<p><span class="math display">\[
+30,000-20,000=\$10,000
+\]</span></p>
+<p>However, this residual is not automatically pure economic rent.</p>
+<p>It may need to compensate for the land’s opportunity cost or other excluded costs.</p>
+<p>It may also reflect scarcity rents, unexpected returns, or market power.</p>
+<p>To measure economic rent correctly, one must specify the factor, its relevant alternatives, and all relevant opportunity costs.</p>
+<hr>
+</section>
+</section>
+<section id="land-vs.-structures-in-urban-economics" class="level2">
+<h2 class="anchored" data-anchor-id="land-vs.-structures-in-urban-economics">7. Land vs.&nbsp;Structures in Urban Economics</h2>
+<p>Urban economics often distinguishes between two components of real estate:</p>
+<ol type="1">
+<li>Land.</li>
+<li>Reproducible structures.</li>
+</ol>
+<p>A simplified property value decomposition is:</p>
+<p><span class="math display">\[
+\boxed{P_H=P_S+P_L}
+\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(P_H\)</span>: Total property value.</li>
+<li><span class="math inline">\(P_S\)</span>: Value of the physical structure.</li>
+<li><span class="math inline">\(P_L\)</span>: Value of the land.</li>
+</ul>
+<p>This is an accounting-style decomposition; the values should be measured consistently.</p>
+<section id="structures-reproducible-capital" class="level3">
+<h3 class="anchored" data-anchor-id="structures-reproducible-capital">Structures: Reproducible Capital</h3>
+<p>Housing structures can be constructed using labor, materials, and capital.</p>
+<p>In a long-run competitive equilibrium with free entry, homogeneous construction technology, and no binding supply restrictions, the price of new structures is disciplined by replacement costs.</p>
+<p>Abstractly:</p>
+<p><span class="math display">\[
+P_S\approx C_S
+\]</span></p>
+<p>where <span class="math inline">\(C_S\)</span> represents the relevant cost of producing the structure.</p>
+<p>Under these assumptions, competition eliminates pure economic profits from freely reproducible construction activity.</p>
+</section>
+<section id="land-fixed-supply" class="level3">
+<h3 class="anchored" data-anchor-id="land-fixed-supply">Land: Fixed Supply</h3>
+<p>Land at a particular location is not reproducible.</p>
+<p>Its value depends on demand for that location, including:</p>
+<ul>
+<li>Access to employment.</li>
+<li>Transportation infrastructure.</li>
+<li>Local amenities.</li>
+<li>School quality.</li>
+<li>Neighborhood characteristics.</li>
+<li>Development regulations.</li>
+<li>Expected future demand.</li>
+</ul>
+<p>Therefore, land values can be substantially higher in attractive or productive locations, even when the physical cost of constructing an otherwise identical building is the same.</p>
+</section>
+<section id="example-a-new-subway-station" class="level3">
+<h3 class="anchored" data-anchor-id="example-a-new-subway-station">Example: A New Subway Station</h3>
+<p>Suppose a new subway station improves accessibility in a neighborhood.</p>
+<p>This increases households’ willingness to pay for housing near the station.</p>
+<p>If land supply is fixed, higher demand can increase the residual value of land.</p>
+<p>Importantly, higher land values do not necessarily imply that construction costs have increased.</p>
+<p>Instead, the accessibility improvement may be capitalized into the value of land.</p>
+<hr>
+</section>
+</section>
+<section id="land-rent-housing-rent-and-capitalization" class="level2">
+<h2 class="anchored" data-anchor-id="land-rent-housing-rent-and-capitalization">8. Land Rent, Housing Rent, and Capitalization</h2>
+<p>To analyze housing markets, it is useful to distinguish between annual rental payments and asset prices.</p>
+<section id="land-rent-as-a-flow" class="level3">
+<h3 class="anchored" data-anchor-id="land-rent-as-a-flow">Land Rent as a Flow</h3>
+<p>Let <span class="math inline">\(r_{L,t}\)</span> denote the annual net return attributable to a parcel of land at time <span class="math inline">\(t\)</span>.</p>
+<p>The land’s asset value is the present discounted value of its expected future net returns:</p>
+<p><span class="math display">\[
+\boxed{
+P_{L,0}
+=
+\sum_{t=1}^{\infty}
+\frac{\mathbb E_0[r_{L,t}]}{(1+i)^t}
+}
+\]</span></p>
+<p>where <span class="math inline">\(i\)</span> is the discount rate, assumed constant for simplicity.</p>
+<p>This expression abstracts from uncertainty adjustments, taxes, and other complications.</p>
+<p>If annual net land rent is constant forever,</p>
+<p><span class="math display">\[
+r_{L,t}=r_L
+\]</span></p>
+<p>then:</p>
+<p><span class="math display">\[
+\boxed{P_L=\frac{r_L}{i}}
+\]</span></p>
+<p>Thus, higher expected land rents translate into higher land prices.</p>
+</section>
+<section id="example" class="level3">
+<h3 class="anchored" data-anchor-id="example">Example</h3>
+<p>Suppose annual net land rent is $10,000 and the discount rate is 5%.</p>
+<p>Then:</p>
+<p><span class="math display">\[
+P_L=\frac{10,000}{0.05}=\$200,000
+\]</span></p>
+<p>If an amenity improvement increases annual net land rent to $15,000, the land value becomes:</p>
+<p><span class="math display">\[
+P_L'=\frac{15,000}{0.05}=\$300,000
+\]</span></p>
+<p>The increase in land value is:</p>
+<p><span class="math display">\[
+\Delta P_L=\$100,000
+\]</span></p>
+<p>This illustrates <strong>capitalization</strong>: expected future changes in land rents become reflected in current land prices.</p>
+<p>Note that buying land for $300,000 entails an opportunity cost of capital. Paying a high purchase price does not eliminate the underlying scarcity rent generated by the land; instead, the expected future returns are capitalized into the acquisition price.</p>
+<hr>
+</section>
+</section>
+<section id="a-subtle-point-fixed-supply-and-economic-rent" class="level2">
+<h2 class="anchored" data-anchor-id="a-subtle-point-fixed-supply-and-economic-rent">9. A Subtle Point: Fixed Supply and Economic Rent</h2>
+<p>A particularly important theoretical distinction is:</p>
+<p><span class="math display">\[
+\boxed{
+\text{Perfectly Inelastic Supply}
+\not\Rightarrow
+\text{Zero Opportunity Cost}
+}
+\]</span></p>
+<section id="why" class="level3">
+<h3 class="anchored" data-anchor-id="why">Why?</h3>
+<p>Supply elasticity describes how the quantity supplied responds to changes in price.</p>
+<p>Opportunity cost describes the value of the best alternative use.</p>
+<p>These are conceptually different objects.</p>
+<p>Consider a fixed supply of one unit of land with a reservation value of $100.</p>
+<p>Suppose market demand generates a payment of $150.</p>
+<p>Then:</p>
+<p><span class="math display">\[
+ER=150-100=50
+\]</span></p>
+<p>The factor supply may be perfectly inelastic over the relevant price range, but the opportunity cost is still positive.</p>
+<p>More precisely, a factor with a positive reservation payment can have a vertical supply curve above that reservation threshold, while no supply is offered below it.</p>
+</section>
+<section id="implication-for-demand-shocks" class="level3">
+<h3 class="anchored" data-anchor-id="implication-for-demand-shocks">Implication for Demand Shocks</h3>
+<p>Suppose demand for a fixed amount of land increases.</p>
+<p>If the quantity of land cannot change, the equilibrium rental price can rise.</p>
+<p>This higher payment accrues to the owner of the scarce factor, holding relevant costs and alternatives fixed.</p>
+<p>But whether the entire payment constitutes economic rent depends on the factor’s reservation payment.</p>
+<p>Therefore, we should distinguish between:</p>
+<ol type="1">
+<li>The increase in payments caused by a demand shock.</li>
+<li>The total level of economic rent.</li>
+<li>The factor’s opportunity cost.</li>
+</ol>
+<p>These quantities need not be identical.</p>
+<hr>
+</section>
+</section>
+<section id="summary-table" class="level2">
+<h2 class="anchored" data-anchor-id="summary-table">10. Summary Table</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Concept</th>
+<th>Definition</th>
+<th>Opportunity cost</th>
+<th>Main implication</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Economic rent</td>
+<td>Payment above reservation payment</td>
+<td>Subtracted by definition</td>
+<td>Can arise under competition</td>
+</tr>
+<tr class="even">
+<td>Aggregate physical land</td>
+<td>Fixed natural endowment</td>
+<td>Can be modeled as zero under restrictive assumptions</td>
+<td>Classic source of scarcity rents</td>
+</tr>
+<tr class="odd">
+<td>Land in a particular use</td>
+<td>Land allocated to residential, commercial, or other uses</td>
+<td>Usually positive when alternatives exist</td>
+<td>Relevant for land-use decisions</td>
+</tr>
+<tr class="even">
+<td>Housing rental payment</td>
+<td>Price paid for housing services</td>
+<td>Generally positive</td>
+<td>Not equivalent to economic rent</td>
+</tr>
+<tr class="odd">
+<td>Housing structures</td>
+<td>Reproducible physical capital</td>
+<td>Positive construction and capital costs</td>
+<td>Long-run returns disciplined by competition</td>
+</tr>
+<tr class="even">
+<td>Land value</td>
+<td>Present value of expected future net land returns</td>
+<td>Acquisition has a capital opportunity cost</td>
+<td>Amenities and accessibility are capitalized into prices</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="main-takeaways" class="level2">
+<h2 class="anchored" data-anchor-id="main-takeaways">11. Main Takeaways</h2>
+<p><strong>1. Economic rent is defined relative to opportunity cost.</strong></p>
+<p><span class="math display">\[
+ER=\text{Payment}-\text{Opportunity Cost}
+\]</span></p>
+<p><strong>2. Land is the classic example of economic rent because its aggregate physical supply is fixed.</strong> Under the classical zero-reservation-cost assumptions, all payments for land services are economic rent.</p>
+<p><strong>3. Fixed supply does not necessarily imply zero opportunity cost.</strong> A particular parcel of land may have valuable alternative uses.</p>
+<p><strong>4. Housing rent and economic rent are different concepts.</strong> Housing rent is the contractual payment for housing services, while economic rent is the payment exceeding the relevant opportunity cost.</p>
+<p><strong>5. Housing structures have positive production and opportunity costs.</strong> They require labor, materials, capital, and maintenance.</p>
+<p><strong>6. Land and structures respond differently to changes in demand.</strong> In competitive, unrestricted construction markets, the value of reproducible structures is tied to construction costs, while location scarcity can generate substantial land rents.</p>
+<p><strong>7. Land prices capitalize expected future net land rents.</strong> Improvements in accessibility, amenities, or productivity can raise land values without changing the physical quantity of land.</p>
+<section id="final-conceptual-distinction" class="level3">
+<h3 class="anchored" data-anchor-id="final-conceptual-distinction">Final Conceptual Distinction</h3>
+<p>The most important lesson is to distinguish three margins:</p>
+<p><span class="math display">\[
+\boxed{
+\begin{aligned}
+&amp;\text{Physical scarcity}\\
+&amp;\text{Opportunity cost}\\
+&amp;\text{Economic rent}
+\end{aligned}
+}
+\]</span></p>
+<p>Physical scarcity describes constraints on the availability of a factor.</p>
+<p>Opportunity cost describes the value of the best forgone alternative.</p>
+<p>Economic rent measures the payment received in excess of the relevant opportunity cost.</p>
+<p>These three ideas are closely related, but they are not interchangeable.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/www\.hchulkim\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Hyoungchul Kim · Built with Quarto · Hosted on GitHub Pages</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
