@@ -123,7 +123,7 @@ Yes. **Total surplus is one common welfare criterion**, especially in partial-eq
 
 - **Pareto criterion:** A change is an improvement if someone is better off and no one is worse off. This ranks some changes, but often cannot rank policies that create both winners and losers.
 
-- **Compensating variation (CV):** The money a person would need after a policy change to be as well off as before. Aggregate CV is often used to express welfare changes in dollars.
+- **Compensating variation (CV):** The money that could be taken from a person after a policy change while leaving them as well off as before (negative if they would need to be paid). Aggregate CV is often used to express welfare changes in dollars.
 
 - **Equivalent variation (EV):** The amount of money taken or given before the change that would make someone as well off as they would be after it.
 
