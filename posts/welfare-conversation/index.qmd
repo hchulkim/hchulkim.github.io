@@ -152,9 +152,9 @@ Let $v(p,y)$ be a consumer’s indirect utility at prices $p$ and income $y$, an
 For a move from prices $p^0$ to $p^1$, with initial income $y$:
 
 $$
-CV=e(p^1,u^0)-y,
+CV=y-e(p^1,u^0),
 \qquad
-EV=y-e(p^0,u^1),
+EV=e(p^0,u^1)-y,
 $$
 
 where $u^0=v(p^0,y)$ and $u^1=v(p^1,y)$. These are exact money measures of the utility change, using different reference points.
@@ -272,14 +272,14 @@ These are exact formulas. They say that CV and EV are areas under **compensated 
 ~~~text
 Price
   │
-p⁰│────────────●
-  │          ╱ │
-  │   area  ╱  │   Money-metric gain is an area
-  │        ╱   │   under compensated demand.
-p¹│──────●     │
-  │      │     │
-  └──────┴─────┴──────── Quantity
-        q(p⁰) q(p¹)
+p⁰│──────●
+  │       ╲
+  │  area  ╲         Money-metric gain is an area
+  │         ╲        under compensated demand.
+p¹│──────┬───●
+  │      │   │
+  └──────┴───┴──────── Quantity
+      q(p⁰) q(p¹)
 ~~~
 
 The diagram is schematic: for exact CV or EV, the curve must be the relevant **Hicksian** demand curve. Ordinary, uncompensated demand changes quantity while income is fixed, so its area is not generally exact.

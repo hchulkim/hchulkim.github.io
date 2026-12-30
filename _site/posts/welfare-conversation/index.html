@@ -633,9 +633,9 @@ W=\sum_i \omega_i U_i.
 <p>Let <span class="math inline">\(v(p,y)\)</span> be a consumer’s indirect utility at prices <span class="math inline">\(p\)</span> and income <span class="math inline">\(y\)</span>, and let <span class="math inline">\(e(p,u)\)</span> be the minimum income needed to reach utility <span class="math inline">\(u\)</span> at prices <span class="math inline">\(p\)</span>.</p>
 <p>For a move from prices <span class="math inline">\(p^0\)</span> to <span class="math inline">\(p^1\)</span>, with initial income <span class="math inline">\(y\)</span>:</p>
 <p><span class="math display">\[
-CV=e(p^1,u^0)-y,
+CV=y-e(p^1,u^0),
 \qquad
-EV=y-e(p^0,u^1),
+EV=e(p^0,u^1)-y,
 \]</span></p>
 <p>where <span class="math inline">\(u^0=v(p^0,y)\)</span> and <span class="math inline">\(u^1=v(p^1,y)\)</span>. These are exact money measures of the utility change, using different reference points.</p>
 <p>For a small price change, both are approximately</p>
@@ -717,14 +717,14 @@ EV
 <h4 class="anchored" data-anchor-id="diagram-price-falls-from-p0-to-p1">Diagram: price falls from <span class="math inline">\(p^0\)</span> to <span class="math inline">\(p^1\)</span></h4>
 <pre class="text"><code>Price
   │
-p⁰│────────────●
-  │          ╱ │
-  │   area  ╱  │   Money-metric gain is an area
-  │        ╱   │   under compensated demand.
-p¹│──────●     │
-  │      │     │
-  └──────┴─────┴──────── Quantity
-        q(p⁰) q(p¹)</code></pre>
+p⁰│──────●
+  │       ╲
+  │  area  ╲         Money-metric gain is an area
+  │         ╲        under compensated demand.
+p¹│──────┬───●
+  │      │   │
+  └──────┴───┴──────── Quantity
+      q(p⁰) q(p¹)</code></pre>
 <p>The diagram is schematic: for exact CV or EV, the curve must be the relevant <strong>Hicksian</strong> demand curve. Ordinary, uncompensated demand changes quantity while income is fixed, so its area is not generally exact.</p>
 <hr>
 </section>
